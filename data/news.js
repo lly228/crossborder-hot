@@ -2,6 +2,27 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g5jw053nludc",
+    "date": "2026-11-29",
+    "time": "17:31",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g5jw053nludc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "【麦家支持和解案例】资金冻结1.5w美元，和解低至2500！",
+    "summary": "麦家支持｜跨境知识产权TRO和解实战案例",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-1247e1781d44"
+  },
+  {
     "id": "190405",
     "date": "2026-11-29",
     "time": "15:00",
@@ -41,6 +62,25 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-c540d92cf786"
+  },
+  {
+    "id": "was-q-126979",
+    "date": "2026-11-29",
+    "time": "13:17",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/126979",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "五点描述开头写什么？5 个英文开头模板，直接套用",
+    "summary": "五点描述开头写什么？5 个英文开头模板，直接套用 - 很多卖家的五点描述，第一条就写材质参数——但买家 80% 的情况下只读第一条，第一条没钩住，后面四条写得再好也是白写。 开头的作用不是介绍产品，是让买家愿意读第二条。分享 5 个经过验证的开头模板，每个附英文句式： 1. 痛点型——先戳一下他现在的烦...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-1347f0c46a8d"
   },
   {
     "id": "lsch-90f44313",
@@ -49384,7 +49424,7 @@ window.NEWS_DATA = [
       "Shopee"
     ],
     "ref": "https://www.amz123.com/kx/MjEM8Yxu",
-    "eventId": "evt-a05cc3d025b3"
+    "eventId": "evt-07011dcf3c3d"
   },
   {
     "id": "mjzj-g2rwxcg4h6o0",
@@ -49493,7 +49533,7 @@ window.NEWS_DATA = [
       "TikTok Shop"
     ],
     "ref": "https://www.amz123.com/kx/fi15s3z6",
-    "eventId": "evt-97a3bddad946"
+    "eventId": "evt-698a89b50f63"
   },
   {
     "id": "mjzj-g2ruthv3utj4",
@@ -49865,7 +49905,7 @@ window.NEWS_DATA = [
     "action": "",
     "deadline": "",
     "tags": [],
-    "eventId": "evt-182bdc54b4a5"
+    "eventId": "evt-b9115cd7b961"
   },
   {
     "id": "189795",
@@ -50353,7 +50393,7 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "ref": "https://www.pai.com.cn/p/01m6388wj32p9g4ha0jsyks4pj",
-    "eventId": "evt-99599ea97b9e"
+    "eventId": "evt-81d54d096f4b"
   },
   {
     "id": "mjzj-g2r6dr5ilts2",
@@ -50923,7 +50963,7 @@ window.NEWS_DATA = [
     "tags": [
       "TikTok Shop"
     ],
-    "eventId": "evt-a805547997f6"
+    "eventId": "evt-698a89b50f63"
   },
   {
     "id": "amz-D23GpeCr",
