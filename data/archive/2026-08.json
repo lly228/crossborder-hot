@@ -535,6 +535,27 @@
     "eventId": "evt-179f9f19b4b1"
   },
   {
+    "id": "amazon-forum-7d5f264e-d83e-4557-9557-3999722b7e23",
+    "date": "2026-08-31",
+    "time": "12:32",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/7d5f264e-d83e-4557-9557-3999722b7e23",
+    "sourceType": "official",
+    "score": 60,
+    "category": "market",
+    "title": "Review Account Health updates for FBM offers",
+    "summary": "We’re improving how we handle policy violations for your Fulfilled by Merchant (FBM) offers to help protect your selling account. Starting August 31, 2026, if any of your FBM offers put your Account Health at risk, we’ll temporarily deactivate that offer. Previously, listings that didn’t meet required metrics put your entire account at risk. Now, only the affected offer is deactivated. Your other active listings and your overall Account Health are not impacted. You'll receive a warning email bef",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-5133d8656d7e"
+  },
+  {
     "id": "mjzj-fwt3xbycrw8w",
     "date": "2026-08-31",
     "time": "12:17",
