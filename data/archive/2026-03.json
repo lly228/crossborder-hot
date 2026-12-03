@@ -787,6 +787,27 @@
     "eventId": "evt-873cacfa51cf"
   },
   {
+    "id": "was-q-117359",
+    "date": "2026-03-20",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/117359",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "chewy会自动抓取我的亚马逊价格折扣的折后价，一旦我亚马逊恢复原价，就会丢buybox，大佬们都是怎么解决的？",
+    "summary": "chewy会自动抓取我的亚马逊价格折扣的折后价，一旦我亚马逊恢复原价，就会丢buybox，大佬们都是怎么解决的？ - 问题背景： 目前有款产品，亚马逊跟chewy同时都在卖，且chewy会自动抓取亚马逊的价格，不管是deal价还是折后价 这种情况下，我恢复原价以后，亚马逊就会以外部竞争价比我站内价格更低为由拿掉我的购物车（实际这个只是我之前的折后价，只不过被chewy匹...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-94fade4c05f5"
+  },
+  {
     "id": "was-q-117303",
     "date": "2026-03-19",
     "time": "00:00",
