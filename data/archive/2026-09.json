@@ -43170,6 +43170,27 @@
     "eventId": "evt-2ad92ae2870e"
   },
   {
+    "id": "amazon-forum-287d5c33-8278-4802-ba69-2f58f7dda408",
+    "date": "2026-09-04",
+    "time": "02:32",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/287d5c33-8278-4802-ba69-2f58f7dda408",
+    "sourceType": "official",
+    "score": 60,
+    "category": "platform",
+    "title": "New Commercial Liability Insurance Requirements effective November 2, 2026",
+    "summary": "Effective November 2, 2026, we’re updating our commercial liability insurance requirements to help protect Amazon’s customers as well as help you protect your business from financial loss in the event of a product-related incident. Our existing policy requires all sellers to obtain and maintain commercial liability insurance within 30 days if gross proceeds from Amazon.com sales exceed USD 10,000 in any month, with minimum coverage of USD 1 million per occurrence and in the aggregate. In additio",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-7b9f73cf65b6"
+  },
+  {
     "id": "amz-GOCgeA5Z",
     "date": "2026-09-04",
     "time": "02:31",
