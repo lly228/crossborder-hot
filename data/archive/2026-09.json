@@ -41015,6 +41015,25 @@
     "eventId": "evt-e7bc6a0d0501"
   },
   {
+    "id": "amazon-forum-8748bc20-98c5-4c12-8bef-f38c0c4d2847",
+    "date": "2026-09-05",
+    "time": "03:32",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/8748bc20-98c5-4c12-8bef-f38c0c4d2847",
+    "sourceType": "official",
+    "score": 60,
+    "category": "market",
+    "title": "Your Account Health Rating now rewards great customer service",
+    "summary": "Your Account Health Rating (AHR) now rewards strong customer service performance on Fulfilled by Merchant orders where you handle customer service directly. You can now earn up to 12 AHR points based on your performance across three customer service quality metrics: Buyer contact rate below 0.50%: Number of buyer contacts seeking a refund or replacement due to product quality, fulfillment, or shipping issues, excluding change of mind, divided by items shipped. Average contact response time under",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-ff18273f9665"
+  },
+  {
     "id": "amz-WsKtcET8",
     "date": "2026-09-05",
     "time": "03:02",
