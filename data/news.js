@@ -2,6 +2,25 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "190561",
+    "date": "2026-12-05",
+    "time": "17:35",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190561",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "范冰冰的美妆品牌，入驻北美平台后杀疯了",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-e4e52a119a6f"
+  },
+  {
     "id": "190486",
     "date": "2026-12-05",
     "time": "15:00",
@@ -2647,6 +2666,47 @@ window.NEWS_DATA = [
     "eventId": "evt-60320fc12db4"
   },
   {
+    "id": "amz-ZMHFnYg4",
+    "date": "2026-12-04",
+    "time": "02:33",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ZMHFnYg4",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "TikTok Shop英国黑五销售额同比增长106%，每秒30单创历史纪录",
+    "summary": "AMZ123获悉，11月13日至30日，TikTok Shop英国站销售额同比增长106%，成为该站迄今规模最大的购物活动。11月27日黑五当天，平台每秒处理30笔订单，单日购买量同比增长55%。美妆与家居品类每秒各售出8件，服饰品类每秒售出7件。直播带货销售额同比增长190%，开播卖家数量增加30%。英国站与美国站分属不同市场，此次增速表明黑五期间社交电商在英国市场的渗透正在加速推进。对于布局欧洲市场的跨境卖家而言，直播场次安排与爆款产品的备货节奏，已成为影响大促销售产出的关键因素。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "选品"
+    ],
+    "eventId": "evt-c4062028a688"
+  },
+  {
+    "id": "amz-aeIGHms2",
+    "date": "2026-12-04",
+    "time": "02:33",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/aeIGHms2",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "韩国电商AI代理策略分化：Coupang封禁外部代理，8家平台接入OpenAI",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-d0d49bdd5617"
+  },
+  {
     "id": "amz-Fzoq5KMc",
     "date": "2026-12-04",
     "time": "02:23",
@@ -2666,6 +2726,27 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-df796e6dead7"
+  },
+  {
+    "id": "amz-ioGCbeeX",
+    "date": "2026-12-04",
+    "time": "02:23",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ioGCbeeX",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "电子品类AI对话中29.4%涉及故障投诉，远超全品类11.2%均值",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-33386ac2cb5a"
   },
   {
     "id": "amz-lwHGtIGR",
@@ -49121,7 +49202,7 @@ window.NEWS_DATA = [
     "tags": [
       "速卖通"
     ],
-    "eventId": "evt-8d0adcf82600"
+    "eventId": "evt-9cc1a5c52672"
   },
   {
     "id": "mjzj-g3fsw3ih5e68",
