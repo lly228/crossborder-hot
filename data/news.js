@@ -23,6 +23,46 @@ window.NEWS_DATA = [
     "eventId": "evt-607a51d2f170"
   },
   {
+    "id": "was-q-127179",
+    "date": "2026-12-06",
+    "time": "13:21",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127179",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "波兰还没有注册vat，可以先发货进去吗？",
+    "summary": "波兰还没有注册vat，可以先发货进去吗？ - 请问波兰直接从国内发货过去，会触发立马触发vat验证吗？听说好像只有德国才会立马触发吧？",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-0974eb0b7636"
+  },
+  {
+    "id": "amz-kOI4MLDm",
+    "date": "2026-12-06",
+    "time": "09:40",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/kOI4MLDm",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "国韵海轮载4000余辆商品车驶往比利时",
+    "summary": "AMZ123获悉，11月17日，4000余辆国产商品车搭乘中远海运散运运营的8万吨级多用途粮食船\"国韵海\"轮，从苏州港太仓港区启航，驶向比利时。此次靠泊太仓国际集装箱码头期间，作业人员先将车辆固定于专用框架，再由码头吊具将车辆连同框架整体吊入货舱；船岸团队逐辆完成绑扎系固，并全程配备可视监控及舱内温湿度管控措施。今年3月，该轮曾在青岛承运发往北非的汽车配件，当时采用的是集装箱班轮运输方式。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-22d1486c678e"
+  },
+  {
     "id": "was-q-127177",
     "date": "2026-12-06",
     "time": "08:47",
@@ -48126,7 +48166,7 @@ window.NEWS_DATA = [
       "政策合规",
       "物流仓储"
     ],
-    "eventId": "evt-9f33213e5ab0"
+    "eventId": "evt-7f4edcbd23f4"
   },
   {
     "id": "amz-Dzfkusxv",
@@ -50148,7 +50188,7 @@ window.NEWS_DATA = [
     "action": "",
     "deadline": "",
     "tags": [],
-    "eventId": "evt-b436d312502a"
+    "eventId": "evt-819f2187607d"
   },
   {
     "id": "amz-BBFKMsga",
