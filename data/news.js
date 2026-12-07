@@ -2,6 +2,25 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g6jr95zt8dmo",
+    "date": "2026-12-07",
+    "time": "18:32",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6jr95zt8dmo",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "无需前置条件！全国跨境电商店铺公司买单出口增值税视同内销退回或免缴",
+    "summary": "其实很多税局一年前都不要卖家缴了，直接列为不征税范围。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-93ecdf2e9d8c"
+  },
+  {
     "id": "mjzj-g6jacowf6eww",
     "date": "2026-12-07",
     "time": "17:40",
@@ -147,6 +166,49 @@ window.NEWS_DATA = [
     "eventId": "evt-85b5ae94b5f0"
   },
   {
+    "id": "was-q-127202",
+    "date": "2026-12-07",
+    "time": "15:07",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127202",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "AI浪潮之下，亚马逊美工何去何从？",
+    "summary": "AI浪潮之下，亚马逊美工何去何从？ - （在知无不言的第一篇帖子） 最近在和一些朋友线下聊天以及参加 AI 线下活动的时候，总会听到这样的消息：XX 的 AI 生图工具，只需要提供几张不同角度的白底图，就能一键生成全套主图、A+，用时大概 2～3 分钟，每张成本只要几毛钱；就算抽卡，一张算下来也...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-4a3cc03cb393"
+  },
+  {
+    "id": "was-q-127203",
+    "date": "2026-12-07",
+    "time": "15:07",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127203",
+    "sourceType": "community",
+    "score": 51,
+    "category": "marketing",
+    "title": "AI选品替你决策，哪些坑会遇到？",
+    "summary": "AI选品替你决策，哪些坑会遇到？ - 自从卖家精灵的MCP能让ai接入数据后，相信不少人都开始用ai直接选品运营了 我自己也基于工作需求做了好几个skills，如广告诊断、库存预估等 但我发现在选品上，目前还是有些困难，我也用了其他人的skills，虽然确实可以在市场洞察、VOC上有...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销",
+      "选品"
+    ],
+    "eventId": "evt-2d3f11ac3434"
+  },
+  {
     "id": "190566",
     "date": "2026-12-07",
     "time": "14:45",
@@ -207,6 +269,44 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-abf38677bc34"
+  },
+  {
+    "id": "amz-mthGaz9q",
+    "date": "2026-12-07",
+    "time": "14:41",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/mthGaz9q",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "加拿大国民银行接入Wise平台，零售客户跨境汇款效率提升",
+    "summary": "AMZ123获悉，加拿大国民银行已选择接入Wise Platform，为其数字银行平台内的零售客户提供跨境支付服务。Wise Platform是Wise专为银行与企业推出的基础设施部门，将直接整合至该行的数字银行体验中，为客户提供更快速、更具价格竞争力的国际汇款服务。客户无需另行开设账户，即可通过现有银行账户发起跨境转账。此外，该服务后续将支持更多币种，并进一步提升收款金额与到账时间的可见性与确定性。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-1dc02614eb3a"
+  },
+  {
+    "id": "amz-vZAwHDXF",
+    "date": "2026-12-07",
+    "time": "14:41",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/vZAwHDXF",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "越南电子钱包MoMo拟国内上市，最早或于2027年IPO",
+    "summary": "AMZ123获悉，越南金融科技超级App MoMo正考虑在越南国内上市，已与多家银行接洽以推进潜在股票发行，最早或于2027年进入资本市场。MoMo于2010年以手机SIM卡应用起步，目前已发展为涵盖支付、保险、捐赠与投资业务的超级App，总部设于胡志明市，并于2024年起实现盈利。2021年，该公司在获得瑞穗银行投资后估值超过20亿美元，今年6月曾有投资方以最高30亿美元估值，考虑收购现有股东至多50%的股份。此前，菲律宾电子钱包GCash的母公司Mynt于10月完成上市，募资规模创下当地纪录。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-0a0fd178b5a5"
   },
   {
     "id": "mjzj-g6j54y3cvtog",
@@ -332,6 +432,28 @@ window.NEWS_DATA = [
     "eventId": "evt-ec875b63dfe8"
   },
   {
+    "id": "amz-PLtCsnRk",
+    "date": "2026-12-07",
+    "time": "12:10",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/PLtCsnRk",
+    "sourceType": "media",
+    "score": 61,
+    "category": "policy",
+    "title": "亚马逊诉CPSC败诉，涉超40万件危险品召回",
+    "summary": "AMZ123获悉，联邦法院就CPSC与亚马逊之间的诉讼作出裁决，驳回亚马逊提起的诉讼请求，亚马逊败诉。CPSC此前认定亚马逊属于消费品安全法规定的分销商，须对相关产品召回承担相应法律责任，涉事危险消费品超过40万件，涵盖存在缺陷的一氧化碳探测器、缺乏必要防触电保护的吹风机，以及不符合联邦防火标准的儿童睡衣。2025年1月，亚马逊就CPSC的决定与命令提起诉讼。此次败诉意味着，至少在本案中，亚马逊无法免除其作为分销商所应承担的法律责任。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "知识产权"
+    ],
+    "eventId": "evt-90acd4f817a3"
+  },
+  {
     "id": "mjzj-g6iu8gpri9kw",
     "date": "2026-12-07",
     "time": "11:56",
@@ -392,6 +514,44 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "eventId": "evt-9118fbcda634"
+  },
+  {
+    "id": "amz-CKJg0Lrs",
+    "date": "2026-12-07",
+    "time": "11:30",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/CKJg0Lrs",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "京东Joybuy与英国邮局达成合作，首批1200家网点开通包裹自提与退货服务",
+    "summary": "AMZ123获悉，京东旗下欧洲零售平台Joybuy与英国邮局达成战略合作，首批约1200家网点正式开通包裹自提与退货投递服务。英国邮局由此成为Joybuy在英国首个同时提供自提和退货功能的合作伙伴。消费者下单时可选择就近邮局作为取件点，在收到取件通知后7天内凭取件码完成取件，退货同样可通过合作网点寄回。Joybuy于今年3月正式上线，业务覆盖英国、德国、法国、荷兰、比利时、卢森堡六国，其211限时达服务已覆盖伦敦、伯明翰、巴黎等超过80个城镇。英国邮局每周服务用户约1000万人，双方计划后续逐步扩大合作网点，进一步完善Joybuy在英国的本土履约网络。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-8ec9cd4b6e8c"
+  },
+  {
+    "id": "amz-FWuCat1F",
+    "date": "2026-12-07",
+    "time": "11:30",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/FWuCat1F",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "卡塔尔央行QPay上线循环支付功能，支持订阅与周期性费用自动扣付",
+    "summary": "AMZ123获悉，卡塔尔央行在电子支付网关QPay上线循环支付功能，用户可预先保存银行卡信息，实现订阅费、定期服务费等周期性款项的自动扣付，无需每次重复填写卡号。该功能旨在完善电子支付体系，推动金融数字化转型。对于布局中东市场的跨境卖家而言，本地循环支付能力的落地有助于覆盖订阅制及定期扣款等业务场景。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-cccac8ff02a3"
   },
   {
     "id": "mjzj-g6inp2actdz4",
@@ -571,6 +731,27 @@ window.NEWS_DATA = [
     "eventId": "evt-dfffbcf93a57"
   },
   {
+    "id": "amz-q43VpvOM",
+    "date": "2026-12-07",
+    "time": "10:40",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/q43VpvOM",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "Wildberries广告后台新增人生事件定向功能，覆盖四个细分人群",
+    "summary": "AMZ123获悉，Wildberries自2026年12月起在广告后台WB Медиа中上线了基于用户人生事件的定向投放功能。卖家及外部广告主可根据受众的潜在需求进行精准投放，目前已开放婚礼、搬家、旅行和备孕四个细分人群。平台算法将在用户集中搜索相关商品之前捕捉其准备阶段信号，帮助广告主提前触达目标受众。上述人群标签可与地域、性别、年龄、服装及鞋码、购买力等参数进行组合使用，其中购买力依据月度购物总额与平均客单价进行划定。新功能支持横幅、视频及商品横幅三种广告形式，可在创建广告组时于\"兴趣与人生事件\"栏目中进行选择。平台表示，后续将进一步扩充细分人群类别。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-191596685347"
+  },
+  {
     "id": "mjzj-g6inx6pkdqm8",
     "date": "2026-12-07",
     "time": "10:32",
@@ -632,6 +813,84 @@ window.NEWS_DATA = [
     "eventId": "evt-ea4550be8fe0"
   },
   {
+    "id": "amz-X5mXD79i",
+    "date": "2026-12-07",
+    "time": "10:30",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/X5mXD79i",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "欧盟拟限制金属废料出口，降低对华电池金属与稀土依赖",
+    "summary": "AMZ123获悉，欧盟委员会拟在《循环经济法案》草案中对金属废料出口加以限制。草案计划对金属废料及富含关键原材料的废料实施出口配额、许可证或其他管控措施。当短缺情况威胁到供应安全时，相关原料将被保留在欧盟境内，以减少对电池金属和稀土等关键原材料的对华依赖。欧洲审计院报告显示，欧盟认定的十种关键原材料在境内均未实现任何回收，其中包括锂和镓。上述提案预计于12月15日正式公布，同时将为废金属及关键原材料的处理、分拣和回收设定统一的最低标准。此外，欧盟自下周起将禁止向非经合组织国家出口黑粉，即电池破碎后产生的富金属粉末。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-5a8f3dd51579"
+  },
+  {
+    "id": "amz-ZVWzEqqT",
+    "date": "2026-12-07",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ZVWzEqqT",
+    "sourceType": "media",
+    "score": 65,
+    "category": "platform",
+    "title": "TikTok Shop美国站黑五直播销售额同比增长逾255%",
+    "summary": "AMZ123获悉，TikTok Shop公布了2026年美国站黑五网一大促的整体成绩：11月11日至30日促销期间，美国商家销售额同比增长84%；黑五至网一四天内逾1000万名消费者完成下单；直播销售额同比增幅超过255%，品牌与创作者累计开播时长超150万小时。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-90b5044dbc2e"
+  },
+  {
+    "id": "amz-tAEfBPI7",
+    "date": "2026-12-07",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/tAEfBPI7",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "南非TPT因网络攻击对5座集装箱码头宣布不可抗力",
+    "summary": "AMZ123获悉，南非港口运营商Transnet Port Terminals（TPT）于12月4日下午检测到集装箱码头操作系统存在恶意软件，随即对相关服务器实施隔离。12月6日，TPT正式宣布不可抗力，指出预防性隔离措施波及NAVIS码头操作系统，系统停机时间延长已对南非5座集装箱码头的正常作业造成影响。目前，Transnet网络安全团队已联合外部应急专家展开系统恢复工作，各码头正分别与客户协调作业安排，冷藏集装箱作业被列为优先处理事项。该公司表示，最新评估结果显示数据未遭泄露或侵害，但全面恢复的时间表尚未对外公布。独立运营的德班门户码头（DGT）因采用独立系统，未受此次事件影响。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-001e393a1ed8"
+  },
+  {
+    "id": "amz-ATOtZal3",
+    "date": "2026-12-07",
+    "time": "10:09",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ATOtZal3",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "鹿特丹港氢气管道泄漏引发火灾，马士基旗下码头全面停运",
+    "summary": "AMZ123获悉，当地时间12月6日晚，鹿特丹港马斯平原港区一条高压氢气管道发生破损泄漏并引发火灾。截至12月7日上午，泄漏点封堵隔离工作尚未完成，现场已划定不少于650米的安全警戒范围，目前暂无人员伤亡报告。受此次事故影响，马斯平原港区已实施全面封锁，连接该港区的N15公路双向关闭，进出港区的货运列车服务同步暂停。马士基旗下APM Terminals Maasvlakte II于12月7日早间发布公告，宣布暂停海侧船舶装卸作业及铁路、公路卡车闸口的全部运营，恢复时间目前尚未确定。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-b6e0e06b399a"
+  },
+  {
     "id": "mjzj-g6d44xv26rr4",
     "date": "2026-12-07",
     "time": "10:02",
@@ -649,6 +908,154 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-660cdc836f38"
+  },
+  {
+    "id": "mjzj-g6d3lhnyuneo",
+    "date": "2026-12-07",
+    "time": "10:00",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6d3lhnyuneo",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "亚马逊库存处理，最常见的5个误区",
+    "summary": "做亚马逊久了，很多卖家都会发现，真正让人头疼的往往不是某一天没订单，而是一批货明明还能零星出单，却怎么都卖不快。继续投广告，利润越来越薄；直接降价，又担心把价格体系打乱；什么都不做，FBA仓储费却不会停。库存一旦进入这种不上不下的状态，最容易把人拖进“再等等看”的循环。 围绕“亚马逊库存处理，最常见的5个误区”这个问题，真正值得关注的不是某一个固定答案，而是库存所处阶段、继续持有成本以及卖家的下一步计划",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储",
+      "广告营销"
+    ],
+    "eventId": "evt-209024fea2c4"
+  },
+  {
+    "id": "mjzj-g6flun2z9rsw",
+    "date": "2026-12-07",
+    "time": "10:00",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6flun2z9rsw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "新品广告14天纪律：只否词，不改结构",
+    "summary": "新品广告0到1：一个自动、两个手动、三段节奏，14天只否词不动结构。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-c075086fa256"
+  },
+  {
+    "id": "amz-JraoT2BI",
+    "date": "2026-12-07",
+    "time": "09:59",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/JraoT2BI",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "FedEx增购16架波音777系列货机",
+    "summary": "AMZ123获悉，联邦快递（FedEx）宣布向波音追加采购16架777系列宽体货机，采用8架777F与8架777-8F的\"8+8\"配置。其中，8架777F计划于2029年底前分批交付，8架777-8F则计划于2032年至2034年间完成交付，FedEx由此成为777-8F在北美地区的首家启动客户。此前，FedEx已持有9架尚未交付的波音777货机订单，预计将于2026年至2027年间正式投入运营。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-9bec9be41ec4"
+  },
+  {
+    "id": "amz-MT5EOa5K",
+    "date": "2026-12-07",
+    "time": "09:59",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/MT5EOa5K",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "环球易购破产清算终结，8.15亿债权仅兑付1900万",
+    "summary": "AMZ123获悉，2026年11月，太原中院裁定深圳市环球易购电子商务有限公司破产清算程序正式终结。清算结果显示，公司总债权规模达8.15亿元；其中职工债权总额为4410.85万元，经两次分配累计兑付1900万元，清偿率为43.12%；普通债权合计7.83亿元，涉及275位债权人，几乎未获任何兑付；税收债权与劣后债权亦因资产严重匮乏，未能实现实质性清偿。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-abb8dc13bfba"
+  },
+  {
+    "id": "mjzj-g6d4d186tgqo",
+    "date": "2026-12-07",
+    "time": "09:58",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6d4d186tgqo",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "追求爆款到挖掘需求，亚马逊卖家选品破局之路",
+    "summary": "做亚马逊的人，大概都经历过这样的时刻：刷到某个产品突然冲上热销榜，销量不错，评论也在快速增长，心里立刻冒出一个念头——这个产品，我能不能也做？ 接下来就是找工厂、询价、核算成本、看竞争对手的定价。等样品确认、货物发出去，原本看着很有机会的市场，可能已经挤进来一批新卖家。大家卖着差不多的东西，最后只能拼价格、拼广告。 这并不是个别卖家的遭遇。爆款看上去能让人少走弯路，但当所有人都在追同一个爆款时，原本的机会也容易变成一场消耗战。 越来越多卖家开始意识到：选品真正需要回答的，不是“什么东西正在热卖”，而是“消费者还有什么问题没有被很好地解决”。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销",
+      "选品"
+    ],
+    "eventId": "evt-fba410ea04cb"
+  },
+  {
+    "id": "mjzj-g6igsxtied4w",
+    "date": "2026-12-07",
+    "time": "09:57",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6igsxtied4w",
+    "sourceType": "media",
+    "score": 69,
+    "category": "platform",
+    "title": "亚马逊开查降佣金，卖家被追缴补足费用！",
+    "summary": "近期，亚马逊卖家陆续收到关于ASIN费用类别审核的通知。此次调整并非简单的商品分类更新，而是涉及销售佣金等费用计算、历史销售差额补缴，部分卖家的账户付款还因此受到限制。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-db9ce84aa81f"
+  },
+  {
+    "id": "mjzj-g6gdtk0hcmww",
+    "date": "2026-12-07",
+    "time": "09:55",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6gdtk0hcmww",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "亚马逊新品卖不动，问题可能在上架之前就已经埋下了",
+    "summary": "新品出单不理想，团队通常先改广告、改图片、降价格。部分问题确实可以通过运营改善，但还有一些问题来自立项、产品定义与供货安排，已经在上架前限制了后续结果。判断新品卖不动，不能只检查前台页面，也要回到企业为什么选择它、怎样验证它，以及在哪些条件下决定批量采购。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销"
+    ],
+    "eventId": "evt-b5545f0c116a"
   },
   {
     "id": "amz-B9kfRz9g",
@@ -670,6 +1077,25 @@ window.NEWS_DATA = [
       "选品"
     ],
     "eventId": "evt-4dc95653274a"
+  },
+  {
+    "id": "mjzj-g6if7cu3y9kw",
+    "date": "2026-12-07",
+    "time": "09:48",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6if7cu3y9kw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "刚刚！Etsy开放大陆身份注册，可申请香港店铺",
+    "summary": "很多跨境卖家一直有个疑问：大陆身份，还能不能入驻Etsy？ 早在2021年，Etsy关闭了中国大陆直接开店入口，这个印象一直留在不少卖家心里。而现在，大陆身份证可以用来注册中国香港店铺，走官方KYC人脸核验，刷脸完成验证即可下店，不是改代码、卡漏洞这类灰色玩法。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-dd839d3db9b3"
   },
   {
     "id": "was-q-127195",
@@ -873,6 +1299,27 @@ window.NEWS_DATA = [
     "eventId": "evt-7e6049f63cb3"
   },
   {
+    "id": "mjzj-g6idrajqqtxc",
+    "date": "2026-12-07",
+    "time": "09:33",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6idrajqqtxc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "Google视频实验要每条素材先攒够100次转化：转化成本30美元的店，两条视频要先烧6000美元",
+    "summary": "2026 年 12 月 5 日（周六），距圣诞还有 20 天。设想一幕（演示场景，不是真实账户）：一家独立站每天给 Google 的 YouTube 视频广告 30 美元预算，手上有两条不同的视频，想用 Google Ads 自带的「视频实…",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-9c4247701969"
+  },
+  {
     "id": "amz-zaDp8OVn",
     "date": "2026-12-07",
     "time": "09:29",
@@ -996,6 +1443,27 @@ window.NEWS_DATA = [
     "eventId": "evt-2a36b4799e49"
   },
   {
+    "id": "mjzj-g6idfm016bcw",
+    "date": "2026-12-07",
+    "time": "09:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6idfm016bcw",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "卖家必看：12月3日起，产品检测能货比三家了",
+    "summary": "12月3日起，亚马逊账号健康后台的 Bid and Quote 支持同时向多家TIC询价：机构7天内报价，报价至少有效30天，资料齐全时2个工作日出逐项报价，文件核验约5个工作日；验证第三方报告费用上限200美元，复核自有旧报告免费，Bid History可查历史询价。卖家应备齐产品图片、说明书、测试报告、供应商信息和型号清单，比价时同时看总价、报价有效期、出报告时间与是否含复测，不能只挑最便宜。已有报告的优先走验证或免费复核；报告缺项或型号不覆盖的仍需重做。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-54a26da2841d"
+  },
+  {
     "id": "amz-0xAiAF1A",
     "date": "2026-12-07",
     "time": "09:18",
@@ -1037,6 +1505,49 @@ window.NEWS_DATA = [
       "知识产权"
     ],
     "eventId": "evt-08444a1c4f4b"
+  },
+  {
+    "id": "mjzj-g6cnum08zif4",
+    "date": "2026-12-07",
+    "time": "09:10",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6cnum08zif4",
+    "sourceType": "media",
+    "score": 81,
+    "category": "logistics",
+    "title": "必看！亚马逊欧洲站多节点费用调整，附生效时间线",
+    "summary": "2026年，亚马逊在欧洲站实施了有史以来最大规模的费用下调之一。面对持续的运营成本压力，亚马逊不断通过创新和提升运营效率优化成本。2027年，亚马逊将针对不同站点、商品和服务调整部分费用，使收费更贴近实际成本，同时扩大部分优惠范围，并简化仓储收费方式。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-b0a84a2b6bf7"
+  },
+  {
+    "id": "mjzj-g6ibjdebludc",
+    "date": "2026-12-07",
+    "time": "09:10",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6ibjdebludc",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "千万库存清零重来，这位亚马逊卖家悟出长期经营逻辑",
+    "summary": "千万库存清零重来，这位亚马逊卖家悟出长期经营逻辑",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-34fa5a408749"
   },
   {
     "id": "amz-85Ypvwlr",
@@ -1143,6 +1654,25 @@ window.NEWS_DATA = [
     "eventId": "evt-ff7024a06ef2"
   },
   {
+    "id": "mjzj-g6i9jigtrkzk",
+    "date": "2026-12-07",
+    "time": "08:47",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6i9jigtrkzk",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "关注！深圳S局发声，跨境店铺真的无需申报增值税吗？",
+    "summary": "深圳税局澄清跨境电商“零申报”误解，强调增值税申报义务不可免除，境外收入不直接作为出口货物申报依据。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-e1383b8e5c89"
+  },
+  {
     "id": "amz-N2szaJyY",
     "date": "2026-12-07",
     "time": "08:38",
@@ -1179,6 +1709,49 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-aa54c1c13050"
+  },
+  {
+    "id": "mjzj-g6ge90jag4cg",
+    "date": "2026-12-06",
+    "time": "20:09",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6ge90jag4cg",
+    "sourceType": "media",
+    "score": 73,
+    "category": "policy",
+    "title": "库存被投诉下架，该如何处理？先挽救链接，再考虑移除库存减少损失",
+    "summary": "做亚马逊的卖家，最怕遇到的情况之一，就是一款正在正常销售的产品突然收到投诉，商品链接被下架。 特别是已经投入大量资金备货的卖家，链接停止销售后，FBA仓库中可能还压着几千件商品。继续等待，仓储费用可能增加；立即处理，又担心原有链接还有恢复的机会。 遇到这种情况，最重要的是分清先后顺序：先调查投诉原因，判断链接有没有挽救的可能；如果确实无法恢复，再及时规划合法、可移除库存的后续处理，尽量减少损失。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-b6a4e645ee34"
+  },
+  {
+    "id": "mjzj-g6ge20jsow00",
+    "date": "2026-12-06",
+    "time": "20:07",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6ge20jsow00",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊卖家为什么越来越不敢碰“低价大件”？",
+    "summary": "体积大的产品并不一定难卖，售价低的产品也不一定没有利润。真正让卖家谨慎的，是这两个特征同时出现：商品卖得不贵，但每一次搬运、存放、配送和退回，都需要消耗较多资源。销售收入的上限比较明显，异常成本的空间却很大。 “越来越不敢碰”更适合作为一种经营困惑来讨论，不能直接当作整个行业的统计结论。对具体卖家而言，判断低价大件能否经营，关键在于成本与售价的关系、供应链能力，以及出现积压后有没有可执行的退出方案。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-29f3433ebb9d"
   },
   {
     "id": "190562",
@@ -1240,6 +1813,27 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-2ae6ba683b8d"
+  },
+  {
+    "id": "mjzj-g6c2bn3vndog",
+    "date": "2026-12-06",
+    "time": "14:49",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6c2bn3vndog",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "26-CV-14976 | 一颗压线珠也有侵权风险？按压式结构专利盯上饰品配件",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-934136b7b22a"
   },
   {
     "id": "amz-IexVNyR3",
@@ -1591,6 +2185,27 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "eventId": "evt-ea498fec7586"
+  },
+  {
+    "id": "mjzj-g6c0pnslo45c",
+    "date": "2026-12-05",
+    "time": "14:41",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6c0pnslo45c",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "26-CV-02597 | 澳大利亚女装服饰品牌Hello Molly携三组版权图正式起诉",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-6e12ad2a3c79"
   },
   {
     "id": "amz-EExZukzR",
@@ -6028,6 +6643,49 @@ window.NEWS_DATA = [
       "选品"
     ],
     "eventId": "evt-42fa2841be10"
+  },
+  {
+    "id": "amz-hNerQPDV",
+    "date": "2026-12-03",
+    "time": "06:04",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/hNerQPDV",
+    "sourceType": "media",
+    "score": 75,
+    "category": "policy",
+    "title": "美国海关2027年起强制外国进口商通过CTPAT认证",
+    "summary": "AMZ123获悉，美国海关与边境保护局发布新规，自2027年1月5日起，未取得CTPAT认证的外国注册进口商，须委托已获认证的报关行办理进口业务；美国本土进口商亦须向报关行提供相应的身份证明文件。目前，约三分之一的外国进口商尚未满足认证要求，占全部注册进口商的5.4%。数据显示，未获认证的外国进口商欠款追回率仅为3.1%。与此同时，78%的活跃报关行尚未取得CTPAT认证，合规资源存在短缺风险。根据规定，报关行可申请将实施日期延后至2027年5月6日。跨境电商卖家在进入美国市场前，应提前核查自身合规资质，确认合作报关行是否已获CTPAT认证，以规避新规实施初期可能出现的清关受阻风险。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-543337589f50"
+  },
+  {
+    "id": "amz-KNiqukeN",
+    "date": "2026-12-03",
+    "time": "05:14",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/KNiqukeN",
+    "sourceType": "media",
+    "score": 67,
+    "category": "marketing",
+    "title": "OpenAI推出Businesses in ChatGPT测试版，企业可认领品牌资料",
+    "summary": "AMZ123获悉，11月10日，OpenAI正式推出Businesses in ChatGPT测试版。企业可通过该平台认领品牌资料，更新商品与服务信息，接入商品Feed，并在后台查看品牌在ChatGPT中被提及、被浏览及为官网带来点击的相关数据。同步上线的Business Agent功能允许符合条件的企业创建专属AI智能体，消费者可在ChatGPT内直接与其交互，咨询商品参数、选品建议及送礼推荐。该功能首批仅向美国符合条件的电商及在线服务企业开放，现阶段Business Hub与Business Agent均免费提供。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-204c47ce0979"
   },
   {
     "id": "amz-Ng17It8F",
