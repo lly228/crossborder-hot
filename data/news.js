@@ -61,6 +61,110 @@ window.NEWS_DATA = [
     "eventId": "evt-b6e103210fea"
   },
   {
+    "id": "was-q-127263",
+    "date": "2026-12-08",
+    "time": "15:26",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127263",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "亚马逊后台变天了？改卡越来越容易，你的钱包却越来越危险！",
+    "summary": "亚马逊后台变天了？改卡越来越容易，你的钱包却越来越危险！ - 正值年末大促和回款的关键期，你有没有发现，亚马逊后台的一个小动作，正在悄悄放大你的资金风险？ 最近，不少卖家发现，亚马逊修改收款银行卡的流程变简单了。 以前改卡，还得验证旧卡信息，就像给钱包加了把锁；现在倒好，部分账号直接跳过旧卡验证，新卡号一填就能保...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-1330cc4bb1a3"
+  },
+  {
+    "id": "was-q-127262",
+    "date": "2026-12-08",
+    "time": "15:26",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127262",
+    "sourceType": "community",
+    "score": 57,
+    "category": "marketing",
+    "title": "案例分享—关于我如何将一个原本要淘汰的标品打造成礼物爆款？",
+    "summary": "案例分享—关于我如何将一个原本要淘汰的标品打造成礼物爆款？ - 最近恰逢黑五结束，圣诞即将来临，亚马逊礼物季大爆发。本人刚好有一个标品礼物化的打爆经历：将一个评分仅有4.2、在我接手前24年单品年销量不到2万件的产品，做到26年单品年销量突破10万件。于是想发出来抛砖引玉，顺便和大家友好交流一下礼物产品的推广节奏。 ...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销"
+    ],
+    "eventId": "evt-992044a9a4ed"
+  },
+  {
+    "id": "amz-Iu8TtIRi",
+    "date": "2026-12-08",
+    "time": "14:51",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/Iu8TtIRi",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "11月世界物流指数降至51.1 运力连续6个月收紧",
+    "summary": "AMZ123获悉，世界物流指数11月降至51.1，较10月的51.2进一步回落，创近9个月新低。该指数覆盖全球42个经济体的物流活动，50以上代表扩张，当前读数已接近停滞区间。运输运力自6月起已连续6个月持续收紧，仓储活动与业务量仍保持增长态势，物流成本涨幅较10月有所放缓。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-bc55897cf7bd"
+  },
+  {
+    "id": "amz-1RD6xn22",
+    "date": "2026-12-08",
+    "time": "14:40",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/1RD6xn22",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "Wildberries新增哈尔滨银行收款通道，提现费率0.8%",
+    "summary": "AMZ123获悉，Wildberries全新支付系统已正式接入哈尔滨银行，为跨境卖家新增银行直连收款通道。卖家完成绑定后，可将平台余额提现至企业对公账户或法定代表人本人名下的个人银行卡，标准费率为0.8%。接入新系统不影响原有支付方式的正常使用，卖家可自主选择已接入的任意支付系统。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4a9c3a319afd"
+  },
+  {
+    "id": "amz-sHeENgqg",
+    "date": "2026-12-08",
+    "time": "14:30",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/sHeENgqg",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "马士基与中集世联达天津合资物流公司正式开业，堆场面积达12.5万平方米",
+    "summary": "AMZ123获悉，12月8日，马士基与中集世联达合资成立的天津星联物流正式投入运营。新公司依托天津港，配备12.5万平方米集装箱堆场及2万平方米仓储面积，整合了海运与陆侧物流、仓储、报关及分销等核心能力。这是马士基在大中华区首个由其控股的物流合资企业，双方已有逾20年合作基础，此次合资旨在对接马士基全球网络，进一步深化华北及内陆市场的业务布局。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-18940311072e"
+  },
+  {
     "id": "mjzj-g6j0pn855xxc",
     "date": "2026-12-08",
     "time": "13:47",
@@ -122,6 +226,25 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-9905244e1be1"
+  },
+  {
+    "id": "amz-CO7URNV3",
+    "date": "2026-12-08",
+    "time": "13:10",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/CO7URNV3",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "招商轮船全球首艘风帆甲醇双燃料汽车船交付",
+    "summary": "AMZ123获悉，12月8日，招商轮船订造的全球首艘风帆助力甲醇双燃料动力汽车运输船\"沪荣\"轮在招商船舶海门基地完成命名交付，设计载量为7800标准车位，交付后由招商滚装负责运营。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-93ff69a552af"
   },
   {
     "id": "mjzj-g6mher2m56v4",
@@ -697,6 +820,44 @@ window.NEWS_DATA = [
     "eventId": "evt-471d7c493c67"
   },
   {
+    "id": "mjzj-g6m54mbovkzk",
+    "date": "2026-12-08",
+    "time": "10:50",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m54mbovkzk",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8%",
+    "summary": "截至11月，我国外贸进出口总值连续9个月超过4万亿元，展现出强大韧性和活力。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-aac2249676ac"
+  },
+  {
+    "id": "mjzj-g6m51t5jxerk",
+    "date": "2026-12-08",
+    "time": "10:49",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m51t5jxerk",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "海尔智家：1—9月欧洲暖通业务持续快速增长",
+    "summary": "2026年1—9月，公司欧洲暖通业务持续快速增长。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-7979f7d7cc10"
+  },
+  {
     "id": "amz-upOPKxvV",
     "date": "2026-12-08",
     "time": "10:39",
@@ -735,6 +896,67 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-df30f526cdd7"
+  },
+  {
+    "id": "mjzj-g6m3grub7j7k",
+    "date": "2026-12-08",
+    "time": "10:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m3grub7j7k",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "美国平台暴涨75%，正加速招卖家！",
+    "summary": "从第二季度第三方业务增长88%，到第三季度卖家数量翻倍，Kohl’s正在持续扩大第三方业务规模。接下来，随着更多品类和卖家进场，这家美国零售巨头能给卖家带来多大的销售增量，值得关注。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-35cd6275856f"
+  },
+  {
+    "id": "mjzj-g6m2z1bp3qww",
+    "date": "2026-12-08",
+    "time": "10:23",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m2z1bp3qww",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "阿里HappyWan视频模型发布，支持最长45秒视频直出",
+    "summary": "“HappyWan是我们在Wan和HappyHorse基础上，集中人才、算力等核心资源，由ATH多模态生成实验室全新打造的视频生成模型，模型架构全面升级。”阿里方面表示。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-f8c05fe2ec2a"
+  },
+  {
+    "id": "mjzj-g6m2pizckl4w",
+    "date": "2026-12-08",
+    "time": "10:21",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m2pizckl4w",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "千寻智能开源具身基础模型Spirit v1.8，破解“数据虚胖”难题",
+    "summary": "该模型针对操作数据持续增加、能力收益却未必同步增长的“数据虚胖”问题，从数据质量、多样性与训练配比三方面协同改进，目标是让数据增长更有效地转化为机器人操作能力。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-80ae3a914116"
   },
   {
     "id": "190574",
@@ -843,6 +1065,49 @@ window.NEWS_DATA = [
     "eventId": "evt-ef0cb0ce7b37"
   },
   {
+    "id": "mjzj-g6m035tgwzk0",
+    "date": "2026-12-08",
+    "time": "09:54",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m035tgwzk0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "不可跳过的 YouTube 视频广告最长几秒？Google 官方两页写了 15–20、30、60 三个数，同时放行的只有 15 秒",
+    "summary": "2026 年 12 月 6 日（周日），距圣诞还有 19 天。设想一幕（演示场景，不是真实账户）：一个独立站团队剪好一条 30 秒的广告，想投 YouTube 的不可跳过插播广告（Non-skippable in-stream），让观众把整…",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-786a6c4c7c6a"
+  },
+  {
+    "id": "mjzj-g6m0qbiiw934",
+    "date": "2026-12-08",
+    "time": "09:52",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6m0qbiiw934",
+    "sourceType": "media",
+    "score": 81,
+    "category": "policy",
+    "title": "欧盟电池新规倒计时！亚马逊不合规商品或被下架",
+    "summary": "根据亚马逊发布新规，2027年2月18日起，符合适用范围的产品必须满足电池可拆卸要求，否则亚马逊可能停用相关商品Listing。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "政策合规"
+    ],
+    "eventId": "evt-48dc421a3466"
+  },
+  {
     "id": "amz-z3d6NKGD",
     "date": "2026-12-08",
     "time": "09:49",
@@ -863,6 +1128,25 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-a76943f609f0"
+  },
+  {
+    "id": "mjzj-g6lzklkgtl34",
+    "date": "2026-12-08",
+    "time": "09:47",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6lzklkgtl34",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "腾讯取消外部模型额度限制 全员无限制Token积分已恢复",
+    "summary": "这背后是腾讯HR项目组主动在内部社区致歉，承认前期方案调研不充分、未尊重员工工具选择权，同时明确该调整全程和混元团队无关。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c5d29d7d7602"
   },
   {
     "id": "amz-N9zgKkf4",
@@ -928,6 +1212,27 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-8e05bd517c93"
+  },
+  {
+    "id": "mjzj-g6jurhvmgem8",
+    "date": "2026-12-08",
+    "time": "09:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6jurhvmgem8",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊跨境峰会｜六大分论坛，按需解锁增长思路",
+    "summary": "亚马逊跨境峰会｜六大分论坛，按需解锁增长思路",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-24439e7fba87"
   },
   {
     "id": "amz-8VFDPoSK",
@@ -1077,6 +1382,46 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-2d618f022017"
+  },
+  {
+    "id": "mjzj-g6lvnyh9jf28",
+    "date": "2026-12-08",
+    "time": "09:01",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6lvnyh9jf28",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "Keith在美国发案2026-cv-14636，2026-cv-14735，版权画",
+    "summary": "Keith在美国发案2026-cv-14636，2026-cv-14735，版权画",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-e856116a18fb"
+  },
+  {
+    "id": "mjzj-g6lu2nt1ibk0",
+    "date": "2026-12-08",
+    "time": "08:47",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6lu2nt1ibk0",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "香港公司的注册地址突然变要紧了？2026年跨境卖家公司“合规三件套”，缺一件就卡回款",
+    "summary": "香港注册地址政策收紧，影响跨境电商账户稳定性及税务合规，需注意地址真实、税务申报及跨境结算风险。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-2717d8cf6586"
   },
   {
     "id": "amz-47bDqiPX",
