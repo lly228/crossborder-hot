@@ -42,6 +42,27 @@ window.NEWS_DATA = [
     "eventId": "evt-079947306799"
   },
   {
+    "id": "amz-OFryg2k7",
+    "date": "2026-12-09",
+    "time": "17:32",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/OFryg2k7",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "Lululemon拟于2027年上半年退出鞋类业务",
+    "summary": "AMZ123获悉，加拿大运动服装品牌Lululemon计划于2027年上半年正式退出鞋类业务，并将资源集中投入至其认为具备更强竞争优势的品类。公司预计，此次退出将在2026年第四季度产生3000万至3500万美元的相关费用，涵盖库存减记、资产减值及员工补偿等支出。与此同时，公司披露2026财年第三季度经营业绩：营业利润同比下降39%至2.662亿美元，营收同比下降9%至23.4亿美元，同店销售额下降13%。首席执行官海蒂·奥尼尔表示，鞋类目前并非公司具备竞争优势的业务方向。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-46458b547497"
+  },
+  {
     "id": "190594",
     "date": "2026-12-09",
     "time": "16:42",
@@ -160,6 +181,27 @@ window.NEWS_DATA = [
     "eventId": "evt-706bc522fbb1"
   },
   {
+    "id": "amz-HvnxVXcY",
+    "date": "2026-12-09",
+    "time": "15:12",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/HvnxVXcY",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "中远海运开通中国—秘鲁—巴西海空联运通道，全程仅需30天",
+    "summary": "AMZ123获悉，中远海运\"中国—秘鲁—巴西\"海空联运新通道正式贯通。首批从中国电商平台发出的货物已成功运抵巴西圣保罗。货物由上海经海运抵达秘鲁钱凯港后，转乘飞机前往圣保罗，全程压缩至30天，较纯海运缩短约10天；在钱凯港的全部中转作业仅需48小时完成。该产品由中远海控旗下中远海运集运钱凯工作组联合中远海运物流供应链航空物流公司共同设计，以钱凯港为枢纽，衔接\"上海—钱凯\"海运直航与\"秘鲁—巴西\"航空运力。货主可凭单一单号查询全程物流信息，未来该通道还将延伸覆盖南美更多地区。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-5afb83e7418f"
+  },
+  {
     "id": "mjzj-g6qdc2fh3ytc",
     "date": "2026-12-09",
     "time": "15:09",
@@ -179,6 +221,25 @@ window.NEWS_DATA = [
       "知识产权"
     ],
     "eventId": "evt-5ff01a8a2e84"
+  },
+  {
+    "id": "amz-662MfoYf",
+    "date": "2026-12-09",
+    "time": "15:02",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/662MfoYf",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "Thunes携手韩国Hecto开通跨境汇款，覆盖中日英等十余市场",
+    "summary": "AMZ123获悉，跨境支付网络Thunes与韩国金融基础设施服务商Hecto Financial达成合作，通过单一接口为韩国用户提供面向亚洲及欧洲的个人跨境汇款服务。收款市场涵盖孟加拉国、柬埔寨、中国、印尼、日本、马来西亚、尼泊尔、菲律宾、新加坡、斯里兰卡、越南，以及英国和欧盟地区。此次合作将实现韩国金融体系与全球收款网络的互联互通。数据显示，2025年韩国个人汇出汇款规模达143亿美元。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-3d5782bad2e8"
   },
   {
     "id": "mjzj-g6qb4c3tgzcw",
@@ -203,6 +264,46 @@ window.NEWS_DATA = [
     "eventId": "evt-6ac1d5d9d25c"
   },
   {
+    "id": "amz-7THD7QSm",
+    "date": "2026-12-09",
+    "time": "14:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/7THD7QSm",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "阿联酋2027年起现金采购抵扣增值税，单笔限额10万迪拉姆",
+    "summary": "AMZ123获悉，阿联酋财政部发布部长令，自2027年1月1日起，企业以现金支付采购款项并申请抵扣进项增值税，须同时满足两项条件：单笔现金支付金额不超过10万迪拉姆，且任意连续12个月内现金支付累计金额不超过100万迪拉姆。现金支付是指使用纸币、硬币或其他无法经持牌金融机构核验转账的支付方式。企业不得通过故意拆分交易或开具多张发票的方式规避上述限额，并须在联邦税务局要求时提供相应的付款方式证明。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-5cb7a75a0eb1"
+  },
+  {
+    "id": "amz-BaHh1Thk",
+    "date": "2026-12-09",
+    "time": "14:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/BaHh1Thk",
+    "sourceType": "media",
+    "score": 63,
+    "category": "logistics",
+    "title": "eBay按2027年中国法定假期调整物流时效 春节国庆不计工作日",
+    "summary": "AMZ123获悉，eBay将依据2027年中国大陆法定假期对交易处理截止日与承诺送达日进行相应调整。其中，春节假期（2月4日至2月12日）及国庆假期（10月1日至10月3日）将被视为法定假期而非工作日计算。该安排仅适用于商品所在地为中国大陆的交易，海外仓发货订单不在此列。eBay建议受影响的卖家提前正确设置假期模式，或合理调整订单处理时间，以降低买家纠纷风险。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-eed2fc5bfea6"
+  },
+  {
     "id": "mjzj-g6qan6saueps",
     "date": "2026-12-09",
     "time": "14:44",
@@ -225,6 +326,28 @@ window.NEWS_DATA = [
     "eventId": "evt-71a9cdbd9b1a"
   },
   {
+    "id": "amz-xGMga5zQ",
+    "date": "2026-12-09",
+    "time": "14:42",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/xGMga5zQ",
+    "sourceType": "media",
+    "score": 69,
+    "category": "logistics",
+    "title": "亚马逊物流2027年1月5日起涨价 基础费率平均上调6.1%",
+    "summary": "AMZ123获悉，亚马逊自营物流服务Amazon Shipping将于2027年1月5日起上调美国基础运费及多项附加费。基础费率平均涨幅约为6.1%，实际涨幅受包裹重量与配送距离影响，1至5磅轻小包裹的涨幅接近6.5%。偏远地区配送附加费将由每件4.45美元调整至4.70美元，超规尺寸、特定邮编及大件包裹的附加费亦同步上调。此次调价旨在反映运输运营成本的上升及服务持续升级的投入。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-1bd19e1e988e"
+  },
+  {
     "id": "190591",
     "date": "2026-12-09",
     "time": "14:36",
@@ -245,6 +368,27 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-b0380516f4b9"
+  },
+  {
+    "id": "amz-HcFeZIwJ",
+    "date": "2026-12-09",
+    "time": "14:31",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/HcFeZIwJ",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "TikTok Shop官宣2027年上半年进入加拿大，支持直播带货",
+    "summary": "AMZ123获悉，TikTok Shop确认将于2027年上半年正式在加拿大上线，届时将为当地商家新增短视频、直播带货及站内商城等销售渠道。目前，该平台在加拿大拥有超过1600万用户，约61.3万家加拿大中小企业已通过TikTok触达消费者。上线后，消费者可在应用内直接完成下单购买，无需跳转至外部网站，商家亦可借助创作者联盟实现分销。目前，具体上线日期、商家入驻门槛及费率均尚未对外公布。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-098da8e9ba47"
   },
   {
     "id": "mjzj-g6q8u3nmqbr4",
@@ -325,6 +469,28 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-7d9838c99c16"
+  },
+  {
+    "id": "amz-9UECGhL9",
+    "date": "2026-12-09",
+    "time": "13:11",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/9UECGhL9",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "秘鲁钱凯港监管权争议二审裁定不予受理",
+    "summary": "AMZ123获悉，秘鲁钱凯港监管权争议已进入司法程序。钱凯公司在一审获得支持后，二审法院撤销原判，以未穷尽前置行政救济程序为由，裁定宪法保护诉讼不予受理；钱凯公司随即向秘鲁宪法法院提起特别上诉。此次争议的核心在于，OSITRAN是否对由私人投资、私人所有且承担公共服务职能的钱凯港享有全面监管权。钱凯公司主张，现行港口法律框架针对传统公用基础设施及特许经营模式而设，不当然适用于其情形；OSITRAN则坚持认为，凡承担公共服务职能的港口均应纳入其监管体系。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "知识产权"
+    ],
+    "eventId": "evt-4b550c7a28c7"
   },
   {
     "id": "was-q-127277",
@@ -991,6 +1157,47 @@ window.NEWS_DATA = [
     "eventId": "evt-34843d9dc527"
   },
   {
+    "id": "mjzj-g6pr5lnsl79c",
+    "date": "2026-12-09",
+    "time": "10:51",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pr5lnsl79c",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "火了几年的圣诞爆款竟有版权！大批店铺被告，有卖同款的快下架！",
+    "summary": "超300家店铺被告！这些热销品已被律所盯上，不能再卖！",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-afd390d211cc"
+  },
+  {
+    "id": "mjzj-g6qhu8kn6zgg",
+    "date": "2026-12-09",
+    "time": "10:44",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6qhu8kn6zgg",
+    "sourceType": "media",
+    "score": 69,
+    "category": "platform",
+    "title": "亚马逊直接产品验证（DPV）政策重大更新",
+    "summary": "亚马逊直接产品验证（DPV）政策重大更新",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "政策合规"
+    ],
+    "eventId": "evt-7bbf9bb05948"
+  },
+  {
     "id": "190588",
     "date": "2026-12-09",
     "time": "10:30",
@@ -1050,6 +1257,25 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "eventId": "evt-c9570eace259"
+  },
+  {
+    "id": "mjzj-g6po49jl4nb4",
+    "date": "2026-12-09",
+    "time": "10:29",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6po49jl4nb4",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "美西两港超4.3万箱积压，平均滞留超11天，年底美线风险升级",
+    "summary": "美西两港超4.3万箱积压，平均滞留超11天，年底美线风险升级",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-29771f8f395c"
   },
   {
     "id": "amz-3TfrQIht",
@@ -1115,6 +1341,226 @@ window.NEWS_DATA = [
     "eventId": "evt-9651a5268738"
   },
   {
+    "id": "mjzj-g6pmwm3u8glc",
+    "date": "2026-12-09",
+    "time": "10:16",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pmwm3u8glc",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "巴西修订食品补充剂管理法规",
+    "summary": "更新已批准食品补充剂成分清单，新增 L-苏糖酸镁一水合物、甜菜根粉末的水提取物、凝结芽孢杆菌 MTCC 5856 益生菌等 4 种物质。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-138d68a60852"
+  },
+  {
+    "id": "mjzj-g6pmi8wsl6gw",
+    "date": "2026-12-09",
+    "time": "10:14",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pmi8wsl6gw",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "韩国拟修订酒类食品添加剂新规",
+    "summary": "韩国食药部（MFDS）拟修订酒类食品添加剂新规",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-cd56bee9acfc"
+  },
+  {
+    "id": "mjzj-g6pma31z3qio",
+    "date": "2026-12-09",
+    "time": "10:12",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pma31z3qio",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "泰国海关向电商平台通报关税政策",
+    "summary": "泰国海关总署署长攀通表示，电商平台运营商已理解相关规定，并愿意遵守。他呼吁平台加快培训，帮助更多泰国企业开设网店、打造自主品牌，提升本土企业的市场竞争力。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-84f49268481f"
+  },
+  {
+    "id": "mjzj-g6pkf2tmmby8",
+    "date": "2026-12-09",
+    "time": "09:51",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pkf2tmmby8",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊突发异常！大批订单延迟，卖家都懵了！",
+    "summary": "一时间，卖家们也顾不上其他，纷纷开始确认：这到底是自己的店铺出了问题，还是亚马逊后台又出现异常？",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-255ec6f60950"
+  },
+  {
+    "id": "mjzj-g6pk2k3n6txc",
+    "date": "2026-12-09",
+    "time": "09:43",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pk2k3n6txc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "谷歌发布 Nano Banana 3 图像模型：精准创作控制、支持分层编辑",
+    "summary": "针对过去一年用户反馈的痛点进行了多项改进，包括更细粒度的编辑控制、透明背景输出、可靠的角色一致性以及高质量的多轮编辑能力。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-5ae69e52eedc"
+  },
+  {
+    "id": "mjzj-g6piqk2dgkcg",
+    "date": "2026-12-09",
+    "time": "09:34",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6piqk2dgkcg",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "圣诞前同一天把日预算先提到 300 美元又改回 150，当天最多仍可能花 600 美元，本月上限却只按最后一次算",
+    "summary": "2026 年 12 月 7 日（周一），距圣诞还有 18 天。设想一幕（演示场景，不是真实账户）：一家独立站的 Google Ads 搜索系列，日预算一直是 100 美元。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-a5b17db2eb64"
+  },
+  {
+    "id": "mjzj-g6pjecp3e6m8",
+    "date": "2026-12-09",
+    "time": "09:33",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pjecp3e6m8",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "Anthropic收紧安全策略，禁止用户利用Claude研究通用加密标准的漏洞",
+    "summary": "Anthropic 同时警告称，这些更改可能会误伤“部分未违规的工作”，包括与密码学重叠的某些数学研究，但公司将继续努力降低此类情况的发生频率。新的限制并非旨在阻止其他不涉及破解广泛使用算法的加密相关工作。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c6b3ce753d8f"
+  },
+  {
+    "id": "mjzj-g6pim8fe83y8",
+    "date": "2026-12-09",
+    "time": "09:31",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6pim8fe83y8",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "OpenAI 为 Dots 智能体推出专属邮箱，用户可直接通过邮件派发任务",
+    "summary": "Dots 是 OpenAI 对标 Meta Muse 的产品，它们能够在自己的云端电脑上主动完成任务。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-54d13819bce5"
+  },
+  {
+    "id": "mjzj-g6neozwfmayo",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6neozwfmayo",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "参加活动之后订单暴增，为何亏损更大了？",
+    "summary": "亚马逊卖家最期待的事情之一，就是产品突然爆单。尤其是参加促销活动之后，看着后台订单不断跳出来，库存每天快速下降，很多人会觉得：这次活动终于报上了，销量起来了，排名也有希望了。 可活动结束后一算账，结果却让人意外。原本每天卖30单还能赚点钱，参加活动后每天卖300单，最后反而亏了更多。 这并不奇怪。因为促销活动能放大订单，也会放大每一笔订单背后的成本。如果商品原本就没有足够的利润空间，订单越多，亏损可能越大。 真正值得思考的不是“这次活动卖了多少单”，而是“活动结束后，这批订单到底留下了多少钱”。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-d0f029805c82"
+  },
+  {
+    "id": "mjzj-g6petke53pc0",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6petke53pc0",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "跨境店铺每月有几十万销售，增值税却一直零申报，真的没事吗？",
+    "summary": "跨境店铺需明确出口主体、报关和收入归属，避免误判增值税申报。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-b942dd0f4e4f"
+  },
+  {
+    "id": "mjzj-g6neswgrfe2o",
+    "date": "2026-12-09",
+    "time": "09:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6neswgrfe2o",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "海外库存回收价格为什么和零售价差这么多？",
+    "summary": "海外库存交易看起来跨国家、跨仓库、跨物流，但真正落地时无非是三件事：先把货说清楚，再把交易条件说清楚，最后把提货安排清楚。流程越透明，双方后面需要反复沟通的地方越少。 围绕“海外库存回收价格为什么和零售价差这么多”这个问题，真正值得关注的不是某一个固定答案，而是库存所处阶段、继续持有成本以及卖家的下一步计划。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-dd1fb40cc4de"
+  },
+  {
     "id": "amz-DJq0iyUx",
     "date": "2026-12-09",
     "time": "09:29",
@@ -1153,6 +1599,90 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-91c164750cfa"
+  },
+  {
+    "id": "mjzj-g6mq2xmudb7k",
+    "date": "2026-12-09",
+    "time": "09:29",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6mq2xmudb7k",
+    "sourceType": "media",
+    "score": 69,
+    "category": "policy",
+    "title": "亚马逊Q3税务申报从“总数”升级为「逐单明细」",
+    "summary": "亚马逊Q3税务申报从“总数”升级为「逐单明细」",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-adcef02ec6d0"
+  },
+  {
+    "id": "mjzj-g6ngn4dwuj28",
+    "date": "2026-12-09",
+    "time": "09:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6ngn4dwuj28",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "2026亚马逊全球开店跨境峰会即将启幕，在家也能看！",
+    "summary": "2026亚马逊全球开店跨境峰会即将启幕，在家也能看！",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-1631259be7ba"
+  },
+  {
+    "id": "mjzj-g6nj6wehtjb4",
+    "date": "2026-12-09",
+    "time": "09:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6nj6wehtjb4",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "开幕倒计时1周！2026亚马逊全球开店跨境峰会",
+    "summary": "开幕倒计时1周！2026亚马逊全球开店跨境峰会",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-5fa7dba8e419"
+  },
+  {
+    "id": "mjzj-g6mygqmasfls",
+    "date": "2026-12-09",
+    "time": "09:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6mygqmasfls",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "100美元变100比索，亚马逊墨西哥站捅了多大的篓子？",
+    "summary": "亚马逊墨西哥站12月5日出现跨站价格同步异常，多名卖家遭遇低价订单及美国FBA库存占用。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-5c89e43cc27c"
   },
   {
     "id": "190577",
@@ -1359,6 +1889,134 @@ window.NEWS_DATA = [
     "eventId": "evt-7553f4f253af"
   },
   {
+    "id": "mjzj-g6ne7nittwqo",
+    "date": "2026-12-08",
+    "time": "19:09",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6ne7nittwqo",
+    "sourceType": "media",
+    "score": 61,
+    "category": "policy",
+    "title": "同款产品换角度拍摄是否侵权？美国版权登记防侵权策略",
+    "summary": "换角度重拍就能绕过版权？美国判例告诉你：独立重拍不侵权，复刻核心表达必侵权。亚马逊不会主动排查，卖家须主动投诉。仅登记单张照片远远不够，需构建“摄影+平面+三维+汇编”多层保护体系。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "知识产权"
+    ],
+    "eventId": "evt-f6acd9eb2de2"
+  },
+  {
+    "id": "mjzj-g6n57ypnaqkg",
+    "date": "2026-12-08",
+    "time": "17:36",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6n57ypnaqkg",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "Google 广告只想投美国：默认定位也会展示给人在别国、对美国感兴趣的人，排除国家却只排人在那里的人",
+    "summary": "2026 年 12 月 7 日（周一），距圣诞还有 18 天。设想一幕（演示场景，不是真实账户）：一家独立站只发美国，在 Google Ads 里给搜索系列把投放地区设成「美国」，位置选项没动过。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-89070166154b"
+  },
+  {
+    "id": "mjzj-g6n5egv0ndhc",
+    "date": "2026-12-08",
+    "time": "17:26",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6n5egv0ndhc",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "TikTok脚本仿写：AI写出来像通用广告？先把产品信息说清楚",
+    "summary": "AI仿写的TikTok脚本总像通用广告？用抽屉分隔板的教学示例，对照简略与具体两种输入，说明怎样交代商品特点、目标人群、内容重点和拍摄条件，再检查新稿是否贴合自己的商品。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-cc3bb7e0920e"
+  },
+  {
+    "id": "mjzj-g6n5vyqgevpc",
+    "date": "2026-12-08",
+    "time": "17:26",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6n5vyqgevpc",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "拿到TikTok爆款拆解报告后，怎样写出自己的脚本？",
+    "summary": "拿到TikTok爆款拆解报告，下一条脚本还是写不出？用桌面夹灯的教学示例，将分析提示、原片内容和新稿安排逐项对应，再把采用的内容写进产品信息，继续进行AI仿写。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-3a97d6c7ccf7"
+  },
+  {
+    "id": "mjzj-g6n6f05idxc0",
+    "date": "2026-12-08",
+    "time": "17:26",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6n6f05idxc0",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "AI写的TikTok带货脚本，看着挺完整，为什么还是不知道怎么拍？",
+    "summary": "AI写的TikTok带货脚本看着完整，为什么还是不知道怎么拍？用桌面理线夹的教学示例，将参考思路展开为拍摄表，写清镜头动作、口播、取景和准备物品，并保留回答开头问题的关键演示。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-339d301ab921"
+  },
+  {
+    "id": "mjzj-g6n6l2cgl8u8",
+    "date": "2026-12-08",
+    "time": "17:26",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6n6l2cgl8u8",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "同一个商品，TikTok带货视频还能拍什么？从这3个买家问题找思路",
+    "summary": "同一个商品，TikTok带货视频还能拍什么？以宠物窝为教学示例，从清理、尺寸和收货后使用三个买家问题展开，分别准备参考、产品信息与演示材料，用AI仿写不同脚本方向。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-3c86d969045e"
+  },
+  {
     "id": "190581",
     "date": "2026-12-08",
     "time": "17:15",
@@ -1441,6 +2099,27 @@ window.NEWS_DATA = [
     "eventId": "evt-f08417421bea"
   },
   {
+    "id": "mjzj-g6mwosaiypkw",
+    "date": "2026-12-08",
+    "time": "15:54",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6mwosaiypkw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "26-CV-00601 | 166店涉案！荷兰桌游巨头六角恐龙玩具版权+6商标一锅端",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-229b1b4b436a"
+  },
+  {
     "id": "lsch-b8ac68d3",
     "date": "2026-12-08",
     "time": "15:39",
@@ -1458,6 +2137,25 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-b6e103210fea"
+  },
+  {
+    "id": "mjzj-g6mvyfyt81s0",
+    "date": "2026-12-08",
+    "time": "15:38",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6mvyfyt81s0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "26-cv-02612 | 44店在劫难逃？Keith代理女巫手作风铃版权发起TRO收割",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4386206edaa6"
   },
   {
     "id": "was-q-127263",
@@ -45529,7 +46227,7 @@ window.NEWS_DATA = [
       "亚马逊",
       "TikTok Shop"
     ],
-    "eventId": "evt-bfa2a44b9d96"
+    "eventId": "evt-9fbe4dfd9681"
   },
   {
     "id": "mjzj-g3ysvhg6ps00",
@@ -46784,7 +47482,7 @@ window.NEWS_DATA = [
     "action": "",
     "deadline": "",
     "tags": [],
-    "eventId": "evt-c0602fa5617a"
+    "eventId": "evt-5200bd79b348"
   },
   {
     "id": "mjzj-g3xgkquwbjls",
