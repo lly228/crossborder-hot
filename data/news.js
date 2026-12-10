@@ -246,6 +246,25 @@ window.NEWS_DATA = [
     "eventId": "evt-ebd8eafc5a62"
   },
   {
+    "id": "amz-Z09kpe5T",
+    "date": "2026-12-10",
+    "time": "17:23",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/Z09kpe5T",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "俄罗斯标准银行：SBP支付笔数占比升至47%",
+    "summary": "AMZ123获悉，2026年秋季，俄罗斯标准银行收单网络内通过快速支付系统（SBP）完成的购物支付占银行卡支付笔数的47%，2025年同期为43%；按金额计算，该占比由33%上升至43%。同期SBP平均单笔交易金额降至1032卢布，2025年秋季为1089卢布。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c8a6c5483d28"
+  },
+  {
     "id": "mjzj-g6u6su97mrk0",
     "date": "2026-12-10",
     "time": "16:53",
@@ -266,6 +285,25 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-59adeaf30643"
+  },
+  {
+    "id": "190605",
+    "date": "2026-12-10",
+    "time": "16:10",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190605",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "套装卖爆18万刀，代工毛利仅赚5%：礼品工厂如何拿回定价权？",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-78c17739d746"
   },
   {
     "id": "mjzj-g6u25l8d65ts",
@@ -290,6 +328,27 @@ window.NEWS_DATA = [
       "选品"
     ],
     "eventId": "evt-e19a18e8b8eb"
+  },
+  {
+    "id": "amz-gDou3Svb",
+    "date": "2026-12-10",
+    "time": "15:42",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/gDou3Svb",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "俄罗斯零售橄榄油销量一年增长50%",
+    "summary": "AMZ123获悉，俄罗斯零售市场橄榄油销量在一年内增长50%，该品类正逐步走出小众市场。月均销量由2025年11月的72.5万升增至2026年10月的108.9万升，全年销量达1170万升，对应销售额为143亿卢布。同期橄榄油平均单价从617卢布下降至594卢布。全球橄榄产量的恢复与卢布升值共同支撑了市场需求。2026年前十个月，俄罗斯橄榄油进口量约为2.2万吨，同比增长2%，其中来自意大利和西班牙的进口分别增长6%和12%，来自土耳其的进口则下降32%。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-00a9b3c285e4"
   },
   {
     "id": "was-q-127320",
@@ -533,6 +592,27 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "eventId": "evt-cb108f57c87c"
+  },
+  {
+    "id": "mjzj-g6q5l8bg5tds",
+    "date": "2026-12-10",
+    "time": "13:48",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6q5l8bg5tds",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "旗舰店AI导购默认开着，想关掉得找亚马逊提",
+    "summary": "亚马逊将“Brand Stores上的AI体验”更名为“GenAI品牌购物助手体验”，美国站已登录买家在App和移动网页默认开启，高级和奢侈类店铺除外，品牌方无法自行关闭，需通过客户经理或提支持请求；若已关闭“You may also like”，该助手也自动关闭。它会在店铺首页展示“Compare options”“?”等提示词并推荐店内产品。卖家应用手机端确认是否出现、截图留档，并把首页产品标题、类目、材质、场景写具体，避免系统基于模糊信息答错。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-457b8171fb54"
   },
   {
     "id": "mjzj-g6ti154w8c8w",
@@ -877,6 +957,67 @@ window.NEWS_DATA = [
     "eventId": "evt-fcaea5c301e4"
   },
   {
+    "id": "mjzj-g6t9k9duwzy8",
+    "date": "2026-12-10",
+    "time": "10:44",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t9k9duwzy8",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+    "summary": "需要强调的是，文中设想的机器目前仍属假设——这是这句话里唯一令人宽慰的部分。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-8113e6697dfd"
+  },
+  {
+    "id": "mjzj-g6t9fm2xqq68",
+    "date": "2026-12-10",
+    "time": "10:42",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t9fm2xqq68",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊大规模查货源！大疆微软联想牧田四大品牌发难？",
+    "summary": "有卖家表示从没有卖过3C类目，却收到以大疆为受影响品牌的通知。因此，此次事件可能是亚马逊针对上述品牌的一次供应链大排查，不排除部分卖家被误判。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-4ddf8c636411"
+  },
+  {
+    "id": "mjzj-g6r0wdtuvy0w",
+    "date": "2026-12-10",
+    "time": "10:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6r0wdtuvy0w",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "供应商也开始做亚马逊了，贸易型卖家的生意还能怎么做？",
+    "summary": "当原本给自己供货的工厂开始面向海外消费者销售，贸易型卖家很容易产生焦虑：采购成本不如工厂，产品又来自同一条生产线，自己还能留下什么价值？这个问题不能用“工厂不懂运营”轻易回答。供应商能学会运营，卖家也能深化产品与供应链。真正需要重新审视的，是自己在整条交易链上解决了哪些问题。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-3fefbd62838e"
+  },
+  {
     "id": "amz-euQJUqwD",
     "date": "2026-12-10",
     "time": "10:21",
@@ -976,6 +1117,103 @@ window.NEWS_DATA = [
     "eventId": "evt-52e4d6937a7f"
   },
   {
+    "id": "mjzj-g6r0s65fcmio",
+    "date": "2026-12-10",
+    "time": "10:20",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6r0s65fcmio",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "失真的亚马逊主图，正在导致一部分客户流失",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-8c58af9d65a7"
+  },
+  {
+    "id": "mjzj-g6t7bojdg0lc",
+    "date": "2026-12-10",
+    "time": "10:18",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t7bojdg0lc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "谷歌入局个人AI助手赛道，推出Gemini Minis",
+    "summary": "借助这一功能，用户可以将复杂项目拆分为多个并行工作流程，并把需要持续执行的任务分配给已连接的各类工具。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-0afe0030c694"
+  },
+  {
+    "id": "mjzj-g6t75r20uy2o",
+    "date": "2026-12-10",
+    "time": "10:17",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t75r20uy2o",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "OpenAI 公布ChatGPT单次查询能耗数据：耗电中位数约 0.33 瓦时",
+    "summary": "OpenAI 认为，这是“业内首个同时报告数据中心现场耗水量，以及为生成 AI 回复所耗电力的间接耗水量的研究”。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-f5111d40b854"
+  },
+  {
+    "id": "mjzj-g6t70dcktdz4",
+    "date": "2026-12-10",
+    "time": "10:16",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t70dcktdz4",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "OpenAI 在ChatGPT中上线新的干预机制，可自动发出警告并终止有害对话",
+    "summary": "OpenAI 宣布在 ChatGPT 聊天机器人中上线新的干预机制，以便更快速地阻断“潜在有害的互动”。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-6fc81da0a48e"
+  },
+  {
+    "id": "mjzj-g6t6vtmbx98g",
+    "date": "2026-12-10",
+    "time": "10:13",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t6vtmbx98g",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "Anthropic 推出 Explore 页面",
+    "summary": "用户看到合适的共享作品后，点击这个按钮即可生成一份私有副本，再让 Claude 按需求调整。用户和团队不必再从零开始，也不用重复开发相似的工具。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-a2719ea05b0f"
+  },
+  {
     "id": "amz-DiygLKwy",
     "date": "2026-12-10",
     "time": "10:11",
@@ -995,6 +1233,82 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-cc7ae1296144"
+  },
+  {
+    "id": "190604",
+    "date": "2026-12-10",
+    "time": "10:10",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190604",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "辛巴达创始人& CEO 大风确认出席2027雨果大会",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-df37b05fde04"
+  },
+  {
+    "id": "mjzj-g6t67x6ok0lc",
+    "date": "2026-12-10",
+    "time": "10:06",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t67x6ok0lc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "出口飙涨超1300%！国产爆款，全球下单",
+    "summary": "截至今年10月，企业累计出货量超13万台，服务终端客户超5万家，产品销往全球85个国家和地区，覆盖澳大利亚、加拿大等19个APEC成员经济体。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-6bfddbc7af5b"
+  },
+  {
+    "id": "mjzj-g6t62txc8ow0",
+    "date": "2026-12-10",
+    "time": "10:05",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t62txc8ow0",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "博通 上调AI收入预期 公司股价盘后上涨",
+    "summary": "料将于2028年扩大生产规模，而更新、更复杂的芯片能带来更高售价。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4c91ed359291"
+  },
+  {
+    "id": "mjzj-g6t5zwymc4jk",
+    "date": "2026-12-10",
+    "time": "10:02",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t5zwymc4jk",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "美联储宣布加息25个基点，特朗普：应该降息！美联储正在竭尽所能，扼杀美国历史上可能最伟大的经济",
+    "summary": "美联储官员释放出将继续加息的信号。根据与利率决议同时公布的最新经济预测，美联储决策者对于2027年再加息两次还是三次，意见几乎各占一半，每次加息幅度均为25个基点。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-2550aa90ad03"
   },
   {
     "id": "amz-7qjFP0i3",
@@ -1019,6 +1333,25 @@ window.NEWS_DATA = [
     "eventId": "evt-b23a6a594039"
   },
   {
+    "id": "190603",
+    "date": "2026-12-10",
+    "time": "10:01",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190603",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "封号潮五年后，跨境大佬们把货都搬去哪了？",
+    "summary": "",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-9237e9883e14"
+  },
+  {
     "id": "amz-gAyhTsmv",
     "date": "2026-12-10",
     "time": "10:00",
@@ -1040,6 +1373,211 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-b9d2d66fc57e"
+  },
+  {
+    "id": "mjzj-g6t5h4kc62v4",
+    "date": "2026-12-10",
+    "time": "09:58",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t5h4kc62v4",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "人民币兑美元中间价较上日调升28点至6.7053，升幅创2026年10月16日以来最大！",
+    "summary": "​美联储点阵图显示，18名美联储官员中，有9位认为到2027年底应加息两次，有8位认为到2027年底应加息三次，有1位认为到2027年底应降息两次。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-922831ad1abc"
+  },
+  {
+    "id": "mjzj-g6t5zg7ev400",
+    "date": "2026-12-10",
+    "time": "09:54",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t5zg7ev400",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "抢占北美跨年流量！主推家庭+派对组合单",
+    "summary": "​跨年的消费逻辑，其实特别简单：大家买单，买的不是商品本身，是一张能发社交平台的跨年合影。在北美社交圈，跨年消费早就浓缩成三类刚需：穿在身上的、举在手里的、拍进照片里的。而SDS定制，刚好踩中这波节点红利，帮卖家抓住家庭、派对、小型聚会这几大高转化人群。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-765f62e730cf"
+  },
+  {
+    "id": "mjzj-g6t56lnhnjls",
+    "date": "2026-12-10",
+    "time": "09:49",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t56lnhnjls",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "WorkBuddy宣布接入 苹果 Keynote、Pages、Numbers“办公三件套”",
+    "summary": "在 Mac 上通过 Apple 提供的 MCP（模型上下文协议），可以直接读取和编辑已经在应用里打开的文件。在对话中提出的修改，将实时显示在原App窗口里，无需来回粘贴。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-0e30cac296d6"
+  },
+  {
+    "id": "mjzj-g6t5e9vtfksg",
+    "date": "2026-12-10",
+    "time": "09:48",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t5e9vtfksg",
+    "sourceType": "media",
+    "score": 75,
+    "category": "policy",
+    "title": "美国IOR新规1月5日生效！外国进口商需要提前准备哪些资料？",
+    "summary": "2027年1月5日起，美国海关与边境保护局（CBP）针对境外进口商记录主体（Foreign Importer of Record，简称Foreign IOR）的新规将正式生效。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-7e0629b4bf39"
+  },
+  {
+    "id": "mjzj-g6t4ha9ld4ao",
+    "date": "2026-12-10",
+    "time": "09:47",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t4ha9ld4ao",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "阿里成立企业AI事业部，90后高管陈宇森再扩权",
+    "summary": "在组织安排上，丁宇负责千问办公和Qoder的产研工作，同时在技术线上汇报给集团CTO吴泽明",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-7fea17bbf327"
+  },
+  {
+    "id": "190602",
+    "date": "2026-12-10",
+    "time": "09:43",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190602",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "卖家注意！亚马逊又迎来2项新变化，成本或将上涨",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-6133ba960386"
+  },
+  {
+    "id": "mjzj-g6t34qb7sc8w",
+    "date": "2026-12-10",
+    "time": "09:34",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t34qb7sc8w",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "圣诞前复盘最近 7 天的 Google 广告：转化成本可能被转化延迟抬高，演示算例里 50 美元看成了约 69 美元",
+    "summary": "2026 年 12 月 8 日（周二），距圣诞还有 17 天。设想一幕（演示场景，不是真实账户）：一个独立站在 12 月 8 日早上拉 Google Ads 报表，最近 7 天（12 月 1 日到 7 日）的单次转化成本比目标高出一大截，运…",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-7a3ffe175b8a"
+  },
+  {
+    "id": "mjzj-g6t359fyaghs",
+    "date": "2026-12-10",
+    "time": "09:32",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6t359fyaghs",
+    "sourceType": "media",
+    "score": 69,
+    "category": "logistics",
+    "title": "亚马逊CPF绿标申报规则调整：2027年2月起，GTIN替代ASIN",
+    "summary": "气候承诺友好（Climate Pledge Friendly，CPF）绿标，是木质、纸制、包装类跨境商品争取平台流量扶持的重要抓手。持有 FSC 森林认证的产品拿到绿标后，能获得专属展示位与绿色背书，在同类目中更容易建立信任差。 近期 FSC 国际更新了亚马逊 CPF 项目的申报指引，产品识别码一项发生实质调整：自 2027 年 2 月起，FSC 认证产品申报门户只接受 GTIN，不再受理 ASIN 提交。做木制品、纸制品、包装品类的卖家，新增申报和存量绿标维护都会受影响。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销",
+      "选品"
+    ],
+    "eventId": "evt-3b4919e73238"
+  },
+  {
+    "id": "190600",
+    "date": "2026-12-10",
+    "time": "09:19",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190600",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "知名歌手“猫王”IP发起TRO！这些单词通通不能用！",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-ef0d3053e765"
+  },
+  {
+    "id": "mjzj-g6sz04porl6o",
+    "date": "2026-12-10",
+    "time": "08:48",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6sz04porl6o",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "一文读懂跨境电商企业如何申请出口退税？",
+    "summary": "文章总结：跨境电商退税需确认资格、选择监管方式、按五步流程申报，注意流程细节与单证齐全。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-54fccf6352a0"
   },
   {
     "id": "amazon-forum-33aab8d4-43d5-4ada-92fd-de90bfe79782",
@@ -1097,6 +1635,28 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-1ed29a35e73e"
+  },
+  {
+    "id": "mjzj-g6r68bncpbsw",
+    "date": "2026-12-09",
+    "time": "19:52",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6r68bncpbsw",
+    "sourceType": "media",
+    "score": 65,
+    "category": "policy",
+    "title": "圣诞卖家，平台专利投诉操作指南",
+    "summary": "黑五后全在卷价，不如用自有权利清同款。这篇讲清楚亚马逊美欧站点：商标、外观设计、版权、发明 / 实用新型分别走哪个入口、要备什么材料、各有哪些前置条件，照着走不白投。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "知识产权"
+    ],
+    "eventId": "evt-61fdc4f2dfdc"
   },
   {
     "id": "190592",
@@ -47195,7 +47755,7 @@ window.NEWS_DATA = [
     "tags": [
       "亚马逊"
     ],
-    "eventId": "evt-baa9a40baf95"
+    "eventId": "evt-f7e8d3ab33cb"
   },
   {
     "id": "amz-MD0oEaTE",
@@ -49836,7 +50396,7 @@ window.NEWS_DATA = [
       "政策合规",
       "物流仓储"
     ],
-    "eventId": "evt-7f32a4310f5f"
+    "eventId": "evt-6f3e45440db4"
   },
   {
     "id": "190032",
@@ -51176,7 +51736,7 @@ window.NEWS_DATA = [
       "Shopee",
       "选品"
     ],
-    "eventId": "evt-fb8439e639f2"
+    "eventId": "evt-4b9f878cd2b4"
   },
   {
     "id": "amz-rr9ef1sF",
