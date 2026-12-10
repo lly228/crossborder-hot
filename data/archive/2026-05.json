@@ -1041,6 +1041,27 @@
     "eventId": "evt-473bc7eb43ba"
   },
   {
+    "id": "was-q-119893",
+    "date": "2026-05-20",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/119893",
+    "sourceType": "community",
+    "score": 61,
+    "category": "policy",
+    "title": "亚马逊报送给税局的2026年Q1数据出现严重错误？",
+    "summary": "亚马逊报送给税局的2026年Q1数据出现严重错误？ - （美国站）2026年 Q1 的销售额为 250 万，减去退款后的净销售额（RMB）为 230 多万，这也就是亚马逊报送给税局的销售额。这个和我自己核对的配送货件订单数据基本没什么差异。但是！但是！！！它报送给税局的“支付给平台的佣金、服务费合计金额（RMB...”",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-b6e804068787"
+  },
+  {
     "id": "was-q-119848",
     "date": "2026-05-19",
     "time": "00:00",
