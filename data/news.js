@@ -1437,6 +1437,108 @@ window.NEWS_DATA = [
     "eventId": "evt-56da2ee5cbd0"
   },
   {
+    "id": "mjzj-g6wobhbt4c8w",
+    "date": "2026-12-11",
+    "time": "09:40",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6wobhbt4c8w",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "报告称，AI造成初级岗位流失，每年或让美国经济损失110亿美元",
+    "summary": "Implan 的测算依托人口普查局一份工作论文的估算：自 OpenAI 在 2022 年底推出 ChatGPT 以来，受 AI 影响行业的美国雇主少招了 15.9 万名 22–24 岁年轻人。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-484e5e57548b"
+  },
+  {
+    "id": "mjzj-g6wo71sfl2ps",
+    "date": "2026-12-11",
+    "time": "09:39",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6wo71sfl2ps",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "Anthropic更新风险报告，上调AI失控与自动化研发风险评级",
+    "summary": "其最新内部模型Model 7在能力上远超8月份《风险报告》中所涉及的模型，使得其更难像过去那样对评估结果保持高度确信。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-24f717bbe517"
+  },
+  {
+    "id": "mjzj-g6uvnzw8t3pc",
+    "date": "2026-12-11",
+    "time": "09:35",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6uvnzw8t3pc",
+    "sourceType": "media",
+    "score": 69,
+    "category": "platform",
+    "title": "竞争对手突然降价，亚马逊卖家到底该不该跟？",
+    "summary": "早上打开页面，发现主要竞争对手降了几美元，团队的第一反应常常是赶紧跟价，担心订单被拿走。但同样的降价，可能来自短期活动、清库存、成本变化或长期策略调整。是否跟进，需要同时判断消费者选择、自己的成本与库存，以及变化持续的可能性，而不能只看两个前台数字谁更低。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-989ae6d74ce5"
+  },
+  {
+    "id": "mjzj-g6uvivfm8utc",
+    "date": "2026-12-11",
+    "time": "09:33",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6uvivfm8utc",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "关键词的堆砌，无法堆砌出一款受欢迎的产品",
+    "summary": "做亚马逊的卖家，对关键词一定不陌生。上架之前先查搜索量，写标题时想把热门词全部放进去，五点描述也尽量覆盖，后台搜索词更是恨不得一个空格都不浪费。 有些卖家甚至会反复修改Listing：今天加一个大词，明天补一组长尾词，过几天发现流量没有起色，又重新排列标题。忙了半个月，关键词表越来越长，订单却没见增长。 于是，一个很现实的问题出现了：明明产品已经覆盖了不少关键词，为什么消费者还是不愿意买？ 原因并不复杂。关键词可以帮助消费者找到商品，却不能替商品回答一个更重要的问题：我为什么要买你这一款？",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销"
+    ],
+    "eventId": "evt-efb2efa0727b"
+  },
+  {
+    "id": "mjzj-g6um8dkik3cw",
+    "date": "2026-12-11",
+    "time": "09:33",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6um8dkik3cw",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "【收藏】2027亚马逊新卖家资质审核（SIV）全攻略",
+    "summary": "为了保护买家和卖家在亚马逊商城的安全，亚马逊需要验证企业和个人信息。因此您在完成注册信息填写后会进入卖家资质审核环节，今天小编为您梳理资质审核具体流程和注意事项，助您高效完成审核，快速开启全球生意！",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-08c6ecb0540a"
+  },
+  {
     "id": "190608",
     "date": "2026-12-11",
     "time": "09:27",
@@ -1476,6 +1578,49 @@ window.NEWS_DATA = [
       "知识产权"
     ],
     "eventId": "evt-586116c736a5"
+  },
+  {
+    "id": "mjzj-g6u1ueaxt0cg",
+    "date": "2026-12-11",
+    "time": "09:01",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6u1ueaxt0cg",
+    "sourceType": "media",
+    "score": 69,
+    "category": "marketing",
+    "title": "广告后台把入口合并了：预算和报表，不用再来回切了",
+    "summary": "亚马逊广告12月8日更新推出Campaign Manager beta总入口，将搜索、展示、视频广告的预算、投放与报表整合到一个界面，减少多入口切换和预算撞车。beta为灰度开放，看到入口即可用；大促期间不宜切换，新旧报表归因口径可能不一致，需看清页面标注。卖家可先用小预算活动试新入口，投放逻辑不变，仍应每周关注高花费词、差转化广告组和有点击无转化词；广告跑不动时先看产品力与评价，冲量站外提报需先算保本采购价。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销"
+    ],
+    "eventId": "evt-11f22e54c36f"
+  },
+  {
+    "id": "mjzj-g6wjq477sydc",
+    "date": "2026-12-11",
+    "time": "08:51",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g6wjq477sydc",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "深圳卖家2,000 块注册香港公司，省了 16.5 万税，最后赔进去 60 万",
+    "summary": "香港注册公司税务成本高， SCR 税率高，合规风险大，2026 年 SCR 可能扩展至非香港公司，需申报实益拥有人信息。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-ff9ffa2a0267"
   },
   {
     "id": "mjzj-g6uhasc09x4w",
@@ -45021,7 +45166,7 @@ window.NEWS_DATA = [
       "速卖通",
       "物流仓储"
     ],
-    "eventId": "evt-5776618fa7d6"
+    "eventId": "evt-55ef28ce6055"
   },
   {
     "id": "mjzj-g45xpd5mjvgg",
@@ -50701,7 +50846,7 @@ window.NEWS_DATA = [
       "Shopee",
       "广告营销"
     ],
-    "eventId": "evt-333e02eb0ee3"
+    "eventId": "evt-0d3c4cd93a28"
   },
   {
     "id": "190038",
@@ -51396,7 +51541,7 @@ window.NEWS_DATA = [
       "速卖通",
       "物流仓储"
     ],
-    "eventId": "evt-5776618fa7d6"
+    "eventId": "evt-55ef28ce6055"
   },
   {
     "id": "amz-eM93giJ6",
