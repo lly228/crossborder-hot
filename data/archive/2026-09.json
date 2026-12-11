@@ -31205,6 +31205,25 @@
     "eventId": "evt-9bc17bd850a3"
   },
   {
+    "id": "amazon-forum-da850a57-839d-4e38-a96f-298dbc450b69",
+    "date": "2026-09-11",
+    "time": "01:02",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/da850a57-839d-4e38-a96f-298dbc450b69",
+    "sourceType": "official",
+    "score": 60,
+    "category": "market",
+    "title": "New requirements for product bundles starting January 11",
+    "summary": "Effective January 11, 2027, we’re updating the product bundling policy so that most product bundles listed as a single ASIN must be packaged by the original manufacturer or brand. We’re also removing some of the previous bundle restrictions. These updates protect customers and your business by ensuring product bundles are authentic and safe. When customers trust the products they receive, they can make more confident purchasing decisions. Bundles that aren’t packaged by the original manufacturer",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-d98f092e1288"
+  },
+  {
     "id": "188806",
     "date": "2026-09-10",
     "time": "20:57",
