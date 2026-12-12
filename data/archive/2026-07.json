@@ -20049,6 +20049,27 @@
     "eventId": "evt-af2965c3166b"
   },
   {
+    "id": "was-q-121741",
+    "date": "2026-07-02",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/121741",
+    "sourceType": "community",
+    "score": 47,
+    "category": "logistics",
+    "title": "翻新后FBA链接显示库存但不可售，客服刷新无效",
+    "summary": "翻新后FBA链接显示库存但不可售，客服刷新无效 - 我是正常翻新路径。上架完旧SKU、新ASIN的链接后，请求映射的时候，case 界面直接显示已经匹配好了，不需要映射，所以我就没开 case 了。我就把这个链接从 FBM 转为 FBA。 一直显示有库存（无预留库存），但是链接是不可售缺货状态。我开了 c...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-d60ae4207572"
+  },
+  {
     "id": "187201",
     "date": "2026-07-01",
     "time": "18:24",
