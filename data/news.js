@@ -43134,7 +43134,7 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "ref": "https://www.amz123.com/kx/CGEcZcJ6",
-    "eventId": "evt-2b674cda5672"
+    "eventId": "evt-9ef8b1bb512f"
   },
   {
     "id": "mjzj-g4g5k2l4jsow",
@@ -43880,7 +43880,7 @@ window.NEWS_DATA = [
       "速卖通",
       "广告营销"
     ],
-    "eventId": "evt-2b674cda5672"
+    "eventId": "evt-9ef8b1bb512f"
   },
   {
     "id": "amz-DlfkSyA1",
@@ -45727,7 +45727,7 @@ window.NEWS_DATA = [
       "速卖通",
       "物流仓储"
     ],
-    "eventId": "evt-55ef28ce6055"
+    "eventId": "evt-9ef8b1bb512f"
   },
   {
     "id": "mjzj-g45xpd5mjvgg",
@@ -48896,7 +48896,7 @@ window.NEWS_DATA = [
       "物流仓储"
     ],
     "ref": "https://www.amz123.com/kx/TsMgmLro",
-    "eventId": "evt-b009f885cc7d"
+    "eventId": "evt-b82c28981c89"
   },
   {
     "id": "mjzj-g41i7xnr0xds",
@@ -48919,7 +48919,7 @@ window.NEWS_DATA = [
       "Lazada"
     ],
     "ref": "https://www.amz123.com/t/xIvpHyC6",
-    "eventId": "evt-fbc97fe384d2"
+    "eventId": "evt-a5794cf9dc86"
   },
   {
     "id": "mjzj-g41i5m20vaps",
