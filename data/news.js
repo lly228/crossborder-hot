@@ -21,6 +21,25 @@ window.NEWS_DATA = [
     "eventId": "evt-223252526153"
   },
   {
+    "id": "amz-p2dfG2ba",
+    "date": "2026-12-13",
+    "time": "14:25",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/p2dfG2ba",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "美墨世界贸易桥周六通关试点延期90天，4周货车过境17.7万辆",
+    "summary": "AMZ123获悉，美国得州拉雷多世界贸易桥周六延长通关试点将再度延期90天，延续至2026年3月6日。拉雷多市已批准上述延期安排，周六商业通关时段为早8时至晚7时，较原时段增加3小时。该试点于今年9月5日正式启动，延期后累计运行时间约达6个月，为评估周末延长通关的长期需求提供了更为充分的数据支撑。11月8日至12月5日期间，该桥货车过境总量为177238辆，其中周六过境18668辆，周六日均过境4667辆，占8个口岸货车过境总量336201辆的53%。若该措施转为永久性安排，承运商可规避工作日通关高峰，从而提升设备利用效率、缓解边境拥堵状况。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-ade3b8f1c9e3"
+  },
+  {
     "id": "was-q-127397",
     "date": "2026-12-13",
     "time": "14:21",
@@ -45034,7 +45053,7 @@ window.NEWS_DATA = [
       "速卖通",
       "物流仓储"
     ],
-    "eventId": "evt-655a567556b0"
+    "eventId": "evt-a6933b707d07"
   },
   {
     "id": "190092",
@@ -45911,7 +45930,7 @@ window.NEWS_DATA = [
     "action": "",
     "deadline": "",
     "tags": [],
-    "eventId": "evt-35d0d8bf7267"
+    "eventId": "evt-06d442677c0f"
   },
   {
     "id": "amz-qDYv7x8l",
@@ -45951,7 +45970,7 @@ window.NEWS_DATA = [
     "action": "",
     "deadline": "",
     "tags": [],
-    "eventId": "evt-618f91a81f93"
+    "eventId": "evt-06d442677c0f"
   },
   {
     "id": "amz-PT5AlakD",
@@ -45989,7 +46008,7 @@ window.NEWS_DATA = [
     "action": "",
     "deadline": "",
     "tags": [],
-    "eventId": "evt-35d0d8bf7267"
+    "eventId": "evt-06d442677c0f"
   },
   {
     "id": "amz-dL5Kc0qa",
@@ -47358,7 +47377,7 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "ref": "https://www.amz123.com/kx/hjdsdWkt",
-    "eventId": "evt-b13c5b21f716"
+    "eventId": "evt-6d795927b217"
   },
   {
     "id": "mjzj-g45196fh1ibl",
@@ -47875,7 +47894,7 @@ window.NEWS_DATA = [
       "TikTok Shop",
       "政策合规"
     ],
-    "eventId": "evt-655a567556b0"
+    "eventId": "evt-a6933b707d07"
   },
   {
     "id": "mjzj-g44qutwusjk0",
