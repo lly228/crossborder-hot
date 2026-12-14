@@ -147,6 +147,25 @@ window.NEWS_DATA = [
     "eventId": "evt-41c885dc9457"
   },
   {
+    "id": "amz-5oyt2HmF",
+    "date": "2026-12-14",
+    "time": "16:56",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/5oyt2HmF",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "俄罗斯第50周新电动汽车销量达1273辆创历史纪录",
+    "summary": "AMZ123获悉，俄罗斯第50周新电动汽车销量达到1273辆，创下市场观测以来的历史最高纪录。当周纯电动汽车（BEV）市场份额升至4.7%，而10月及11月该比例仅为3%。销量排名首位的是中国品牌Changan Qiyuan Q05，共售出405辆；俄罗斯跨界车UMO5以320辆的成绩重回第二位，中国组装的Toyota BZ3X以198辆位列第三。Evolute I-Joy和I-Sky分别售出125辆和25辆，前五名车型合计占据新电动汽车市场份额的84%。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-8f2f947dedc4"
+  },
+  {
     "id": "lsch-e04362f6",
     "date": "2026-12-14",
     "time": "16:53",
@@ -1030,6 +1049,63 @@ window.NEWS_DATA = [
     "eventId": "evt-7389c614c1b6"
   },
   {
+    "id": "mjzj-g77izs2rss1s",
+    "date": "2026-12-14",
+    "time": "10:40",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77izs2rss1s",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "Kimi与华为昇腾完成K3.1Pro超节点训推适配",
+    "summary": "12月1日，DeepSeek开源了V4.1 Flash在华为昇腾芯片上的推理代码。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-faea0e1b3178"
+  },
+  {
+    "id": "mjzj-g77iw2li4mbk",
+    "date": "2026-12-14",
+    "time": "10:38",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77iw2li4mbk",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "纳斯达克 100指数调整：Anthropic进， CoreWeave 出",
+    "summary": "以下五家公司将被纳入该指数：Anthropic（ANT）、通用汽车（GM）、希尔顿全球控股（HLT）、金佰利（KMB）以及Medline（MDLN）。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4984f71ee7e0"
+  },
+  {
+    "id": "mjzj-g77ipw9wgnpc",
+    "date": "2026-12-14",
+    "time": "10:37",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77ipw9wgnpc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "可灵AI 4.5 preview模型已开启内测",
+    "summary": "据了解，可灵AI 4.5 preview模型可支持45秒画面内容直出。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-01fdf7fa0a86"
+  },
+  {
     "id": "amz-O8hadKaN",
     "date": "2026-12-14",
     "time": "10:34",
@@ -1047,6 +1123,28 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-89423e0a9e6b"
+  },
+  {
+    "id": "mjzj-g77jixqzjls0",
+    "date": "2026-12-14",
+    "time": "10:34",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77jixqzjls0",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "货代有救了！美国IOR新规延期至5月",
+    "summary": "也牛团队熟悉美国海关及清关行的核验流程，相关美国本土法人配合度很高，可以提供长期维护及后续核验支持，根据不同客户的实际业务，提供相应的配套方案。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-51d0e0838d87"
   },
   {
     "id": "amz-SexCJX8h",
@@ -1091,6 +1189,25 @@ window.NEWS_DATA = [
     "eventId": "evt-0a2359da2e3f"
   },
   {
+    "id": "mjzj-g77hm7r3xji8",
+    "date": "2026-12-14",
+    "time": "10:24",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77hm7r3xji8",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "“微面科技”完成超亿元天使轮融资",
+    "summary": "可从普通摄像头视频中实时提取超过120项指标，覆盖心率、心率变异性（HRV）、呼吸率、面部动作单元、眼动特征、情绪维度及语音特征等。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-5fd6cf6eede1"
+  },
+  {
     "id": "lsch-d4dcabff",
     "date": "2026-12-14",
     "time": "10:23",
@@ -1127,6 +1244,27 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-a2dba5e64dcf"
+  },
+  {
+    "id": "mjzj-g77fxuu8qigw",
+    "date": "2026-12-14",
+    "time": "10:06",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77fxuu8qigw",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊用AI优化代码大幅砍内存需求冲击内存厂商",
+    "summary": "技术上直接绕开了传统内存扩容的老路，对上游内存厂商的出货预期会形成直接冲击，也给全行业的资源降本提供了可复制的新路径。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-e03748754bf4"
   },
   {
     "id": "amz-xoM0OhP4",
@@ -1174,6 +1312,68 @@ window.NEWS_DATA = [
     "eventId": "evt-8dd7cb9920d2"
   },
   {
+    "id": "mjzj-g77fr6s9iww0",
+    "date": "2026-12-14",
+    "time": "10:02",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77fr6s9iww0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "OpenAI推迟公布首款消费级硬件设备，亮相时间由2026年延至2027年",
+    "summary": "据此前消息，该公司首款消费级硬件可能是一款无屏幕便携式智能音箱，旨在成为家庭中的人性化AI伴侣，目前仍在开发中。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-e03ab3e33886"
+  },
+  {
+    "id": "mjzj-g747mwb3lv5s",
+    "date": "2026-12-14",
+    "time": "10:00",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g747mwb3lv5s",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊爆单了，毛利润只有5%，是什么吸走了利润？",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-0139ce21d663"
+  },
+  {
+    "id": "mjzj-g75j9p671l34",
+    "date": "2026-12-14",
+    "time": "10:00",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g75j9p671l34",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "2027美国站FBA新政倒计时50天：181天+仓储费跳涨3.6倍，滞销库存怎么清？",
+    "summary": "2月1日起按库龄收仓储费，181天+费用翻倍！附50天站外清货与新品红利指南。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-6991b17e191b"
+  },
+  {
     "id": "amz-YKRNziCA",
     "date": "2026-12-14",
     "time": "09:54",
@@ -1216,6 +1416,67 @@ window.NEWS_DATA = [
     "eventId": "evt-d99697c6efea"
   },
   {
+    "id": "mjzj-g77elu1ull34",
+    "date": "2026-12-14",
+    "time": "09:50",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77elu1ull34",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "OpenAI新旗舰模型发布 奥特曼致歉前作性价比碾压竞品",
+    "summary": "CEO山姆·奥特曼公开致歉前作表现拉胯，直言团队“真的回来了”，官方否认赶工是因为前作市场反响平淡。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-be2ebf8c70dc"
+  },
+  {
+    "id": "mjzj-g77fmvzqjmrk",
+    "date": "2026-12-14",
+    "time": "09:48",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77fmvzqjmrk",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊官宣葡萄牙新站，2027年上线！",
+    "summary": "2026年12月10日，亚马逊正式宣布，计划于2027年推出葡萄牙专属线上商城 Amazon.pt，进一步拓展葡萄牙市场。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-36a84490bea3"
+  },
+  {
+    "id": "mjzj-g71tsobjkmww",
+    "date": "2026-12-14",
+    "time": "09:45",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g71tsobjkmww",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "产品一上架，就能开启手动精准关键词广告？",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-8d6b7f00e8e6"
+  },
+  {
     "id": "190629",
     "date": "2026-12-14",
     "time": "09:43",
@@ -1235,6 +1496,91 @@ window.NEWS_DATA = [
     "eventId": "evt-0ca7353776ff"
   },
   {
+    "id": "mjzj-g747hfsl6tj4",
+    "date": "2026-12-14",
+    "time": "09:40",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g747hfsl6tj4",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "亚马逊选品的关键，不是复制爆款，而是发现需求",
+    "summary": "",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "选品"
+    ],
+    "eventId": "evt-18e445145cd4"
+  },
+  {
+    "id": "mjzj-g747rxxwbe2o",
+    "date": "2026-12-14",
+    "time": "09:37",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g747rxxwbe2o",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "一批海外库存到底值多少钱？决定价格的是这几个因素",
+    "summary": "第一次做海外库存回收，很多卖家最关心的不是理论，而是具体怎么操作：要发什么资料、什么时候能报价、仓库要不要打托、卡车谁安排、付款怎么确认。其实把流程拆开以后，并没有想象中复杂。 围绕“一批海外库存到底值多少钱决定价格的是这几个因素”这个问题，真正值得关注的不是某一个固定答案，而是库存所处阶段、继续持有成本以及卖家的下一步计划。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-236fd98c4684"
+  },
+  {
+    "id": "mjzj-g754owq4cr28",
+    "date": "2026-12-14",
+    "time": "09:36",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g754owq4cr28",
+    "sourceType": "media",
+    "score": 69,
+    "category": "policy",
+    "title": "亚马逊DPV更新！多家机构一键比价，合规验证更省心",
+    "summary": "商品被要求做合规测试或报告验证时，您可能要一家家联系检测机构、问报价、再比价。 现在，在亚马逊直接验证（DPV）里，您可以在卖家平台一次向多家机构询价，比完价再下单。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "政策合规"
+    ],
+    "eventId": "evt-0d8f8976516e"
+  },
+  {
+    "id": "mjzj-g70b5zr7ma68",
+    "date": "2026-12-14",
+    "time": "09:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g70b5zr7ma68",
+    "sourceType": "media",
+    "score": 69,
+    "category": "policy",
+    "title": "亚马逊西班牙站新规，12月24日前完成，仅有NIF税号不再认可！",
+    "summary": "近期，亚马逊西班牙站陆续向部分卖家发送税务合规提醒，要求在2026年12月24日前完成西班牙增值税号（VAT）的验证与更新。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "政策合规"
+    ],
+    "eventId": "evt-b16042ed35fa"
+  },
+  {
     "id": "190628",
     "date": "2026-12-14",
     "time": "09:09",
@@ -1252,6 +1598,70 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-8886634ca472"
+  },
+  {
+    "id": "mjzj-g77aqwvb8av4",
+    "date": "2026-12-14",
+    "time": "09:09",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g77aqwvb8av4",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "达人关了广告代码，在投的合创广告照样跑；移除账户授权则会暂停",
+    "summary": "2026 年 12 月 13 日（周日）。用达人内容投 Meta 合创广告（partnership ads）的团队，容易把「达人撤授权」当成一件事，其实帮助页写的是几种不同操作，后果不一样。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-79e3237a9542"
+  },
+  {
+    "id": "mjzj-g779sk69hgqo",
+    "date": "2026-12-14",
+    "time": "08:59",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g779sk69hgqo",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "一家东莞电器厂，怎么把亚马逊店铺做到年销10亿元？",
+    "summary": "邦泽创科通过跨境电商转型，2025年亚马逊直销收入达10.3亿元，毛利率提升，但利润增长主要靠营收扩张，非单纯网店盈利。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-717e71d9ff2d"
+  },
+  {
+    "id": "mjzj-g779872bsv7k",
+    "date": "2026-12-14",
+    "time": "08:52",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g779872bsv7k",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "报关不是“借个抬头” ——海关总署2026年第167号公告，跨境卖家发货前该查什么？",
+    "summary": "海关新规要求报关行核实委托关系，确保货单一致，防止虚假申报。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-3d228a5485f8"
   },
   {
     "id": "amz-U5AibzzY",
@@ -42624,7 +43034,7 @@ window.NEWS_DATA = [
       "知识产权"
     ],
     "ref": "https://www.amz123.com/t/dArGHeGw",
-    "eventId": "evt-398198cf6bdf"
+    "eventId": "evt-ce3dbfac57fa"
   },
   {
     "id": "mjzj-g4je2k7ggsg0",
@@ -44785,7 +45195,7 @@ window.NEWS_DATA = [
       "Shopee"
     ],
     "ref": "https://www.amz123.com/kx/yqqW7LVv",
-    "eventId": "evt-08cffd19c112"
+    "eventId": "evt-d1f5f9f02b85"
   },
   {
     "id": "mjzj-g4g8ruimsge8",
@@ -44954,7 +45364,7 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "ref": "https://www.amz123.com/kx/CGEcZcJ6",
-    "eventId": "evt-9ef8b1bb512f"
+    "eventId": "evt-2b674cda5672"
   },
   {
     "id": "mjzj-g4g5k2l4jsow",
@@ -45571,7 +45981,7 @@ window.NEWS_DATA = [
     "tags": [
       "亚马逊"
     ],
-    "eventId": "evt-53476702179a"
+    "eventId": "evt-ce3dbfac57fa"
   },
   {
     "id": "amz-U3kxET8M",
@@ -45700,7 +46110,7 @@ window.NEWS_DATA = [
       "速卖通",
       "广告营销"
     ],
-    "eventId": "evt-9ef8b1bb512f"
+    "eventId": "evt-2b674cda5672"
   },
   {
     "id": "amz-DlfkSyA1",
@@ -46346,7 +46756,7 @@ window.NEWS_DATA = [
       "速卖通",
       "物流仓储"
     ],
-    "eventId": "evt-a6933b707d07"
+    "eventId": "evt-9205e01e288e"
   },
   {
     "id": "190092",
