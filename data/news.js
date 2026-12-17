@@ -2,6 +2,251 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g7jgf90q0qgw",
+    "date": "2026-12-17",
+    "time": "18:51",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7jgf90q0qgw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "AI时代，运营的“审美”还值钱吗？",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-d9acd0f7a641"
+  },
+  {
+    "id": "mjzj-g7je8m86jmrk",
+    "date": "2026-12-17",
+    "time": "18:35",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7je8m86jmrk",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "别人还在猜爆款，亚马逊已经把2027的答案写进报告了",
+    "summary": "亚马逊发布《2027全球电商消费趋势暨选品洞察报告》",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "选品"
+    ],
+    "eventId": "evt-adf39c1a7687"
+  },
+  {
+    "id": "mjzj-g7iwjg0otzb4",
+    "date": "2026-12-17",
+    "time": "18:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7iwjg0otzb4",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊严查供应链溯源文件，12月22日前未提交将停售",
+    "summary": "亚马逊严查供应链溯源文件，12月22日前未提交将停售",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-b16042ed35fa"
+  },
+  {
+    "id": "mjzj-g7jcocr52jgg",
+    "date": "2026-12-17",
+    "time": "17:58",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7jcocr52jgg",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "美客多赢麻了！中国卖家销售额翻倍",
+    "summary": "对做惯欧美的卖家来说，可以先挑几款熟悉的货，小批量备到国内仓，跨境配送交给美客多。不必先租海外仓、招本地团队，就能用更低的成本试水拉美，卖得动再加码。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-c1d5ce91ec4f"
+  },
+  {
+    "id": "mjzj-g7j9v4eu4sn4",
+    "date": "2026-12-17",
+    "time": "17:45",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j9v4eu4sn4",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "耳朵不够用！亚马逊峰会现场，句句都是生意经",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-33a527e44582"
+  },
+  {
+    "id": "mjzj-g7i2s8a4oydc",
+    "date": "2026-12-17",
+    "time": "17:30",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7i2s8a4oydc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "Shopify 0 元单和草稿单传进 Meta 转化 API，原生集成能直接排除吗？",
+    "summary": "12 月 9 日，Shopify 社区有位店主问：能不能阻止原生 Facebook & Instagram 集成通过转化 API（CAPI）把草稿单、手工单和 0 卢比订单的 Purchase 传给 Meta，且不装第三方应用，能否按订单来…",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-b692e9b16eda"
+  },
+  {
+    "id": "mjzj-g7j5bm7lv5s0",
+    "date": "2026-12-17",
+    "time": "16:38",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j5bm7lv5s0",
+    "sourceType": "media",
+    "score": 67,
+    "category": "market",
+    "title": "26-CV-15671 | 鱼类解剖图也能踩版权？33家店被列入名单，科教周边卖家速查",
+    "summary": "麦家支持TRO预警｜2026-12-17",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4d243ab396e4"
+  },
+  {
+    "id": "mjzj-g7j42hep2sxs",
+    "date": "2026-12-17",
+    "time": "16:31",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j42hep2sxs",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "26-CV-11066 | 个护美妆卖家注意排查！Gypsophila洗护产品版权维权进行时",
+    "summary": "麦家支持TRO预警｜2026-12-17",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-fe965507781f"
+  },
+  {
+    "id": "mjzj-g7j3tg3jmkg0",
+    "date": "2026-12-17",
+    "time": "16:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j3tg3jmkg0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "牛！被安克看中的玩具大卖年销30多亿",
+    "summary": "这家公司卖派对气球、万圣节道具、生日横幅，还有5美元的捏捏玩具。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-b73316e228eb"
+  },
+  {
+    "id": "mjzj-g7j39pa1bsw0",
+    "date": "2026-12-17",
+    "time": "16:23",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j39pa1bsw0",
+    "sourceType": "media",
+    "score": 67,
+    "category": "market",
+    "title": "26-CV-03801 | 宠物类目避雷！Nestpark咀嚼玩具三项知产全线开火，272店资金已冻结！",
+    "summary": "麦家支持TRO预警｜2026-12-17",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-2f09deab771f"
+  },
+  {
+    "id": "mjzj-g7j28blzjg8w",
+    "date": "2026-12-17",
+    "time": "16:10",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j28blzjg8w",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "30 天卖出 5.89 万件！这款迷你键盘挂件，靠“按一下”打开圣诞礼物市场",
+    "summary": "按压发声触感小玩具是热门赛道，Goliath 旗下 Clickeez 一年出货千万级，验证了 “声音 + 触感” 的玩具消费逻辑。TikTok Shop 店铺 NoviNest 的迷你键盘挂件抓住该机会，作为圣诞袜小礼品近期爆单：近 30 天预估 GMV 约 147.78 万美元，视频带货与商品卡成交各占近一半，在黑五、圣诞送礼窗口快速放量，但增长已经出现放缓迹象。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-a8ecfab2f441"
+  },
+  {
+    "id": "mjzj-g7j1lqa78veo",
+    "date": "2026-12-17",
+    "time": "16:01",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7j1lqa78veo",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "26-CV-02687 | 跨境网红厨具隐匿维权！卖卷饼封口器的卖家速速自查！",
+    "summary": "麦家支持TRO预警｜2026-12-17",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-f18c6e082a27"
+  },
+  {
     "id": "mjzj-g7faltwoprls",
     "date": "2026-12-17",
     "time": "14:50",
@@ -309,6 +554,46 @@ window.NEWS_DATA = [
     "eventId": "evt-bed313464434"
   },
   {
+    "id": "was-q-127534",
+    "date": "2026-12-17",
+    "time": "10:55",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127534",
+    "sourceType": "community",
+    "score": 47,
+    "category": "platform",
+    "title": "2026年俄罗斯OZON/Lotmi品牌备案最新流程，及其问题解析",
+    "summary": "2026年俄罗斯OZON/Lotmi品牌备案最新流程，及其问题解析 - 最近很多卖家进攻俄罗斯站点，但很多都备案失败。以为是俄罗斯平台备案流程 一、设置 → 品牌代表模块上传品牌相关文件。若是列表中没有所需品牌，请点击添加新品牌并提交申请。 二、点击成为官方代表。 三、填写对应信息：选择俄罗斯联邦 1、选择权利享有者...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-b5ab7d026215"
+  },
+  {
+    "id": "was-q-127520",
+    "date": "2026-12-17",
+    "time": "10:55",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127520",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "亚马逊品牌核查邮件疑似误发，没卖过相关品牌怎么办？",
+    "summary": "亚马逊品牌核查邮件疑似误发，没卖过相关品牌怎么办？ - 近日，亚马逊美国站卖家论坛出现多条反馈：卖家收到品牌供应链补件邮件：要求补充供应链资料，否则对应商品将于 2026年12月22日被移除。 在卖家公开贴出的邮件中，受影响品牌包括 Calvin Klein、LG、Panasonic 和 Lenovo。发帖...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-716267fe1041"
+  },
+  {
     "id": "mjzj-g7i9mrbq55a8",
     "date": "2026-12-17",
     "time": "10:54",
@@ -330,6 +615,25 @@ window.NEWS_DATA = [
     "eventId": "evt-a2a52b741075"
   },
   {
+    "id": "amz-fiDa89Ee",
+    "date": "2026-12-17",
+    "time": "10:43",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/fiDa89Ee",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "德国72%零售商对圣诞前销售表现不满，小企业不满比例达八成",
+    "summary": "AMZ123获悉，距圣诞节还有两周，72%的德国零售商对当前经营表现感到不满，仅约七分之一对近期销售情况表示满意。该调查由德国零售业协会HDE开展，受访对象覆盖近300家零售企业，其中包含大量在线商家。消费低迷对小企业的冲击更为明显，其不满比例达到80%，比整体水平高出8个百分点。调查结果反映出全年零售业的艰难局面，2026年对德国零售业而言并非好年景。行业方面期待节前最后一周能带来额外的购买动力，帮助零售商为这一年收尾。此次调查在圣诞购物季进入最后两周时展开，被视为观察德国消费市场景气度的重要窗口。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-e0b59bd5b5af"
+  },
+  {
     "id": "mjzj-g7iauctevf28",
     "date": "2026-12-17",
     "time": "10:33",
@@ -349,6 +653,69 @@ window.NEWS_DATA = [
       "TikTok Shop"
     ],
     "eventId": "evt-3ace84e2a475"
+  },
+  {
+    "id": "amz-rxEgKd4Z",
+    "date": "2026-12-17",
+    "time": "10:33",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/rxEgKd4Z",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊汽车英国站新增日产及两大经销商，计划明年上线",
+    "summary": "AMZ123获悉，亚马逊汽车英国站宣布日产成为新增品牌合作伙伴，经销商集团Hendy和Lookers也将加入该平台。平台计划于2027年初上线，英国是亚马逊汽车在美国以外首个面向消费者开放的市场。日产将提供桑德兰工厂生产的Juke、Qashqai和LEAF车型，车型阵容还包括Micra、Ariya和X-Trail。消费者可通过亚马逊应用及网站浏览新车与认证二手车，并按品牌、车型、配置和颜色进行筛选。平台实行透明定价，用户可获取旧车置换估价，并可比较PCP与HP融资方案的月供，选定后在线预订。经销商自主定价并维护客户关系，消费者到店完成签约与提车。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-5f93f41a5cf5"
+  },
+  {
+    "id": "amz-ZcLazrnt",
+    "date": "2026-12-17",
+    "time": "10:23",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ZcLazrnt",
+    "sourceType": "media",
+    "score": 81,
+    "category": "policy",
+    "title": "TikTok Shop将核验欧盟责任人授权文件",
+    "summary": "AMZ123获悉，TikTok Shop对欧盟商品合规管理要求进行了更新：自2026年12月21日起，平台将在指定场景下要求商家提交欧盟责任人（RP）授权文件或合同等证明材料，并核验上述信息的完整性、有效性与一致性。已绑定的欧盟责任人，也可能因合规风险而接受核验；若相关信息被判定无效，与该责任人绑定的商品将收到合规待办通知，商家需在规定期限内更新或更换责任人，逾期未处理的，相关商品可能被限制销售，甚至下架。合同须明确适用的商品类目，且合作范围须涵盖TikTok Shop。多平台卖家若原合同仅覆盖其他平台，或新店铺商品超出原合同约定的类目，则可能需要补充协议。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "政策合规",
+      "选品"
+    ],
+    "eventId": "evt-61d9f7d18733"
+  },
+  {
+    "id": "amz-wzjG7SKW",
+    "date": "2026-12-17",
+    "time": "10:23",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/wzjG7SKW",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "新蛋AI Mode将于11月中旬起推出上千款商品专属折扣",
+    "summary": "AMZ123获悉，新蛋将联合部分中国品牌商家，自2026年11月中旬起面向AI Mode渠道推出专属下单优惠。目前已有上千款商品参与，消费者可在原有促销价的基础上再享受渠道专属折扣，实现折上折。AI Mode购物助手能够实时查询新蛋商品库，并通过自然语言提供装机建议与硬件推荐，配置确定后可直接加入购物车下单；其在线装机工具PC Builder也支持配件自选、AI生成配置方案、兼容性检查及一键加购。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-f08dfb060d8e"
   },
   {
     "id": "mjzj-g7i6h3k6xxxc",
@@ -411,6 +778,69 @@ window.NEWS_DATA = [
     "eventId": "evt-bed313464434"
   },
   {
+    "id": "amz-Ht93r0MO",
+    "date": "2026-12-17",
+    "time": "10:13",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/Ht93r0MO",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "安克与飞利浦无线充电专利纠纷和解，欧洲8国恢复销售",
+    "summary": "AMZ123获悉，安克创新宣布已与飞利浦就无线充电专利侵权案达成许可协议，相关产品已在欧洲8个国家恢复销售。此前，欧洲统一专利法院在一审中裁定，安克多款符合Qi及MagSafe标准的无线充电器侵犯了飞利浦的专利EP2867997B1，这一裁决使安克在德国、法国等8个欧洲国家被禁止销售相关产品。涉案专利的关键在于充电设备之间的握手通信机制，而非无线充电的基础技术。经协商，相关产品目前已重新恢复销售，争议已妥善解决，安克的业务运营也已全面回归正常。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-6010f47788ae"
+  },
+  {
+    "id": "amz-UlYPK3ay",
+    "date": "2026-12-17",
+    "time": "10:03",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/UlYPK3ay",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "土耳其获最高20亿欧元融资支持潜在出口商，目标覆盖约2500家企业",
+    "summary": "AMZ123获悉，土耳其贸易部长博拉特宣布，国有银行VakifBank将获得最高20亿欧元的国际融资。这笔10年期融资约合21.5亿美元，已获世界银行执行董事会批准，将用于支持土耳其的潜在出口商。该项目由土耳其贸易部、财政与财政部及VakifBank共同制定，旨在为土耳其制造业提供资本支持。其中，10亿欧元由世界银行提供部分担保，土耳其财政部提供反担保。融资将以土耳其里拉发放，符合项目条件和银行标准的制造企业均可申请。该项目主要面向出口潜力较高、但目前尚未开展出口业务的制造企业，目标是让约2500家企业进入出口行业。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-1a840991bca1"
+  },
+  {
+    "id": "amz-QZ05AURh",
+    "date": "2026-12-17",
+    "time": "10:02",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/QZ05AURh",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "韩国化妆品10至11月出口同比增长53%，K-beauty明年或成主导品类",
+    "summary": "AMZ123获悉，韩国化妆品出口整体保持强劲增长态势，10月至11月出口额同比增长53%，12月1日至10日的增幅依然维持在50%以上。券商预计，第四季度出口增速将超过45%，创下年内新高。韩国贸易协会预测，明年韩国整体出口增速将从今年暂定的66.4%放缓至18.6%。其中，化妆品出口预计增长21.7%，在半导体、计算机、船舶之后排名第四。分析认为，化妆品属于消耗品，下单与发货之间的时滞较短，业绩可见性较高，其实际增速有可能升至首位。渠道方面，今年以来K-beauty在美国和欧洲的线下渠道渗透速度加快。明年中南美市场有望成为新的出口增长区域，痘痘肌护理、护发等品类的扩张步伐预计进一步提速。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-b33817ce0bd0"
+  },
+  {
     "id": "mjzj-g7i4e5q6wbgg",
     "date": "2026-12-17",
     "time": "09:55",
@@ -447,6 +877,136 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-5f0f270c22b9"
+  },
+  {
+    "id": "amz-6oMN4luE",
+    "date": "2026-12-17",
+    "time": "09:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/6oMN4luE",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "MRFR预测：2035年全球电商市场规模将达19.83万亿美元，跨境交易占比升至35%",
+    "summary": "AMZ123获悉，市场研究机构MRFR预计，到2035年全球电子商务市场规模将达到19.83万亿美元。2025年，全球电商市场规模约为7.65万亿美元，2026年将增至8.42万亿美元。跨境交易在全球电商中的占比将从2025年的约22%上升至2035年的35%。从区域分布来看，亚太地区将占据全球市场42.5%的份额，中国和印度将引领增长；南美洲以13.8%的复合年增长率成为增速最快的区域。在技术投入方面，2024年全球零售商在AI推荐引擎上的投资超过220亿美元，早期采用者的转化率提升了15%至25%。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-7d4761416dd2"
+  },
+  {
+    "id": "amz-5i56KRWe",
+    "date": "2026-12-17",
+    "time": "09:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/5i56KRWe",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "Shopee印尼第三季度面霜榜：中国品牌Skintific位居第二",
+    "summary": "AMZ123获悉，调研机构Compass发布了Shopee印尼2026年三季度面部保湿霜畅销品牌榜单。此次数据覆盖Shopee美妆类目的13个子品类、近1.3万个品牌以及近200万个商品链接。法国品牌理肤泉以7.39%的份额位居榜首。中国品牌Skintific以7.02%的份额紧随其后，Glad2Glow以5.88%的份额位列第三。在十大品牌中有7个持续上榜。本期榜单基于评分4分以上商品的统计得出。调研指出，保湿霜的复购属性较强，消费者在选购时更看重经临床验证的有效配方，不再单纯受社交媒体营销影响。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Shopee",
+      "广告营销",
+      "选品"
+    ],
+    "eventId": "evt-c9c1e6270257"
+  },
+  {
+    "id": "amz-09djQmsN",
+    "date": "2026-12-17",
+    "time": "09:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/09djQmsN",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "德迅拟收购丹麦FREJA全部股权，拓展北欧公路货运网络",
+    "summary": "AMZ123获悉，德迅（Kuehne+Nagel）12月17日宣布，已签署协议，拟收购丹麦物流企业FREJA的全部股权。此次收购将补充德迅在北欧的零担、整车及拼货运输能力。该交易仍需取得相关监管批准，并满足其他交割条件。FREJA的业务覆盖7个国家，包括北欧多国以及波兰、中国和荷兰，共有约1200名员工。在2025年5月至2026年4月的财年中，公司营业额为7.15亿瑞士法郎。卖方SDK FREJA表示，此次交易将分拆旗下的运输与物流业务，而航运业务将继续以SDK的名义运营。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-a36400571939"
+  },
+  {
+    "id": "amz-hHefsD0l",
+    "date": "2026-12-17",
+    "time": "09:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/hHefsD0l",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "东南亚电商平台佣金从5%–10%涨至25%–30%，品牌重新评估销售渠道",
+    "summary": "AMZ123获悉，东南亚电商平台佣金持续走高，正推动品牌重新审视自身的销售渠道布局。咨询公司Cube联合创始人Simon Torring提供的数据显示，三年前品牌在该地区平台销售的成本约占销售额的5%至10%，如今这一比例已升至25%至30%。其中高毛利品类的佣金涨幅尤为显著，越南和泰国因平台集中度较高，涨幅最为陡峭。目前，约70%至80%的实物电商销售集中在Shopee、TikTok Shop和Lazada三大平台。较高的获客成本也加大了品牌转向独立站的难度。随着平台费用上升，卖家的利润空间不断被压缩，已有品牌开始寻找替代渠道，以降低对单一平台的依赖。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "Shopee",
+      "Lazada",
+      "选品"
+    ],
+    "eventId": "evt-d43bf99cf48b"
+  },
+  {
+    "id": "amz-jBdrYd4v",
+    "date": "2026-12-17",
+    "time": "09:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/jBdrYd4v",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "京东推出个人AI代理JoyAI测试版，打通零售、物流、外卖及第三方服务",
+    "summary": "AMZ123获悉，京东近日上线个人AI代理JoyAI测试版，打通零售、物流、外卖及第三方服务。该代理基于京东自研的JoyAI大模型，可连接零售、物流、医疗、外卖、家政、旅行及养护等多个场景。用户可通过JoyAI进行搜索比价、领取优惠券并完成下单；该代理还能够办理寄件、预订机票酒店与餐厅，并代为拨打电话。目前，JoyAI已接入滴滴、曹操出行、麦当劳、瑞幸及微信读书等第三方应用，并支持与好友的AI代理相互通信。系统会基于使用情况学习用户的消费习惯，相关功能覆盖购物、出行与本地生活等多个场景。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-799ee9c0f1f4"
+  },
+  {
+    "id": "amz-tShVNhL5",
+    "date": "2026-12-17",
+    "time": "09:52",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/tShVNhL5",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "荷兰三季度中国网店购物量同比下降43%，支出降至8000万欧元",
+    "summary": "AMZ123获悉，荷兰零售研究机构Thuiswinkel的统计数据显示，2026年第三季度荷兰消费者在中国网店的购物量同比减少43%，支出下降20%，降至8000万欧元。同期，荷兰消费者在外国网店的购物总量下降16%，而荷兰本土网店的购买量稳定在8300万笔。报道认为，这一降幅与欧洲在夏季前对中国包裹开征3欧元进口税有关。此外，荷兰消费者在网店及平台的支出总体增长3%，达到79亿欧元。2026年前九个月，荷兰零售市场有三成支出发生在线上渠道。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-ab5ca4362e45"
   },
   {
     "id": "mjzj-g7i42hlqornk",
@@ -592,6 +1152,48 @@ window.NEWS_DATA = [
     "eventId": "evt-4fb6cbc3112e"
   },
   {
+    "id": "amz-4xdbNyTh",
+    "date": "2026-12-17",
+    "time": "09:32",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/4xdbNyTh",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "Shopee越南站公布2027年元旦运营安排 三方仓与本地卖家适用",
+    "summary": "AMZ123获悉，Shopee越南站已发布2027年元旦假期运营安排，适用于全部三方仓卖家与本地卖家。在承运商休息日当天，Shopee不会向该承运商分配新订单。若订单处理截止日期恰逢承运商休息日，系统将顺延处理期限。2027年1月1日，越南邮政正常提供取件与配送服务，但不提供退货服务。投递点正常营业，但人手有限，时效可能出现延迟。若投递点休息影响订单处理期限，进而牵连店铺标签或罚分，卖方可提交申诉。假期期间，客服与承运商运营团队仍受理申诉。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Shopee"
+    ],
+    "eventId": "evt-341e2a40d61e"
+  },
+  {
+    "id": "amz-ssEYrWND",
+    "date": "2026-12-17",
+    "time": "09:32",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ssEYrWND",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "东方海外一周锁定27艘船：12艘新造订购、15艘租入",
+    "summary": "AMZ123获悉，12月10日，东方海外与沪东中华、中船贸易签署12艘11900TEU船舶建造协议，单船造价1.405亿美元，总价16.86亿美元，自2029年第三季度起开始交付。同日，该公司向Seaspan期租11艘7800TEU船舶，租期为15年；同时从中远海发租入4艘3000TEU支线船。上述三组安排合计27艘、24.06万TEU。此外，另有14艘在建的18500TEU甲醇双燃料船将加装洗涤塔，交付时间保持不变。据劳氏日报统计，过去一周披露的新船订单达63艘，散货船与汽车运输船订单同步放量，绝大多数合同由国内船厂承接。上汽安吉物流的2艘11000车位LNG双燃料船由招商金陵仪征厂中标。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-3986470ee6a6"
+  },
+  {
     "id": "mjzj-g7hyjqn7lr7k",
     "date": "2026-12-17",
     "time": "08:52",
@@ -611,6 +1213,50 @@ window.NEWS_DATA = [
       "物流仓储"
     ],
     "eventId": "evt-2b9f8dd8b54d"
+  },
+  {
+    "id": "amz-PVhuZTUv",
+    "date": "2026-12-17",
+    "time": "08:21",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/PVhuZTUv",
+    "sourceType": "media",
+    "score": 69,
+    "category": "marketing",
+    "title": "无App智能猫砂盆30天在TikTok美区销售额达90万美元",
+    "summary": "AMZ123获悉，TikTok美区一款不依赖App的智能猫砂盆，在30天内售出7109台，成交额达90.67万美元。该产品定价149美元（原价179.99美元），共有940位达人为其制作过推广视频。此前，美国智能猫砂盆市场普遍向联网、称重、摄像头及远程操控等方向叠加功能，价格普遍在500美元以上，但该类目的市场渗透率仍不足6%。这款产品的策略与之相反：采用圆柱形滚筒设计，配备三面开口与踏板，猫咪进入时停转、离开后方才启动，转动过程中若有物体进入即自动停止。产品不搭载称重、摄像头、固件更新及云服务订阅等功能。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-db51b9968178"
+  },
+  {
+    "id": "amz-xYoPUUV9",
+    "date": "2026-12-17",
+    "time": "07:41",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/xYoPUUV9",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "UPS在欧洲首阶段部署RFID包裹追踪技术，法德客户率先受益",
+    "summary": "AMZ123获悉，联合包裹服务公司UPS宣布在欧洲正式启动射频识别（RFID）包裹追踪技术的首阶段部署，法国和德国客户将率先享有更早的确认通知、更高的追踪精度与更强的可视化能力。此举基于UPS此前在医疗物流专业货运领域应用RFID的既有经验，是将智能感知能力向欧洲更广泛包裹网络延伸的第一步。首阶段将重点覆盖高价值包裹，以及具备自主打印RFID标签能力的少数客户。UPS计划于2027年加快推广进程，将该技术扩展至更大范围的网络节点。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储",
+      "广告营销"
+    ],
+    "eventId": "evt-66ab3ce7a4ac"
   },
   {
     "id": "amz-3c8eIV4x",
@@ -47784,7 +48430,7 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "ref": "https://www.pai.com.cn/p/01m7m2hdvjmdk53c5sch86md97",
-    "eventId": "evt-0af9d30a2c69"
+    "eventId": "evt-72bdbd869d07"
   },
   {
     "id": "mjzj-g4ju48x8hkw0",
@@ -48040,7 +48686,7 @@ window.NEWS_DATA = [
       "知识产权"
     ],
     "ref": "https://www.amz123.com/t/dArGHeGw",
-    "eventId": "evt-ce3dbfac57fa"
+    "eventId": "evt-398198cf6bdf"
   },
   {
     "id": "mjzj-g4je2k7ggsg0",
