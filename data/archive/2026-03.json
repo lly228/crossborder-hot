@@ -1413,6 +1413,28 @@
     "eventId": "evt-d2d9bbcdfc3b"
   },
   {
+    "id": "was-q-116988",
+    "date": "2026-03-12",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/116988",
+    "sourceType": "community",
+    "score": 47,
+    "category": "policy",
+    "title": "如何修改变体类型，在不影响重要链接的前提下，合规地将商品变体类型从“图案”改为“颜色-尺寸”？求一个靠谱方案",
+    "summary": "如何修改变体类型，在不影响重要链接的前提下，合规地将商品变体类型从“图案”改为“颜色-尺寸”？求一个靠谱方案 - 我们将现有商品类型命名为A，它的变体类型由于没有color-size，所以我们当时用了pattern，之前是十个变体，两个颜色和五个尺寸； 现在新增了一个颜色，所以现在是十五个变体，三个颜色五个尺寸，导致我们感觉客户挑选颜色尺寸有点困难，想修改变体类...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "选品"
+    ],
+    "eventId": "evt-5eeb4edd7b36"
+  },
+  {
     "id": "was-q-116921",
     "date": "2026-03-11",
     "time": "00:00",
