@@ -2,6 +2,208 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "was-q-127590",
+    "date": "2026-12-19",
+    "time": "09:59",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127590",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "请问大家的公司是外贸和跨境电商一起做吗？ 还是一般分开两个公司呢？",
+    "summary": "请问大家的公司是外贸和跨境电商一起做吗？ 还是一般分开两个公司呢？ - 根本就是两个不同的行业。 如果是贸易性质，你们公司分开吗？ 还是说现在能做跨境电商就不做贸易了？ 比较跨境电商稳定和增长快。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c3023e1bd9fd"
+  },
+  {
+    "id": "was-q-127586",
+    "date": "2026-12-19",
+    "time": "09:59",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127586",
+    "sourceType": "community",
+    "score": 55,
+    "category": "marketing",
+    "title": "同链接不同变体要一起打广告还是分开广告活动呢？如何不让低价款抢光曝光和点击、高价款也稳定出单？",
+    "summary": "同链接不同变体要一起打广告还是分开广告活动呢？如何不让低价款抢光曝光和点击、高价款也稳定出单？ - 假设同个链接，不同变体A-$30.99和B-$19.99，部分广告词相同，要放在同一个广告活动里面呢，还是一个变体一个广告活动呢？ 目前这边大部分广告是一个变体一个广告活动，各自广告表现都合格，但这样广告预算有点高，相当于同样的词花两份钱，有没有更好的调整...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-8959ee293193"
+  },
+  {
+    "id": "amz-rVzhpLdJ",
+    "date": "2026-12-19",
+    "time": "09:46",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/rVzhpLdJ",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "深圳一货代追讨49.6万元欠款，逾期将留置货物",
+    "summary": "AMZ123获悉，深圳市坤\\*科技物流有限公司于2026年12月16日发布《关于限期结清运费并办理赎货的通告》，要求两家同行于12月18日18:00前结清所欠运费496316.6元。相关货物应付费用合计765316.6元，已支付269000元，尚欠496316.6元，其中最早一笔已逾期46天。付款后需回传付款凭证，经核对到账后1个工作日内安排放货或发放提货单；若逾期未付且未提供有效担保，该公司将依据《中华人民共和国海商法》第八十七条及《中华人民共和国民法典》第四百四十七条对货物行使留置权，并可依法转运、变卖、退还或按弃货销毁，相关费用、损失及法律责任由欠款方承担。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-b7bc0c2086e1"
+  },
+  {
+    "id": "amz-O6FT1kbS",
+    "date": "2026-12-19",
+    "time": "09:16",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/O6FT1kbS",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "明年出海传播预算按三部分规划",
+    "summary": "AMZ123获悉，明年的出海传播预算规划将围绕业务目标、1—2个主市场和确定的节点展开。预算分为常态投入、节点投入与机动投入三部分，其中机动投入用于应对计划外的好消息。效果评估涵盖覆盖质量、报道类型、可检索性及业务反馈。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-773f6650f008"
+  },
+  {
+    "id": "amz-gFJlaPZw",
+    "date": "2026-12-19",
+    "time": "08:46",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/gFJlaPZw",
+    "sourceType": "media",
+    "score": 67,
+    "category": "market",
+    "title": "Transnet宣布解除南非港口不可抗力通知",
+    "summary": "AMZ123获悉，南非港口运营商Transnet旗下码头部门已于12月18日解除自12月6日起生效的不可抗力通知，所有集装箱码头全面恢复正常运营。事件起因为12月6日检测到的恶意软件入侵，Transnet随即隔离Navis集装箱码头操作系统，货物处理转为人工操作并出现积压。经核实，此次事件未发生数据泄露，网络安全事件源头的调查仍在进行中；德班门户码头因独立运营而未受影响。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-f98f21796717"
+  },
+  {
+    "id": "amz-0tZIcZ03",
+    "date": "2026-12-19",
+    "time": "08:46",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/0tZIcZ03",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "家乐福完成首笔跨境稳定币支付",
+    "summary": "AMZ123获悉，2026年12月17日，法国家乐福集团宣布已完成首笔基于稳定币的跨境支付，资金从法国总部划转至其位于亚洲的一家子公司。该笔支付以Circle发行的USDC作为链上过桥资产，法币兑换、链上转账及合规审查等环节均由法国持牌支付机构Fipto负责，支付指令则通过家乐福现有的Kyriba财资系统发起。家乐福在支付两端仅使用美元，并不持有USDC。公司方面表示，此举意在探索更快速、更灵活且可全天候运行的金融技术，而非全面切换。此次未披露交易金额、涉及的亚洲子公司以及所使用的公链。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-1e1ab7d9a7a6"
+  },
+  {
+    "id": "amz-VjJxxg8d",
+    "date": "2026-12-19",
+    "time": "08:46",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/VjJxxg8d",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "中远海运特运获批建造9艘双燃料汽车运输船 总投资上限81亿元",
+    "summary": "AMZ123获悉，中远海运特种运输股份有限公司已批准投资建造9艘LNG双燃料汽车运输船，每艘船可装载1.1万辆汽车，项目总投资上限为81亿元。其中，6艘将由广州船舶国际承建，3艘由厦门船舶重工承建，计划分别于2029年和2030年交付，单船价格上限为9亿元（含税）。该项目由全资子公司广州远海特种运输有限公司负责实施。据公司测算，项目内部收益率约为6.2%，静态回收期约为14年。公司表示，此举将为中国汽车制造商拓展海外市场提供支撑，并带来长期运力合作机会。该项投资已获董事会审议通过，无需提交股东大会审议。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-a005f3d124ad"
+  },
+  {
+    "id": "amz-k8lKZFXG",
+    "date": "2026-12-19",
+    "time": "08:46",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/k8lKZFXG",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "Trimble拟以22亿美元剥离运输物流业务，专注建筑科技",
+    "summary": "AMZ123获悉，美国科技企业Trimble宣布，将以合计22亿美元现金出售旗下运输与物流业务部门。该交易分为两笔：Advent International与Generation Investment Management联合收购Transporeon、企业及林业业务，Welsh, Carson, Anderson & Stowe收购地图业务，预计将于2027年上半年完成。该业务部门最近12个月收入约5.45亿美元，年化经常性收入约5.2亿美元。交易完成后，Trimble将转型为聚焦建筑科技的单一主业公司，并授权一项规模不超过17亿美元的股份回购计划。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-2b9a846d6fe3"
+  },
+  {
+    "id": "amz-UGG5zOia",
+    "date": "2026-12-19",
+    "time": "08:36",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/UGG5zOia",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "商务部继续对美韩欧三元乙丙橡胶征收反倾销税，最高222%",
+    "summary": "AMZ123获悉，商务部于12月19日发布2026年第69号公告，公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定，决定自12月20日起继续征收反倾销税，实施期限为5年。税率方面，美国公司为214.9%至222.0%，韩国公司为12.5%至24.5%，欧盟公司为14.7%至31.7%。商务部曾于2020年12月20日首次对上述地区进口的三元乙丙橡胶征收反倾销税；本轮复审裁定认为，若终止相关措施，倾销和损害可能继续或再度发生。原产于英国的同类产品因未申请复审，其反倾销措施自2025年12月20日起到期终止。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-07f81e232455"
+  },
+  {
+    "id": "amz-6uCuvCsN",
+    "date": "2026-12-19",
+    "time": "08:35",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/6uCuvCsN",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "美国OCC开放支付稳定币牌照申请 2027年1月18日生效",
+    "summary": "AMZ123获悉，美国货币监理署（OCC）宣布，该机构已开始受理支付稳定币发行人的牌照申请与豁免请求，并同步发布牌照手册中的GENIUS法案专册。该法案将于2027年1月18日生效，届时只有获准的支付稳定币发行人才能在美国发行稳定币，未经授权的发行行为将面临刑事处罚。货币监理署表示，开放牌照与豁免窗口意味着该机构已正式向支付稳定币发行人敞开大门，并敦促现有发行人尽快提交申请，以便在法案生效前完成审核。此外，发行人仍可选择接受州级监管，作为联邦监管路线的替代方案。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-0d472921400d"
+  },
+  {
     "id": "mjzj-g7jcx6ig2ups",
     "date": "2026-12-19",
     "time": "08:14",
@@ -21,6 +223,67 @@ window.NEWS_DATA = [
       "物流仓储"
     ],
     "eventId": "evt-e67ed2ef5f2c"
+  },
+  {
+    "id": "amz-IUCw2ZnB",
+    "date": "2026-12-19",
+    "time": "07:15",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/IUCw2ZnB",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "亚马逊视频验证升级为后台实操考核",
+    "summary": "AMZ123获悉，自2026年12月起，亚马逊视频验证由口头问答升级为后台实操考核。法人需露脸、出示证件并共享屏幕，独立操作店铺后台，全程禁止运营人员提示。该流程主要针对注册信息存疑、有违规记录、疑似挂名法人或买卖店铺的高风险账户，低风险账号大多仍按常规核验流程执行。考核涉及新建FBA发货计划、库存移仓调拨、创建移除订单和新建优惠券，并交叉核查账户健康、近期订单、退换货、提款回款，以及第三方收款账户主体与营业执照的一致性；高风险账号可能被要求补充采购合同和供应商资料。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-6752cef65764"
+  },
+  {
+    "id": "amz-wZ9cd51c",
+    "date": "2026-12-19",
+    "time": "07:15",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/wZ9cd51c",
+    "sourceType": "media",
+    "score": 75,
+    "category": "policy",
+    "title": "洛杉矶港前11个月吞吐量增长7% 全年有望刷新纪录",
+    "summary": "AMZ123获悉，洛杉矶港2026年前11个月累计处理10,082,586个标准箱，同比增长7%，距离2021年创下的1070万TEU全年纪录仅剩数周时间，港口官员预计全年吞吐量将刷新纪录。11月单月货物量同比增长25%，达到历史同期最高水平，其中重箱进口增长22%、重箱出口增长5%、空箱增长36%。洛杉矶港执行董事塞罗卡表示，强劲的进口势头可能至少延续至2027年2月。美国贸易代表办公室针对14个经济体的“产能过剩”关税最早可能于2月生效，这可能促使进口商提前发货。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-af00d5b97432"
+  },
+  {
+    "id": "amz-hh63reB7",
+    "date": "2026-12-19",
+    "time": "07:15",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/hh63reB7",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "CBP计划分阶段实施外国IOR新规，CTPAT验证要求延至2028年7月",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-4ceea06e66df"
   },
   {
     "id": "190758",
@@ -37519,7 +37782,7 @@ window.NEWS_DATA = [
       "Lazada"
     ],
     "ref": "https://www.cifnews.com/article/190354",
-    "eventId": "evt-abf72bd3bb48"
+    "eventId": "evt-0f39c73a4832"
   },
   {
     "id": "mjzj-g5bp5qqdk2rk",
@@ -42820,7 +43083,7 @@ window.NEWS_DATA = [
       "Shopee",
       "政策合规"
     ],
-    "eventId": "evt-abf72bd3bb48"
+    "eventId": "evt-d43b11f92116"
   },
   {
     "id": "amz-u5KU6hFH",
@@ -43925,7 +44188,7 @@ window.NEWS_DATA = [
       "亚马逊",
       "Shopee"
     ],
-    "eventId": "evt-a68d2fb1e0a0"
+    "eventId": "evt-d43b11f92116"
   },
   {
     "id": "amz-nzVYJcTx",
