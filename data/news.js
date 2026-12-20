@@ -2,6 +2,27 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g7mn35n95bsw",
+    "date": "2026-12-20",
+    "time": "14:34",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g7mn35n95bsw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "1月17日起USPS涨5.9%，还多收一笔11%燃油费",
+    "summary": "USPS 2027年1月17日起常用服务平均涨5.9%，同时3%临时运输附加费转常设、永久燃油附加费指数浮动，综合固定部分约11%，两项叠加全年运费预算宜上调一成。低价、FBM及合并发货卖家受影响最大，退货预付标签成本也同步上升。建议用新价目表重跑近30天实际重量与分区、评估售价传导与合箱、重新比较UPS/FedEx，并把1月17日写进运营日历。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-9834b2438f39"
+  },
+  {
     "id": "lsch-d2e5c6a4",
     "date": "2026-12-20",
     "time": "10:13",
@@ -21,6 +42,29 @@ window.NEWS_DATA = [
     "eventId": "evt-d93087afd10b"
   },
   {
+    "id": "was-q-127598",
+    "date": "2026-12-20",
+    "time": "10:04",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127598",
+    "sourceType": "community",
+    "score": 53,
+    "category": "policy",
+    "title": "关于亚马逊DVA+的创建问题：亚马逊出了新的广告方式DVA+，能够一次性覆盖到站内站外，整准备试试结果卡在了第一步的创建……还有一个问题就是我创建好这个账号之后是否可以后续进行修改呢",
+    "summary": "关于亚马逊DVA+的创建问题：亚马逊出了新的广告方式DVA+，能够一次性覆盖到站内站外，整准备试试结果卡在了第一步的创建……还有一个问题就是我创建好这个账号之后是否可以后续进行修改呢 - 现在亚马逊出了新的广告方式DVA+，能够一次性覆盖到站内站外，整准备试试结果卡在了第一步的创建。 求教各位大佬，行业这个是咋选择呀，我们在亚马逊销售是不是统一选择ecommerce（电子商务），但是我去问广告case，回复是说按照你备案的商标分类来选择，...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "知识产权",
+      "广告营销"
+    ],
+    "eventId": "evt-e939eee1c183"
+  },
+  {
     "id": "lsch-28176c2c",
     "date": "2026-12-20",
     "time": "10:02",
@@ -38,6 +82,165 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-293ee2882d25"
+  },
+  {
+    "id": "amz-1SEPRFFS",
+    "date": "2026-12-20",
+    "time": "09:43",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/1SEPRFFS",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "中美经贸团队将推动延长吉隆坡经贸安排",
+    "summary": "AMZ123获悉，中国商务部于12月17日表示，中美经贸团队将继续加强沟通，推动进一步延长吉隆坡经贸磋商联合安排的实施期限。该安排将于2027年1月10日到期，截至12月17日，延长的具体期限、条件及适用范围尚未对外公布。美国贸易代表格里尔于12月15日表示，美中有望在该安排到期前达成短期延长协议，并倾向于设置较短的延长期。目前，美国对中国商品仍保留部分301关税、反倾销和反补贴税等措施。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-ce54a3ec5c01"
+  },
+  {
+    "id": "amz-pKBIjijB",
+    "date": "2026-12-20",
+    "time": "09:43",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/pKBIjijB",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "亚马逊提醒：通过Lily Maas清关的小微卖家也须在12月30日前提交EUDR尽职调查声明",
+    "summary": "AMZ123获悉，欧盟《零毁林产品法规》（EUDR）的尽职调查声明（DDS）提交期限将至。根据亚马逊欧洲卖家论坛“Amazon News”栏目发布的公告，按照欧盟法规，小微企业原本可以延至2027年6月30日适用该法规；但如果货物通过亚马逊的欧盟合作报关代理Lily Maas清关，仍须在2026年12月30日前通过欧盟信息系统提交尽职调查声明。适用商品包括含牛、可可、咖啡、油棕、橡胶、木材等原料的产品，以及使用这些原料生产并运往欧盟的商品。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-e903c1f220b6"
+  },
+  {
+    "id": "amz-5nMY9ARY",
+    "date": "2026-12-20",
+    "time": "08:43",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/5nMY9ARY",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "英国警方警告卖家警惕假银行App交易骗局",
+    "summary": "AMZ123获悉，英国莱斯特郡警方于12月15日发布反欺诈警告，提醒通过社交媒体和线上平台出售商品的卖家警惕假银行App骗局。骗子会在Facebook Marketplace等渠道寻找卖家，在与卖家当面交易时，用伪造的银行App展示“转账已发出”，并冒充客服称新收款人需等待两小时到账；卖家实际上并未收到款项，货物却已被带走。12月14日，警方逮捕一名18岁男子，该男子涉嫌诈骗及违反《犯罪收益法》，目前已获保释。警方提醒，卖家不应在买家的手机App中输入银行资料，应以自己账户的实际入账情况判断付款是否成功。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4b5406095e83"
+  },
+  {
+    "id": "amz-FK1G1D7T",
+    "date": "2026-12-20",
+    "time": "08:43",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/FK1G1D7T",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "万海航运重返中国船厂订造6艘支线集装箱船 金额最高2.85亿美元",
+    "summary": "AMZ123获悉，万海航运重返中国黄埔文冲船厂，订造6艘支线集装箱船，交易金额介于2.586亿至2.85亿美元之间。每艘船载箱量约2500标箱，单船价格为4310万至4750万美元，含升级设备，6艘船合计新增约1.5万标箱运力。该笔采购于12月17日经董事会批准，买方为万海航运（新加坡），卖方为中国船舶集团黄埔文冲造船与中国船舶贸易，议价参考近期市场行情，交船时间与推进规格暂未披露。此前，该公司已在广州船厂持有10艘6000标箱船舶订单，这些船舶均可改造为液化天然气双燃料动力。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-71abd252d060"
+  },
+  {
+    "id": "amz-8DNijgcC",
+    "date": "2026-12-20",
+    "time": "08:33",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/8DNijgcC",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "泰国船东以1.824亿美元购入4艘二手MR油轮",
+    "summary": "AMZ123获悉，泰国干散货船东Precious Shipping已同意以1.824亿美元收购4艘二手MR型中型油轮，单船价格约为4560万美元。这4艘油轮分别为Pacific Pioneer、Pacific Explorer、Pacific Infinity和Pacific Horizon，其中前两艘由中国船厂于2025年建造，后两艘于2026年建造，合计载重约19.9988万吨。公司于12月14日就各艘船舶分别签署协议，并于12月17日向泰国证券交易所进行披露，旗下全资子公司将于2027年2月8日至3月31日期间接船。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-e8fea7493511"
+  },
+  {
+    "id": "amz-sC1sGjxv",
+    "date": "2026-12-20",
+    "time": "08:33",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/sC1sGjxv",
+    "sourceType": "media",
+    "score": 67,
+    "category": "logistics",
+    "title": "阳明海运通过舱位协议扩展中国至红海航线，2027年生效",
+    "summary": "AMZ123获悉，阳明海运将借助一项新的舱位协议，扩大其在中国至红海航线的覆盖范围，该协议自2027年1月起生效。阳明海运将向中联航运与中谷物流联合运营的RES/CRX服务采购舱位。该服务每周运营一个班次，投入8艘运力为1700至4600标箱的集装箱船，挂靠上海、宁波、南沙、吉达、亚喀巴与苏赫纳港。协议生效后，阳明海运将新增中国主要港口与沙特阿拉伯、约旦、埃及红海门户港口之间的连接。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-bfe9a42ac652"
+  },
+  {
+    "id": "amz-Z2iwvKJz",
+    "date": "2026-12-20",
+    "time": "08:33",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/Z2iwvKJz",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "希腊船东向中国船厂加订2艘1900标箱支线船",
+    "summary": "AMZ123获悉，希腊船东Alberta Shipmanagement近日向中国黄埔文冲造船加订2艘1900标箱支线集装箱船，进一步扩大其集装箱航运业务布局。此次订单为该公司行使原新造船协议所附带的选择权，2艘Bangkokmax型支线船计划于2028年9月和10月交付。此前，该公司首艘集装箱船Simply the Best已于2026年11月交付，另有1艘1900标箱船计划于2027年3月交付，目前未交付订单共3艘。全部完工后，该公司集装箱船队将达4艘、总运力约7600标箱，与油轮、干散货业务共同构成多元化布局。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c7fe05576ec1"
+  },
+  {
+    "id": "amz-efu8ALZP",
+    "date": "2026-12-20",
+    "time": "08:13",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/efu8ALZP",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊Haul设独立展区，近18.4万卖家在售商品",
+    "summary": "AMZ123获悉，亚马逊在厦门年度峰会现场为Haul超值购设置了独立展区，展位主题为“助力平价好物走向全球”。Haul主要面向20美元以下的低价商品。第三方数据显示，截至2026年11月，有近18.4万名卖家在Haul销售商品，这一数字约占亚马逊美国站活跃卖家的40%。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-d267276d40f4"
   },
   {
     "id": "was-q-127592",
@@ -44447,7 +44650,7 @@ window.NEWS_DATA = [
       "亚马逊",
       "广告营销"
     ],
-    "eventId": "evt-ca86acc5f198"
+    "eventId": "evt-4337af155918"
   },
   {
     "id": "was-q-126749",
@@ -48373,7 +48576,7 @@ window.NEWS_DATA = [
     "tags": [
       "TikTok Shop"
     ],
-    "eventId": "evt-8579bba44ac7"
+    "eventId": "evt-c720880b7bd9"
   },
   {
     "id": "amazon-forum-e9dc1aa7-436b-49f5-a3ba-5ba30687cf79",
