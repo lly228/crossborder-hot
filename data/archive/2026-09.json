@@ -14173,6 +14173,25 @@
     "eventId": "evt-ad4777422748"
   },
   {
+    "id": "amazon-forum-95ccbab5-2a61-430a-817c-d8bcb0d1fa10",
+    "date": "2026-09-22",
+    "time": "03:31",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/95ccbab5-2a61-430a-817c-d8bcb0d1fa10",
+    "sourceType": "official",
+    "score": 60,
+    "category": "market",
+    "title": "Get your payouts within 24 hours, at no cost",
+    "summary": "Starting September 21, 2026, Express Payout will be active by default for eligible sellers in the US, at no cost. When we initiate a payout, funds will reach eligible bank accounts within 24 hours, including weekends and holidays, instead of 3 to 5 business days. No action is required. Express Payout is active on your account if all of the following conditions are true: Your US bank account supports instant transfers. To verify whether your bank supports instant transfers, go to The Clearing Hou",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-dd67f602eee4"
+  },
+  {
     "id": "amz-YJWUWy6w",
     "date": "2026-09-22",
     "time": "03:21",
