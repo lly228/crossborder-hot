@@ -2,6 +2,111 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g84t4tnurrwg",
+    "date": "2026-12-23",
+    "time": "18:35",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g84t4tnurrwg",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "别人还在愁物流，日本站卖家已用亚马逊 Easy Ship 躺赢履约",
+    "summary": "在2026亚马逊全球开店跨境峰会的智能供应链分论坛中，「时效制胜：精准承诺驱动自配送生意增长」专场就从卖家的这些实际困扰出发，讲解如何兼顾时效、成本与绩效，并介绍了中国直发和海外仓两种发货模式下的履约方案与最新进展。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-f9b8dfaac18d"
+  },
+  {
+    "id": "mjzj-g84o0epuk074",
+    "date": "2026-12-23",
+    "time": "17:35",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g84o0epuk074",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "Facebook广告被拒怎么办？先改还是先申请复审，Meta和TikTok对照",
+    "summary": "广告被拒之后，很容易想到两个动作：「删了重发」和「直接点申诉」。这两件事都先别急着做。Meta 官方页面写得很直白：「编辑或删除因违反广告发布守则而被拒的广告不会从您的账户中移除违规行为。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-214ddb620445"
+  },
+  {
+    "id": "mjzj-g84jjaoy76rk",
+    "date": "2026-12-23",
+    "time": "16:45",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g84jjaoy76rk",
+    "sourceType": "media",
+    "score": 69,
+    "category": "logistics",
+    "title": "亚马逊峰会亲授：超龄库存、包装费怎么省，照着做就行",
+    "summary": "在2026亚马逊全球开店跨境峰会的智能供应链分论坛中，「利润分析：助力卖家科学决策」与「降本有道：AI驱动的成本优化」两场分享，围绕这些卖家的经营难题，带来了工具更新与降本方法。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-b2d744977b04"
+  },
+  {
+    "id": "mjzj-g84dqf1ua680",
+    "date": "2026-12-23",
+    "time": "15:38",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g84dqf1ua680",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "知情人士： 京东注资追觅半月前便已敲定，金额约20亿元",
+    "summary": "俞浩表示，“过去一段时间，我对自己的经营决策和管理方式进行了深刻反思。接下来，追觅将坚定聚焦主业，完善公司治理，踏踏实实做好技术、产品和经营。”",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-cc1be78ab729"
+  },
+  {
+    "id": "mjzj-g84crxcavjsw",
+    "date": "2026-12-23",
+    "time": "15:04",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g84crxcavjsw",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "26-cv-00655/00656｜深度破案！玩具巨头Schylling隐匿TRO双案维权，熔岩灯、捏捏乐高危！",
+    "summary": "麦家支持TRO预警｜2026-12-23",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-8002ecbd8f53"
+  },
+  {
     "id": "mjzj-g84aylmtbaps",
     "date": "2026-12-23",
     "time": "14:58",
@@ -151,6 +256,194 @@ window.NEWS_DATA = [
     "eventId": "evt-848cc68c8088"
   },
   {
+    "id": "was-q-127716",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127716",
+    "sourceType": "community",
+    "score": 61,
+    "category": "platform",
+    "title": "2027年亚马逊备案流程更新，全流程解析，助力快速备案成功",
+    "summary": "2027年亚马逊备案流程更新，全流程解析，助力快速备案成功 - 最近亚马逊官方又更新了亚马逊品牌备案流程页面，以下是更新的内容及其流程 第一步：通过网址或者卖家后台进入品牌后台页面（https://brandregistry.amazon.com/home），点击“注册新品牌”。 第二步：填写对应的品牌...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-7b206003aa96"
+  },
+  {
+    "id": "was-q-127704",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127704",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "亚马逊的飞轮，到底在鼓励你干什么？",
+    "summary": "亚马逊的飞轮，到底在鼓励你干什么？ - 关于亚马逊，流传着一种很微妙的说法：平台对卖家",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-daee5cc5ebb6"
+  },
+  {
+    "id": "was-q-127702",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127702",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "所有行业AI的发展如火如荼，作为亚马逊公司，你们的AI应用程度到哪一步了呢？业绩和利润是否更好了呢？",
+    "summary": "所有行业AI的发展如火如荼，作为亚马逊公司，你们的AI应用程度到哪一步了呢？业绩和利润是否更好了呢？ - 所有行业AI的发展如火如荼，作为亚马逊公司，你们的AI应用程度到哪一步了呢？业绩和利润是否更好了呢？ 作为亚马逊运营，你开发了哪些AI应用场景了？",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-07eff1bffd15"
+  },
+  {
+    "id": "was-q-127703",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127703",
+    "sourceType": "community",
+    "score": 55,
+    "category": "marketing",
+    "title": "运营技能干货最终贴：单干需要注意哪些事项，怎么尽可能提高单干成功率，可能是最后一次更新",
+    "summary": "运营技能干货最终贴：单干需要注意哪些事项，怎么尽可能提高单干成功率，可能是最后一次更新 - 前言： 朋友们，好久不见，见字如面。蓦然回首，已经三年半没有更新了。至于为什么没更新，之前聊过，觉得自己这些年没什么成长进步，所以没有什么值得分享的东西。这三年半，答主经历了很多，从做运营到做品牌方广告投放，再到自己带团队 0-1 开荒，其中充斥着非常多...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-b6fd580a734f"
+  },
+  {
+    "id": "was-q-127698",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127698",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "想了解下各位大佬公司如何平衡主流平台和非主流平台的内部架构和组织分工",
+    "summary": "想了解下各位大佬公司如何平衡主流平台和非主流平台的内部架构和组织分工 - 我们公司今年布局了很多新平台 原来只有亚马逊和沃尔玛，几年新增了Ebay、Temu、Wayfair和Tk 但是在产品定价和销售分工上出了很多问题，平台佣金不同，销售方式不同。像是Wayfair供货价格要比我们其他平台的销售价格低很多。同样的产品，同样的图片...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "Temu"
+    ],
+    "eventId": "evt-4218349c02a8"
+  },
+  {
+    "id": "was-q-127701",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127701",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "亚马逊已经禁止了一批检测实验室，因消息滞后找了被亚马逊禁止的检测实验室做报告，服务商说能转成同集团其他实验室的报告，平台真的会认吗？",
+    "summary": "亚马逊已经禁止了一批检测实验室，因消息滞后找了被亚马逊禁止的检测实验室做报告，服务商说能转成同集团其他实验室的报告，平台真的会认吗？ - 今年找了其中一家被禁的服务商做了全套检测，这会儿才发现他们已经不被亚马逊认可了，由于都是老链接所以暂时还没有被要求提供新的检测报告；机构目前的解决方案是把我们的报告转成他们其他实验室的，但是依然属于他们集团只是其他地方的分部。有跟我一样中招的卖家吗，按服务...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-ec98873d0aa3"
+  },
+  {
+    "id": "was-q-127694",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127694",
+    "sourceType": "community",
+    "score": 53,
+    "category": "logistics",
+    "title": "参加中欧计划，波兰捷克EPR包装法是否有义务注册",
+    "summary": "参加中欧计划，波兰捷克EPR包装法是否有义务注册 - 亚马逊欧洲的中欧计划，德国波兰捷克，其中波兰捷克订单我看很少，我可以放弃销售但要保留储存权限，因为我需要保留中欧计划，这样的话，那我还要注册波兰捷克的包装法吗？ 多个店铺账号一年不便宜将近一万，我目前了解到的口径是不需要，我已经注册了，打算注销",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-4c519fa39168"
+  },
+  {
+    "id": "was-q-127689",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127689",
+    "sourceType": "community",
+    "score": 61,
+    "category": "logistics",
+    "title": "亚马逊峰会亲授：超龄库存、包装费怎么省，照着做就行",
+    "summary": "亚马逊峰会亲授：超龄库存、包装费怎么省，照着做就行 - 在2026亚马逊全球开店跨境峰会的智能供应链分论坛中，「利润分析：助力卖家科学决策」与「降本有道：AI驱动的成本优化」两场分享，围绕这些卖家的经营难题，带来了工具更新与降本方法。 利润分析如何查清商品费用？全新的功能如何帮助卖家比较投入与节省？卖家助...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-b2d744977b04"
+  },
+  {
+    "id": "was-q-127686",
+    "date": "2026-12-23",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127686",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "1.7MB的Sculta，和Blender相比效果如何？Sculta更适合快速搭建底模和参数化修改，Blender则在局部精修、材质表现和渲染方面具有优势。",
+    "summary": "1.7MB的Sculta，和Blender相比效果如何？Sculta更适合快速搭建底模和参数化修改，Blender则在局部精修、材质表现和渲染方面具有优势。 - 上期介绍的用 GPT 来用 Blender 建模，今天再介绍一个建模软件，更快速、更低花费，也更实用。 就是这一个Sculta，Blender 软件大小就要一个 G，但是这个软件 1.7 MB 就能用来建模，是不是非常的牛？ 并且还有其他的对...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-2426ebfc203c"
+  },
+  {
     "id": "mjzj-g83qy5zxgveo",
     "date": "2026-12-23",
     "time": "11:23",
@@ -170,6 +463,28 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-d26cc27aeab7"
+  },
+  {
+    "id": "amz-8iCqfwal",
+    "date": "2026-12-23",
+    "time": "11:18",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/8iCqfwal",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "TikTok Shop携15家头部商家赴欧洲三国游学",
+    "summary": "AMZ123获悉，TikTok Shop欧洲跨境POP官方团队近期组织了《洞见欧洲·商启新程》欧洲主题游学活动。受邀的15家头部跨境大卖商家先后到访西班牙、英国和法国，行程涵盖工区圆桌分享、主题论坛、选品中心对接以及达人直播空间探访等环节。目前，平台已在多个欧洲站点布局选品中心与达人直播空间，为商家对接本地达人、内容及场地资源提供支持。TikTok Shop欧洲12国站点面向符合条件的中国内地和中国香港主体开放；加入英国和欧盟市场的商家可通过“领航计划”获得“10亿激励”。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "选品"
+    ],
+    "eventId": "evt-ec63f8682e5f"
   },
   {
     "id": "mjzj-g83pbbzux1j4",
@@ -276,6 +591,28 @@ window.NEWS_DATA = [
       "物流仓储"
     ],
     "eventId": "evt-2b872114f827"
+  },
+  {
+    "id": "amz-QtSNM1Tu",
+    "date": "2026-12-23",
+    "time": "10:48",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/QtSNM1Tu",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "Temu本土卖家计划已覆盖35个以上市场",
+    "summary": "AMZ123获悉，Temu的本土卖家计划目前覆盖全球35个以上市场。该计划于2024年推出，当地商家可借助该计划直接向本地消费者销售商品，并通过当地履约网络完成配送。在物流方面，Temu在欧洲拥有超过150家物流合作伙伴，其中包括DHL集团和法国邮政。DHL已与Temu签署合作备忘录，支持其欧洲本地商家的履约业务；双方还提出，未来在Temu欧洲销售额中，来自本地履约模式的比例有望达到80%。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Temu",
+      "物流仓储"
+    ],
+    "eventId": "evt-742e63d2ef7b"
   },
   {
     "id": "mjzj-g83npqi2q0ow",
@@ -417,6 +754,127 @@ window.NEWS_DATA = [
     "eventId": "evt-cb1db9f80ea5"
   },
   {
+    "id": "amz-BmnPLzXw",
+    "date": "2026-12-23",
+    "time": "10:18",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/BmnPLzXw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "泛亚航运开通“六景-钦州”自营航线",
+    "summary": "AMZ123获悉，12月11日，泛亚航运旗下五洲航运的“贵港振洋001”轮自六景启航，经平陆运河驶往钦州，标志着“六景-钦州”自营航线正式投入运营。目前该航线投入1艘载重3400吨型船舶，按3天班运营，航行时间为2-3天。船舶抵达钦州后，可衔接泛亚航运的内贸干线。航线货类覆盖木片、铝土矿、粮食等进口货物，以及纸品、建材、化肥、钢材、汽车零配件等出口货物。未来，该航线将协同北部湾港，服务西部陆海新通道建设。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-bf0a7b6b5dec"
+  },
+  {
+    "id": "amz-8vXCZZWr",
+    "date": "2026-12-23",
+    "time": "10:18",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/8vXCZZWr",
+    "sourceType": "media",
+    "score": 63,
+    "category": "logistics",
+    "title": "FMC重申船公司须在2027年3月1日前申报出口政策",
+    "summary": "AMZ123获悉，美国联邦海事委员会（FMC）于11月17日发布行业提醒，经营美国集装箱海运业务的有船公共承运人须每年3月1日前提交书面出口政策，下一次申报截止日期为2027年3月1日。该文件需说明出口舱位定价、空箱供应与调运，以及停航或拒舱后为货主提供的替代安排，并须使用英文、由授权负责人签署。未按期提交的，每项违规民事罚款最高14,988美元；明知且故意违规的，每项最高74,943美元；持续违规的，每一天可分别构成一项违规。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-56929eee174a"
+  },
+  {
+    "id": "amz-XWsJm6SG",
+    "date": "2026-12-23",
+    "time": "10:18",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/XWsJm6SG",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "俄哈央行与银联公布12月23日汇率",
+    "summary": "AMZ123获悉，2026年12月23日，俄罗斯中央银行、哈萨克斯坦国家银行及中国银联发布了当日的汇率数据。按俄罗斯中央银行公布的外汇官方牌价，1人民币可兑换12.3063卢布；按哈萨克斯坦国家银行公布的外汇官方牌价，1人民币可兑换69.22坚戈；按中国银联公布的汇率，1人民币可兑换12.2313卢布、68.6551坚戈。以上汇率信息仅供参考。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-9c70dbe58c17"
+  },
+  {
+    "id": "amz-b3K49N1n",
+    "date": "2026-12-23",
+    "time": "10:17",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/b3K49N1n",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "英国公布外观设计改革方案，最早于2027年5月生效",
+    "summary": "AMZ123获悉，英国政府公布了外观设计制度改革方案。多数变更需修改一级立法，最早可能在2027年5月生效，实际实施时间可能更晚。该方案拟赋予审查官有针对性的检索审查权，以便在特定情形下核查申请是否符合授权标准；拟将外观设计延期公开期从最长12个月延长至30个月，自优先权日或申请日中较早者起算。该立法还将明确，包含动画或转场效果的设计可获注册保护，并拟统一未注册外观保护与英国未注册外观权的资格要求和保护期限。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-a5f30cb1d6ad"
+  },
+  {
+    "id": "amz-cy5lpN4M",
+    "date": "2026-12-23",
+    "time": "10:17",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/cy5lpN4M",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "印尼与中国12月14日签署新鲜整榴莲对华出口议定书",
+    "summary": "AMZ123获悉，印尼与中国于12月14日在北京签署新鲜整榴莲出口议定书，允许未去皮、未冷冻的印尼鲜榴莲进入中国市场。此前，双方已于2025年5月25日签署冷冻榴莲出口议定书。出口果园须为注册供应商，并落实良好农业规范；包装厂须具备植物检疫资质，并通过中国海关CIFER系统注册。每批货物须附植物检疫证书，以实现从果园到目的国的全程追溯。2026年1月至11月，印尼对华冷冻水果出口约9600吨，货值5891万美元。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-a718a79a2e46"
+  },
+  {
+    "id": "amz-QN7grAI7",
+    "date": "2026-12-23",
+    "time": "10:17",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/QN7grAI7",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "哈萨克斯坦12月23日一读审议《消费者权益保护法》修订草案 拟要求境外电商平台设立本地代表",
+    "summary": "AMZ123获悉，哈萨克斯坦议会于12月23日在阿斯塔纳对《消费者权益保护法》修订草案进行一读审议。该草案要求在该国运营的境外电商平台指定本地代表，负责处理商品质量纠纷与消费者投诉。直接签约并配送商品的企业也须承担相应法律责任。哈方计划在草案二读前进一步完善退换货细则，以缓解跨境网购维权困难的问题。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-5debc01e730e"
+  },
+  {
     "id": "mjzj-g83kl778b7r4",
     "date": "2026-12-23",
     "time": "10:09",
@@ -497,6 +955,129 @@ window.NEWS_DATA = [
     "eventId": "evt-f207fb7efc7b"
   },
   {
+    "id": "amz-WVkrTnnX",
+    "date": "2026-12-23",
+    "time": "09:47",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/WVkrTnnX",
+    "sourceType": "media",
+    "score": 73,
+    "category": "policy",
+    "title": "Molynk蛋糕捏捏定价近70美元，高峰月销可破300万元",
+    "summary": "AMZ123获悉，上海原创品牌Molynk的一款蛋糕捏捏定价近70美元。该品牌最早由东南亚TikTok达人自发开箱而获得关注，高峰时期其单品单月销售额可突破300万元。在东南亚市场，消费者对脆皮捏捏的接受度一般，更偏好慢回弹及仿真食物造型的产品；白牌产品则陷入同质化价格战，1688平台上12个装脆皮捏捏的批发价约为3元。监管方面，泰国将捏捏类软胶玩具列为强制管控产品，须具备TISI认证，本月泰国海关查获6.1万件无TIS标识的软胶解压玩具。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-03c2ed0a2c2b"
+  },
+  {
+    "id": "amz-ncwvrH5c",
+    "date": "2026-12-23",
+    "time": "09:47",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ncwvrH5c",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "北美货代UniUni被法院接管 欠RBC约2820万美元",
+    "summary": "AMZ123获悉，不列颠哥伦比亚省最高法院已指定FTI Consulting Canada Inc.担任接管人，接管北美货代UniUni的资产、业务及物业，目的是尽量减少RBC的损失。RBC表示，UniUni欠其约2820万美元及近400万加元，相关款项于10月9日到期后未能偿还。接管程序启动后，卖家的在途包裹将由接管人负责清点、分类和处置。Ridge披露，约2万笔订单滞留于UniUni、1万笔滞留于GOFO，其已为重新发货支付超过100万美元的加急运费。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-1e31424a59a7"
+  },
+  {
+    "id": "amz-v20BvbU3",
+    "date": "2026-12-23",
+    "time": "09:47",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/v20BvbU3",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "四部门印发铁水联运行动方案 2028年沿海港口铁路进港率将达78%",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-39ca68544593"
+  },
+  {
+    "id": "amz-GDSIhoau",
+    "date": "2026-12-23",
+    "time": "09:47",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/GDSIhoau",
+    "sourceType": "media",
+    "score": 69,
+    "category": "platform",
+    "title": "汽配卖家扬腾创新年营收44亿元 拟登陆深交所创业板",
+    "summary": "AMZ123获悉，福建扬腾创新信息科技股份有限公司已更新招股书，计划募资8.02亿元登陆深交所创业板，保荐机构为中金公司。该公司依托自有品牌A-Premium，在亚马逊北美汽配垂类中位居类目第一，2025年实现营收44.4亿元，归母净利润3.71亿元。在经营模式上，公司并不自建工厂，而是向国内汽配供应商采购成品，贴自有品牌进行销售，目前拥有约18.62万个SKU，2026年上半年营收达26.57亿元。其营收中超过八成来自亚马逊、eBay等第三方平台，其中亚马逊渠道占比接近三分之二。目前，该公司IPO仍处于审核问询阶段，发行还需深交所和证监会履行后续程序。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-67b2637356e4"
+  },
+  {
+    "id": "amz-Ele9lX3n",
+    "date": "2026-12-23",
+    "time": "09:47",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/Ele9lX3n",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "京东宣布注资追觅科技纾困",
+    "summary": "AMZ123获悉，12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，宣布向追觅科技注资，帮助该公司摆脱当前困境并恢复正常经营。此次注资金额或达20亿元，不过京东与追觅方面均未对具体金额作出正式确认。同日，追觅创始人俞浩发文向刘强东致谢，并表示已对过往的经营决策与管理方式作出反思，后续将聚焦主业。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-8e46d89a9178"
+  },
+  {
+    "id": "amz-E32WN7Pv",
+    "date": "2026-12-23",
+    "time": "09:47",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/E32WN7Pv",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "TikTok Shop美区黑五直播生意增长超4倍",
+    "summary": "AMZ123获悉，2026年黑五网一期间，TikTok Shop美区跨境POP商家的直播生意同比增长超过4倍，单场成交额突破10万美元的场次较去年同期实现翻倍。平台同步发布了黑五商家直播的标杆案例，并从好商品、好内容、好营销三个维度对直播打法进行了解读。在货盘层面，配饰商家Tewiky通过聚合链接收拢同类SKU，并辅以高频拍卖玩法；在内容层面，LUVME HAIR借助外籍主播的现场造型演示与超长直播时长拉动成交；在营销节奏层面，Weture则以差异化货盘搭配高货值福袋，刷新了家居家装类目的直播成交纪录。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-2580ad9d42ec"
+  },
+  {
     "id": "mjzj-g83iqh6bdla8",
     "date": "2026-12-23",
     "time": "09:46",
@@ -535,6 +1116,48 @@ window.NEWS_DATA = [
     "eventId": "evt-a5b85ebc0e0d"
   },
   {
+    "id": "mjzj-g84n9ls4msxs",
+    "date": "2026-12-23",
+    "time": "09:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g84n9ls4msxs",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊美国站数量折扣新政",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-aa8bfabaa028"
+  },
+  {
+    "id": "amz-87uEDOyF",
+    "date": "2026-12-23",
+    "time": "09:27",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/87uEDOyF",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "德国要求TikTok在2027年一季度明确是否移交欧洲业务多数控制权",
+    "summary": "AMZ123获悉，德国媒体部长沃尔夫拉姆·魏默要求TikTok在2027年第一季度表明立场。魏默要求TikTok就以下方案展开讨论：由欧洲投资者通过合资企业取得TikTok欧洲业务至少51%的控制权。魏默表示，如果TikTok拒绝谈判，德国政府将在2027年内作出政治回应。魏默已与金融、电信、媒体和科技领域的潜在投资者接触，但未透露投资者名单。TikTok回应称，该公司已遵守欧盟《数字服务法》和数据保护法规，并提及一项金额为120亿欧元的欧洲用户数据保护项目。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop"
+    ],
+    "eventId": "evt-cb239b029381"
+  },
+  {
     "id": "mjzj-g81eulbc2l8g",
     "date": "2026-12-23",
     "time": "09:26",
@@ -555,6 +1178,28 @@ window.NEWS_DATA = [
       "选品"
     ],
     "eventId": "evt-c892773db991"
+  },
+  {
+    "id": "amz-KZsSfoxU",
+    "date": "2026-12-23",
+    "time": "09:17",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/KZsSfoxU",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "XTREM墨水屏手机壳9个月海外销量突破15万件",
+    "summary": "AMZ123获悉，深圳品牌XTREM推出了一款内嵌四色墨水屏的手机壳，用户可通过GSHELL App上传照片、AI生成图案并将其同步至手机壳，产品采用NFC反向取电技术。自开售以来，该手机壳在9个月内海外销量突破15万件，半年营收超过千万元。目前，该产品已进驻东南亚多家苹果授权零售门店，并拓展至20余个国家和地区。今年4月起，XTREM加大了在TikTok、Instagram等海外社交媒体平台及网红营销方面的投入。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-9b15dff2571c"
   },
   {
     "id": "mjzj-g83fltb7nf9c",
@@ -579,6 +1224,28 @@ window.NEWS_DATA = [
     "eventId": "evt-3cb6e1d5f04c"
   },
   {
+    "id": "mjzj-g83fg30t12io",
+    "date": "2026-12-23",
+    "time": "09:10",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g83fg30t12io",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "不打广告也能被精准推荐？亚马逊AI团队揭秘Alexa的推荐逻辑",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "广告营销"
+    ],
+    "eventId": "evt-323bed62810a"
+  },
+  {
     "id": "mjzj-g819xrtk78qo",
     "date": "2026-12-23",
     "time": "08:50",
@@ -598,6 +1265,46 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-125cfea908d7"
+  },
+  {
+    "id": "mjzj-g83cd5d49iww",
+    "date": "2026-12-23",
+    "time": "08:41",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g83cd5d49iww",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "跨境电商卖家注册一个香港公司的好处有哪些？",
+    "summary": "香港公司助力跨境卖家实现税务优化、资金灵活、品牌提升，是规范化发展的重要选择。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-77479b4c7a9a"
+  },
+  {
+    "id": "mjzj-g80mrparvbpc",
+    "date": "2026-12-23",
+    "time": "08:24",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g80mrparvbpc",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "HASP佣金奖励12月31日截止：超门槛部分只收5%，差额月底退回",
+    "summary": "HASP为受邀制新品佣金奖励：父ASIN首次上FBA后12个月内，超门槛售价部分按5%计佣，月底抵免，须在2026年12月31日前首次入库。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-b537ce95dfdb"
   },
   {
     "id": "amz-3P2UAie9",
@@ -702,6 +1409,27 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "eventId": "evt-880bd1cbecbd"
+  },
+  {
+    "id": "amz-oV73Ww0z",
+    "date": "2026-12-23",
+    "time": "07:15",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/oV73Ww0z",
+    "sourceType": "media",
+    "score": 81,
+    "category": "logistics",
+    "title": "亚马逊FBA配送费减免门槛升至5% 数量折扣扩展至普通买家",
+    "summary": "AMZ123获悉，亚马逊将于2027年1月15日起，把原本仅面向Amazon Business企业买家的数量阶梯折扣扩展至所有普通消费者。平台未提供仅保留企业端折扣、屏蔽零售端的开关；卖家如不删除相关设置，企业端和零售端将同步生效。单独的多件装ASIN不受此次调整影响，零售端不会展示其数量折扣。同日，同一ASIN多件订单的FBA配送费减免门槛由单价折扣3%提高至5%。3%、4%的折扣仍会展示给买家，但不再触发配送费减免；虚拟多件装、整箱发仓、买X送Y促销等也可触发减免，达标后系统自动减免。官方统计平均每件可省0.61美元，具体金额以后台实际计费为准。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-365c40a7d332"
   },
   {
     "id": "was-q-127684",
