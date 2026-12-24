@@ -2,6 +2,251 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g88dtie57qps",
+    "date": "2026-12-24",
+    "time": "18:27",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g88dtie57qps",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "北美尾程连环爆雷！十万件包裹或滞留",
+    "summary": "两者本质完全不一样。爆仓是货太多，运力跟不上，等一段时间还有派送机会；资金链断裂是现金流枯竭，没有钱调度司机、维持仓库运转，干等很难等来转机。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-83b4d0ef6552"
+  },
+  {
+    "id": "mjzj-g88cxu031dz4",
+    "date": "2026-12-24",
+    "time": "18:23",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g88cxu031dz4",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "重磅！某电商平台偷税逃税近5亿，12人获刑",
+    "summary": "政策有一条不可动摇的底线：商品仅限个人自用，不允许流入国内市场再次批量销售。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-2ffbd03f40ef"
+  },
+  {
+    "id": "mjzj-g88bt86kqg3k",
+    "date": "2026-12-24",
+    "time": "18:11",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g88bt86kqg3k",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "TikTok Shop广告消耗异常已修复 赔付须提工单 28日启动",
+    "summary": "目前平台已定位并修复，广告投放恢复正常。该事件不支持自动赔付，商家须自行发起工单申请，未提交工单的账户无法获得赔付。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-3b65c88215b8"
+  },
+  {
+    "id": "mjzj-g88bo643o4jk",
+    "date": "2026-12-24",
+    "time": "18:09",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g88bo643o4jk",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "Lazada印尼LazMall 2027年启用新收费 免运计划调佣金",
+    "summary": "基础费用由三部分构成：固定1.82%交易手续费、按类目差异化收取的平台佣金、每单1250印尼盾的订单处理费。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Lazada"
+    ],
+    "eventId": "evt-82d5285064f9"
+  },
+  {
+    "id": "190818",
+    "date": "2026-12-24",
+    "time": "17:58",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190818",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "李佳琦杀入韩国，1000万人围观！赵露思、王鹤棣等明星也在疯狂布局海外",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-a28f3d965d3a"
+  },
+  {
+    "id": "mjzj-g872892o0fsw",
+    "date": "2026-12-24",
+    "time": "17:35",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g872892o0fsw",
+    "sourceType": "media",
+    "score": 55,
+    "category": "marketing",
+    "title": "约四分之三的成片是9:16，照这个比例排拍摄容易算错",
+    "summary": "看视频制作报表，先问每一行代表什么。一条成片、一个账号有产出的那一周、一个账号，分别能回答不同的问题。用收纳箱广告演示怎样把报表和拍摄单分开看。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-9a27db0eff03"
+  },
+  {
+    "id": "190816",
+    "date": "2026-12-24",
+    "time": "16:00",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190816",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "毛利空间超40%？灯饰工厂正在错过的高增长品类",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-bf77bc7f1ceb"
+  },
+  {
+    "id": "mjzj-g881h1cbbpc0",
+    "date": "2026-12-24",
+    "time": "15:42",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g881h1cbbpc0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "【潮起大湾区 闽商闯全球】2026湾区闽商品牌出海专委会年会 暨第三届闽籍跨境电商人年度盛会在深圳盛大启幕",
+    "summary": "本次大会以实战分享、产业对接、思想对话为主线，既是一次年度盘点，更是一场面向2027的行业动员。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-4d250f5b7756"
+  },
+  {
+    "id": "190817",
+    "date": "2026-12-24",
+    "time": "15:25",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190817",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "雨果大会重磅③：98%的中国卖家已用AI！真正跑通智能工作流的仅16%",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-121ba115722d"
+  },
+  {
+    "id": "mjzj-g87x25cech6o",
+    "date": "2026-12-24",
+    "time": "15:09",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g87x25cech6o",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "26-CV-02756 | 平安夜不平安，Whitewood代理巴黎浪漫之旅版权发案，全品类印花卖家速查！",
+    "summary": "麦家支持TRO预警｜2026-12-24",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-40fdb6870b71"
+  },
+  {
+    "id": "mjzj-g87uqasylukg",
+    "date": "2026-12-24",
+    "time": "14:53",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g87uqasylukg",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "【麦家支持案例分享】助力老客户成功化解TRO危机，挽回78%冻结资金",
+    "summary": "TRO危机考验的不仅是卖家的应急能力，更是服务商的专业深度与资源整合力。麦家支持凭借对跨境电商知识产权纠纷的深刻洞察，以及覆盖全球的律师网络，已为上万卖家成功化解TRO风险。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-c291b6f25f40"
+  },
+  {
+    "id": "mjzj-g87uk7u21iww",
+    "date": "2026-12-24",
+    "time": "14:51",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g87uk7u21iww",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "亚马逊集中下发P-4审核，部分主体变更老店被限制销售",
+    "summary": "从目前披露的情况来看，曾经进行过主体变更的店铺是本轮审核涉及的主要群体。部分账号完成主体变更后一直正常出单，此次仍被纳入复核范围。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-56dbb866d664"
+  },
+  {
     "id": "mjzj-g87u7b6whybk",
     "date": "2026-12-24",
     "time": "14:50",
@@ -19,6 +264,27 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-f055bcd0f7c2"
+  },
+  {
+    "id": "mjzj-g87y2n7hnzeo",
+    "date": "2026-12-24",
+    "time": "14:49",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g87y2n7hnzeo",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "圣诞前，美国UniUni超10万件包裹滞留，大批卖家受到影响！",
+    "summary": "临近圣诞节，美国尾程物流运营商UniUni却掉链子了",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-b9894af9bce1"
   },
   {
     "id": "mjzj-g8491rjlp6v4",
@@ -137,6 +403,65 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-9a8ea44f0166"
+  },
+  {
+    "id": "was-q-127752",
+    "date": "2026-12-24",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127752",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "反查3个竞品，整理出3920个关键词：新手是怎么一步步筛选的？",
+    "summary": "反查3个竞品，整理出3920个关键词：新手是怎么一步步筛选的？ - 最近在练习竞品关键词分析，找了3个美国站的 Christmas Ball Ornaments（圣诞球形装饰挂件）竞品，想看看能不能从反查出来的数据里整理出一份比较有用的词库。 一开始拿到数据，我想得还挺简单的，觉得搜索量高的词肯定更值得选。结果真正开始整...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-aab866dabe84"
+  },
+  {
+    "id": "was-q-127751",
+    "date": "2026-12-24",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127751",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "【AI实战】深度研究--使用Skill一键完成类目数据采集和调研（含技术探讨和Skill包及Demo文件）",
+    "summary": "【AI实战】深度研究--使用Skill一键完成类目数据采集和调研（含技术探讨和Skill包及Demo文件） - 还是话不多说先展示效果 截图太多观感不好，想看全部的点击下载本地文件（Skill包不在这里，在文末） DEMO文件 US_Shampoo_20261222_full_report.rar 遵循我...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-9016c429c184"
+  },
+  {
+    "id": "was-q-127747",
+    "date": "2026-12-24",
+    "time": "11:25",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/127747",
+    "sourceType": "community",
+    "score": 47,
+    "category": "marketing",
+    "title": "站外Deal的订单停了，自然排名还在涨，这才算推广有效吗？",
+    "summary": "站外Deal的订单停了，自然排名还在涨，这才算推广有效吗？ - 最近看到社区有同行在讨论站外放量对关键词自然排名的影响，我比较好奇的是，大家平时做完一轮站外，究竟是怎么判断推广效果的？ 活动期间单量翻倍，排名往前走，这些都比较好理解。但如果活动结束后，单量回落了，自然排名却还在往前走，这笔推广费到底算不算花得值？ ...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "广告营销"
+    ],
+    "eventId": "evt-2348d6e535d5"
   },
   {
     "id": "mjzj-g879i4sm6juo",
@@ -285,6 +610,174 @@ window.NEWS_DATA = [
     "eventId": "evt-8150541c7c76"
   },
   {
+    "id": "amz-o1Phi2dp",
+    "date": "2026-12-24",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/o1Phi2dp",
+    "sourceType": "media",
+    "score": 55,
+    "category": "logistics",
+    "title": "UniUni暂停美国揽收 至少10万件包裹滞留",
+    "summary": "AMZ123获悉，12月16日，物流服务商UniUni向客户发出通知，暂停美国境内新包裹的揽收业务。目前至少有10万件包裹滞留在美国各地仓库，业内估算受影响的包裹数量可能超过百万件。12月23日，GOFO已获得相关接管方许可，可协助商家取回滞留在UniUni仓库的包裹并重新安排配送，但配送费用需由商家自行承担，且暂时无法承诺具体的送达时间。服装品牌Comfrt有近5万件包裹滞留，已向受影响消费者提供退款及40美元购物抵用金；钱包及配饰品牌Ridge预计将额外支出超过100万美元的加急配送费用。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-3505988542de"
+  },
+  {
+    "id": "amz-TltztKkf",
+    "date": "2026-12-24",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/TltztKkf",
+    "sourceType": "media",
+    "score": 63,
+    "category": "logistics",
+    "title": "达飞升级电子提单模板，明确电子正本身份",
+    "summary": "AMZ123获悉，达飞集团公布电子提单模板升级方案，将旧模板中的“Copy – Non-Negotiable Bill of Lading”标识调整为“Original Bill of Lading Issued Electronically”，即“以电子方式签发的正本提单”。新模板统一了标题与格式，旨在更清晰地呈现电子正本提单的身份，并明确其与海运单之间的区别。此次升级沿用现有操作流程，重点在于提升单证识别的清晰度与一致性。达飞官网持续列示其到2030年全面采用电子提单的承诺。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-f475531bf70b"
+  },
+  {
+    "id": "amz-6GMbFmUp",
+    "date": "2026-12-24",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/6GMbFmUp",
+    "sourceType": "media",
+    "score": 61,
+    "category": "policy",
+    "title": "TikTok Shop美区：跨仓发货异常订单或按件收取1美元",
+    "summary": "AMZ123获悉，TikTok Shop美区针对使用TikTok Shipping和CBT揽收的自发货卖家作出规定：触发平台跨仓发货异常判定的订单，可能被收取每件1美元的额外费用；若卖家在生成面单前成功修改发货仓库，并从新仓库发出货物，则不会产生该费用。此外，包裹重量、尺寸申报不准确，或危险品运输申报及运输标签不合规，也可能产生额外费用。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "政策合规"
+    ],
+    "eventId": "evt-48a8461c8ca5"
+  },
+  {
+    "id": "amz-gs2nxFlC",
+    "date": "2026-12-24",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/gs2nxFlC",
+    "sourceType": "media",
+    "score": 67,
+    "category": "logistics",
+    "title": "CBP拟将报关行CTPAT验证推迟至2028年7月",
+    "summary": "AMZ123获悉，美国海关与边境保护局（CBP）拟发布临时最终规则，将报关行CTPAT验证要求的全面强制执行时间推迟至2028年7月。2027年1月31日前，外国进口商仍可委托任何持牌报关行，未加入CTPAT的报关行须在此前提交申请。2027年1月31日至5月5日，已提交申请但未完成认证或验证的报关行可继续办理业务；5月5日至2028年7月，外国进口商须委托已通过验证或已取得认证的报关行。CBP已将豁免截止日期更正为2028年7月5日。此次延期仅涉及报关行CTPAT验证，进口商身份申报要求仍按原计划于2027年1月5日生效。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-0ff3d3ec25e0"
+  },
+  {
+    "id": "amz-0kJXGse0",
+    "date": "2026-12-24",
+    "time": "10:20",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/0kJXGse0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "12月24日人民币兑卢布报12.2625",
+    "summary": "AMZ123获悉，12月24日，俄罗斯央行公布的官方牌价显示，1人民币可兑12.2625卢布，1美元可兑82.3316卢布。哈萨克斯坦国家银行同日公布的牌价显示，1人民币可兑69.22坚戈，1美元可兑464.08坚戈。中国银联汇率则显示，1人民币可兑12.2694卢布、68.4547坚戈，1美元可兑6.7188人民币。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c5ea63eda599"
+  },
+  {
+    "id": "amz-y4NCL7lu",
+    "date": "2026-12-24",
+    "time": "10:00",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/y4NCL7lu",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "Shopee 2027年元旦物流时效豁免2天 部分渠道延误3至5天",
+    "summary": "AMZ123获悉，Shopee发布2027年元旦假期安排，将在1月1日和1月2日豁免卖家2日的物流时效，该豁免仅针对发货工作日，1月3日起恢复正常发货。东莞、义乌、泉州、济南、南宁仓正常上班；中国香港仓按通知放假，并于2026年12月31日16:00截止收货。在SLS空运及陆运渠道方面，马来西亚、菲律宾、巴西预计延误3至5天，其余站点预计延误2天左右；海运渠道中，马来西亚、菲律宾预计延误3至5天，新加坡站点及中国台湾市场预计延误2天左右。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Shopee",
+      "物流仓储"
+    ],
+    "eventId": "evt-511ada36c996"
+  },
+  {
+    "id": "amz-c767mrqk",
+    "date": "2026-12-24",
+    "time": "10:00",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/c767mrqk",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "印尼对华水产品出口额增长26%至12.1亿美元，鱿鱼章鱼品类增幅达73%",
+    "summary": "AMZ123获悉，印尼海洋与渔业部“鱼市”平台援引印尼中央统计局数据称，印尼对华水产品出口额同比增长26%，达到12.1亿美元。中国是印尼第二大水产品出口目的地，仅次于美国，印尼对美出口额为18.2亿美元。从出口数量看，印尼对华发货量约38.621万吨，同比小幅下降0.15%。分品类看，鱿鱼、乌贼和章鱼贡献最大，出口额达4.5948亿美元，增长73.22%。截至11月，已有672家印尼渔业企业取得对华出口准入资质。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "选品"
+    ],
+    "eventId": "evt-4bcbfde20c59"
+  },
+  {
+    "id": "amz-xWbF7kSm",
+    "date": "2026-12-24",
+    "time": "10:00",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/xWbF7kSm",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "Shopee中国台湾站优化图片尺寸表转模板流程 支持系统自动生成",
+    "summary": "AMZ123获悉，Shopee中国台湾本土站宣布，平台预计自2026年12月22日起陆续优化“图片尺寸表转模板”流程。卖家上传图片尺寸表后，系统将自动生成推荐的尺寸表模板，卖家只需对照商品规格确认即可，无须手动点击转换。新上架商品与编辑既有商品均适用相同的尺寸表转换规则。若卖家尚未在商品编辑页选择“套用”或“不同意”，该商品也会出现在“AI商品优化”的待优化清单中，便于卖家快速确认并套用。该流程可减少卖家手动转换的操作步骤。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Shopee"
+    ],
+    "eventId": "evt-02b880ec7870"
+  },
+  {
     "id": "mjzj-g874th9om8e8",
     "date": "2026-12-24",
     "time": "09:58",
@@ -304,6 +797,25 @@ window.NEWS_DATA = [
       "政策合规"
     ],
     "eventId": "evt-ea69f9ee989c"
+  },
+  {
+    "id": "190812",
+    "date": "2026-12-24",
+    "time": "09:54",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190812",
+    "sourceType": "media",
+    "score": 55,
+    "category": "platform",
+    "title": "仅87家卖家入驻！又一新平台上线，面向卖家招商",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-d4cb28c79749"
   },
   {
     "id": "mjzj-g873jnebif40",
@@ -326,6 +838,28 @@ window.NEWS_DATA = [
       "物流仓储"
     ],
     "eventId": "evt-792245437f7c"
+  },
+  {
+    "id": "190811",
+    "date": "2026-12-24",
+    "time": "09:47",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190811",
+    "sourceType": "media",
+    "score": 65,
+    "category": "marketing",
+    "title": "2027亚马逊选品报告：十个方向，上百个品类推荐，全在这里",
+    "summary": "",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "选品"
+    ],
+    "eventId": "evt-63de5912396f"
   },
   {
     "id": "mjzj-g858a65pzqww",
@@ -392,6 +926,67 @@ window.NEWS_DATA = [
     "eventId": "evt-0b23b3086908"
   },
   {
+    "id": "amz-umxdvQ9v",
+    "date": "2026-12-24",
+    "time": "09:40",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/umxdvQ9v",
+    "sourceType": "media",
+    "score": 75,
+    "category": "policy",
+    "title": "菲律宾微型纳税人一次性税款减免延期至2027年6月30日",
+    "summary": "AMZ123获悉，菲律宾国税局已发布第8-2026号收入条例，将面向微型纳税人的一次性税款减免计划截止时间延长至2027年6月30日。符合条件的微型纳税人需向管辖所属的税务区办事处提交减免申请；申请获批后，每份申请一次性缴纳5000比索，即可取得结案证明，对应的涉税案件也随之办结。截至11月28日，已有7037名微型纳税人享受该政策，27610份申请获批，涉及税款及罚金总额超过5.08亿比索。新规将在官方公报或国税局官网刊登15天后正式生效。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-65691243533c"
+  },
+  {
+    "id": "amz-k82CNXP9",
+    "date": "2026-12-24",
+    "time": "09:40",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/k82CNXP9",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "广州跨境电商十年进出口规模增长近14倍 2025年突破2100亿元",
+    "summary": "AMZ123获悉，自2016年获批国家跨境电商综合试验区以来，广州跨境电商进出口规模在十年间增长近14倍。2025年，广州跨境电商进出口额突破2100亿元，占全市外贸比重由1.7%提升至17%。全市已集聚市场主体超10万家，建成30个跨境电商产业园。广州连续四年在商务部综试区考核评估中位居全国第一档。此外，《广州市跨境电子商务促进条例》将于2027年1月1日正式施行，这是广州综试区获批十年来出台的首部跨境电商专项地方性促进法规。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-f248655e5b6d"
+  },
+  {
+    "id": "amz-u6XoZwM3",
+    "date": "2026-12-24",
+    "time": "09:40",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/u6XoZwM3",
+    "sourceType": "media",
+    "score": 63,
+    "category": "platform",
+    "title": "Lazada印尼LazMall将启用新收费结构 免运计划佣金同步调整",
+    "summary": "AMZ123获悉，Lazada印尼公布，LazMall品牌卖家将于2027年1月1日起启用新版收费结构。基础费用由三部分构成：固定1.82%的交易手续费、按类目差异化收取的平台佣金，以及每单1250印尼盾的订单处理费。交易费叠加类目佣金后的基础总费率区间为4.32%至13.52%。此次同步调整Free Shipping Max免运项目的佣金规则，费率区间为1.5%至11%，单件商品收费上限为60000印尼盾。此外，Voucher MAX券费按订单金额的3.5%计收，单笔封顶50000印尼盾。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "Lazada"
+    ],
+    "eventId": "evt-82d5285064f9"
+  },
+  {
     "id": "mjzj-g858iylneosg",
     "date": "2026-12-24",
     "time": "09:30",
@@ -436,6 +1031,109 @@ window.NEWS_DATA = [
     "eventId": "evt-d16ce2335e77"
   },
   {
+    "id": "amz-WdgcpfEU",
+    "date": "2026-12-24",
+    "time": "09:30",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/WdgcpfEU",
+    "sourceType": "media",
+    "score": 61,
+    "category": "marketing",
+    "title": "TikTok Shop广告消耗异常已修复，商家须提交工单申请赔付，28日起启动",
+    "summary": "AMZ123获悉，针对12月22日部分广告账户消耗异常飙升的情况，TikTok Shop已发布赔付说明。此次异常消耗仅发生在2026年12月22日17时58分至18时35分，主要影响东南亚TikTok Shop投放账户。目前平台已查明该问题并完成修复，广告投放已恢复正常。该事件不支持自动赔付，商家需自行提交工单申请；未提交工单的账户无法获得赔付。工单提交完成后，预计自12月28日起的6个工作日内启动赔付流程。工单分类为“效果和投放—GMV Max—消耗激增”。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "TikTok Shop",
+      "广告营销"
+    ],
+    "eventId": "evt-3b65c88215b8"
+  },
+  {
+    "id": "amz-ovIexVj2",
+    "date": "2026-12-24",
+    "time": "09:29",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/ovIexVj2",
+    "sourceType": "media",
+    "score": 75,
+    "category": "policy",
+    "title": "印尼圣诞新年限制三轴及以上货车通行 禁令缩短至约14天并设4个窗口期",
+    "summary": "AMZ123获悉，印尼政府于12月22日公布圣诞及新年假期货运车辆管制新规。针对三轴及以上货运卡车，在限行周期内设置了4个可通行窗口期，官方将原计划连续19天的禁令压缩至约14天的管制时长。此前方案为不间断限行，物流行业与企业担忧原材料、工业品运输受阻，政府随后对联合政令进行修订，在限行区间内穿插开放通行时段。4个通行窗口期分别为12月21日23时至22日12时、12月25日6时至26日12时，其余窗口为12月28日6时至30日12时，以及2027年1月5日全天24小时开放。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "物流仓储"
+    ],
+    "eventId": "evt-02b5c537c355"
+  },
+  {
+    "id": "amz-1evmaYPg",
+    "date": "2026-12-24",
+    "time": "09:29",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/1evmaYPg",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "新加坡金管局对6家跨境汇款机构罚款132万新元 单家最高43万新元",
+    "summary": "AMZ123获悉，新加坡金融管理局对6家持有主要支付机构牌照、开展跨境汇款业务的企业合计处以132万新元罚款。此次普遍存在的违规行为主要集中在四个环节：客户身份筛查、对高风险主体的强化尽职调查、资金来源核验以及跨境汇款报文信息填报。在本次处罚中，罚款金额最高的机构被罚43万新元，其违规情形包括未完整采集客户地址、未核实代理人及实益拥有人身份等。目前，涉事机构均已提交整改方案，新加坡金管局将对其整改进度持续跟进。按照新加坡相关法规，单项反洗钱违规的最高处罚额度可达100万新元。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-99079b2859ce"
+  },
+  {
+    "id": "190810",
+    "date": "2026-12-24",
+    "time": "09:19",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190810",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "爆款ASIN拆解①：一条20美元的毛毯30天在亚马逊卖出5万单",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-eae1346aeaa8"
+  },
+  {
+    "id": "amz-1nWrAbT0",
+    "date": "2026-12-24",
+    "time": "09:19",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/1nWrAbT0",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "Ambition号搁浅后船东要求货主提供4%救助担保",
+    "summary": "AMZ123获悉，马士基租赁的13000TEU集装箱船“Ambition”号在驶往比利时安特卫普港的途中因失电而搁浅，约12小时后成功脱浅。该船船东已发布通知，货主或其保险公司须在货物抵达目的地后提供金额为到岸价4%的救助担保，否则相关货物的交付将会延误。该船此前于11月初先后挂靠盐田和上海（航次643W），12月上旬抵达欧洲，船上载有大批中国货物。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-457763ef7c6a"
+  },
+  {
     "id": "mjzj-g870c1l1tk3k",
     "date": "2026-12-24",
     "time": "09:16",
@@ -457,6 +1155,25 @@ window.NEWS_DATA = [
     "eventId": "evt-2d7edb3a838f"
   },
   {
+    "id": "190809",
+    "date": "2026-12-24",
+    "time": "09:11",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190809",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "74名卖家涉诉！18张美甲图已有版权保护！",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-776fd4f00bd2"
+  },
+  {
     "id": "mjzj-g86xd9ohwqo0",
     "date": "2026-12-24",
     "time": "08:47",
@@ -474,6 +1191,49 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-f975d0a416fb"
+  },
+  {
+    "id": "amz-KAdnQylS",
+    "date": "2026-12-24",
+    "time": "07:27",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/KAdnQylS",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "约八成德国成年人支持禁止13岁以下使用社交媒体",
+    "summary": "AMZ123获悉，德国一项调查显示，约八成成年人支持禁止13岁以下儿童使用社交媒体。这一立场跨越德国各党派支持者，并未局限于特定政治阵营。不过在13至17岁群体中，仅有三分之一受访者支持在监督下有限开放使用。调查分析指出，家长在日常管理孩子的上网时长、内容和社交联系时愈发吃力，仅靠家庭难以完成有效管控。分析还指出，平台对未成年用户的保护力度不足，需要政策介入以明确年龄界限。研究者据此主张通过监管为青少年设定清晰的使用边界。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-e116682ac847"
+  },
+  {
+    "id": "amz-fVFbnWF1",
+    "date": "2026-12-24",
+    "time": "07:27",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/fVFbnWF1",
+    "sourceType": "media",
+    "score": 67,
+    "category": "policy",
+    "title": "德累斯顿高等法院裁定化妆品谷歌广告可不含净含量",
+    "summary": "AMZ123获悉，德累斯顿高等法院于2026年10月19日作出裁定，驳回了竞争者对一则化妆品谷歌广告提出的临时禁令申请。该广告未标注产品净含量，但消费者点击广告链接进入在线商店后，即可直接看到相关信息；广告本身已列明总价、基础价和运费。法院认为，从广告跳转至店铺并不构成传统意义上的媒体中断，谷歌广告的版式近似于标题，且上述价格信息已足以支持比价。法院未就广告中是否必须标注净含量作出一般性结论。裁定同时指出，即使广告由谷歌自动生成，商家仍须对广告中的错误承担责任。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规",
+      "广告营销"
+    ],
+    "eventId": "evt-4bc605662582"
   },
   {
     "id": "was-q-127741",
@@ -1061,6 +1821,25 @@ window.NEWS_DATA = [
     "eventId": "evt-f9b8dfaac18d"
   },
   {
+    "id": "190806",
+    "date": "2026-12-23",
+    "time": "17:40",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190806",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "雷军又投中一家跨境大卖！卖床上用品年入50亿",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c864ba64d29b"
+  },
+  {
     "id": "mjzj-g84o0epuk074",
     "date": "2026-12-23",
     "time": "17:35",
@@ -1102,6 +1881,27 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-b2d744977b04"
+  },
+  {
+    "id": "190805",
+    "date": "2026-12-23",
+    "time": "16:45",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190805",
+    "sourceType": "media",
+    "score": 61,
+    "category": "platform",
+    "title": "一次上架、产地直发、可多国试销，亚马逊的新项目FFO是什么来头？",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-2fb42814a026"
   },
   {
     "id": "mjzj-g84dqf1ua680",
@@ -1333,6 +2133,28 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-848cc68c8088"
+  },
+  {
+    "id": "190803",
+    "date": "2026-12-23",
+    "time": "11:26",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190803",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "每件降 27 日元，仓储费卡在 6 个月：亚马逊日本站 2027 年这笔账要重算",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-173e424d773a"
   },
   {
     "id": "was-q-127716",
@@ -1954,6 +2776,25 @@ window.NEWS_DATA = [
     "eventId": "evt-5debc01e730e"
   },
   {
+    "id": "190801",
+    "date": "2026-12-23",
+    "time": "10:12",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190801",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "雨果大会重磅②：阳萌直言不拥抱AI一定会死！安克日均消耗4500亿Token",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-048457df0d76"
+  },
+  {
     "id": "mjzj-g83kl778b7r4",
     "date": "2026-12-23",
     "time": "10:09",
@@ -1992,6 +2833,25 @@ window.NEWS_DATA = [
       "亚马逊"
     ],
     "eventId": "evt-25d1768e2c46"
+  },
+  {
+    "id": "190800",
+    "date": "2026-12-23",
+    "time": "10:05",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190800",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "波士顿咨询公司（BCG）Sam 确认出席2027雨果大会",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-8a3f8da4b2cb"
   },
   {
     "id": "mjzj-g83ja3mfl4ao",
@@ -2195,6 +3055,25 @@ window.NEWS_DATA = [
     "eventId": "evt-a5b85ebc0e0d"
   },
   {
+    "id": "190799",
+    "date": "2026-12-23",
+    "time": "09:36",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190799",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "雨果大会重磅①：Q3净利暴涨877%！华凯易佰AI降本增效跑出加速度",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c525faa0a3dc"
+  },
+  {
     "id": "mjzj-g84n9ls4msxs",
     "date": "2026-12-23",
     "time": "09:27",
@@ -2301,6 +3180,27 @@ window.NEWS_DATA = [
       "物流仓储"
     ],
     "eventId": "evt-3cb6e1d5f04c"
+  },
+  {
+    "id": "190798",
+    "date": "2026-12-23",
+    "time": "09:11",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190798",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "国人卖家起诉6店！这款麻将包换花色也不安全！",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-f1bcfeb2362f"
   },
   {
     "id": "mjzj-g83fg30t12io",
@@ -9609,6 +10509,28 @@ window.NEWS_DATA = [
       "广告营销"
     ],
     "eventId": "evt-4e28107d2eaf"
+  },
+  {
+    "id": "190735",
+    "date": "2026-12-18",
+    "time": "16:06",
+    "source": "雨果跨境",
+    "url": "https://www.cifnews.com/article/190735",
+    "sourceType": "media",
+    "score": 61,
+    "category": "logistics",
+    "title": "亚马逊推出统一月度仓储费，将按库龄阶梯收费！",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "物流仓储"
+    ],
+    "eventId": "evt-423fd9af83f0"
   },
   {
     "id": "mjzj-g7mjk1i6ru9s",
@@ -41614,7 +42536,7 @@ window.NEWS_DATA = [
       "Lazada"
     ],
     "ref": "https://www.egainnews.com/article/74868",
-    "eventId": "evt-53b084ab2a74"
+    "eventId": "evt-0b993a912d0f"
   },
   {
     "id": "mjzj-g5iwl7v3nmdd",
@@ -46195,7 +47117,7 @@ window.NEWS_DATA = [
       "Lazada"
     ],
     "ref": "https://www.cifnews.com/article/190354",
-    "eventId": "evt-abf72bd3bb48"
+    "eventId": "evt-0f39c73a4832"
   },
   {
     "id": "mjzj-g5bp5qqdk2rk",
@@ -46981,7 +47903,7 @@ window.NEWS_DATA = [
       "Lazada",
       "选品"
     ],
-    "eventId": "evt-97a5abe7a6ce"
+    "eventId": "evt-0b993a912d0f"
   },
   {
     "id": "190357",
