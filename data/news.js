@@ -2,6 +2,27 @@
 // 字段说明见 README.md「数据字段」。
 window.NEWS_DATA = [
   {
+    "id": "mjzj-g8bo5l0g3oqo",
+    "date": "2026-12-27",
+    "time": "16:40",
+    "source": "卖家之家",
+    "url": "https://mjzj.com/article/g8bo5l0g3oqo",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "【麦家支持和解案例】五个店铺同时被冻结，侵权销售数千单，30%资金化解危机！",
+    "summary": "",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "知识产权"
+    ],
+    "eventId": "evt-cdb1ae95c45b"
+  },
+  {
     "id": "190834",
     "date": "2026-12-27",
     "time": "15:00",
@@ -40,6 +61,25 @@ window.NEWS_DATA = [
     "eventId": "evt-3cd02938fe60"
   },
   {
+    "id": "amz-rzbdYb1d",
+    "date": "2026-12-27",
+    "time": "10:19",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/rzbdYb1d",
+    "sourceType": "media",
+    "score": 63,
+    "category": "market",
+    "title": "赛维时代转型品牌：研发费率0.90%，独立站收入占比降至2.89%",
+    "summary": "AMZ123获悉，赛维时代正从铺货模式向品牌模式转型，但在研发投入、产品溢价与独立渠道方面仍需完善。2014年，公司近1万个SKU中真正实现盈利的不到两成，一根数据线的利润仅剩一分钱；次年，商品数量调整为2.31万个，供应商达3361家，品牌货占比提升至97%。目前，公司九成产品仍处于40美元以下，研发费率为0.90%，低于同行平均的4.54%；自营网站收入占比则由15.21%降至2.89%。作为对比，安克的充电宝售价比行业均价高出67%，新品依然能够售出。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-b4044ea9bec5"
+  },
+  {
     "id": "190833",
     "date": "2026-12-27",
     "time": "10:00",
@@ -57,6 +97,27 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-6deb72ce62d0"
+  },
+  {
+    "id": "amz-EutHFt3y",
+    "date": "2026-12-27",
+    "time": "09:48",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/EutHFt3y",
+    "sourceType": "media",
+    "score": 67,
+    "category": "logistics",
+    "title": "深圳卖家ATV出口被罚 在美召回约224辆",
+    "summary": "AMZ123获悉，深圳一家跨境电商卖家以一般贸易方式申报出口230辆“电动童车”，总价61410美元。海关查验后认定，该批货物实为全地形车（ATV），属于国家限制出口货物，需提交出口许可证，构成品名与商品编号申报不实。该案涉案货值42.63万元，罚款2.14万元。此外，该卖家在美国还因安全问题被要求召回约224辆青少年全地形车。召回原因为车辆不符合机械悬挂系统要求，且缺少刹车灯，未获得美国消费品安全委员会（CPSC）强制认证。消费者被要求立即停用相关产品，并联系办理全额退款。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-18605dd1c2ce"
   },
   {
     "id": "mjzj-g8b8hofw0zk0",
@@ -95,6 +156,86 @@ window.NEWS_DATA = [
     "deadline": "",
     "tags": [],
     "eventId": "evt-c3914d39c661"
+  },
+  {
+    "id": "amz-LykrMKr2",
+    "date": "2026-12-27",
+    "time": "09:18",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/LykrMKr2",
+    "sourceType": "media",
+    "score": 67,
+    "category": "market",
+    "title": "Swift推迟跨境汇款结构化地址强制生效：SR2027仅增设文字规则、不做技术拦截，暂无停用日期；敦煌网已要求补全收款人国家、城市地址",
+    "summary": "AMZ123获悉，Swift针对ISO 20022跨境支付报文的邮政地址要求公布了新的时间安排。原定自2026年11月14日起，CBPR+报文将不再接受完全非结构化地址，即必须至少把城市（Town Name）与两位国家代码填入专门字段；但2026年8月27日的公告将这一安排改为“受控延期”，支付类相关变更全部暂缓执行。根据Swift现行公开页面，Standards Release 2027（行业跟踪页标注的上线时间为2027年11月20日）仅在CBPR+使用规则中新增一条文字规则，要求发起报文采用完全结构化或混合地址，暂不实施技术拦截，未结构化地址在承载既有付款信息时仍可被技术层面接受。",
+    "selected": true,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-1bf12c2a6823"
+  },
+  {
+    "id": "amz-DZCqdRP5",
+    "date": "2026-12-27",
+    "time": "08:38",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/DZCqdRP5",
+    "sourceType": "media",
+    "score": 55,
+    "category": "market",
+    "title": "日本邮政银行国际汇款系统遭非法访问 739人个人信息外泄",
+    "summary": "AMZ123获悉，12月25日，日本邮政银行披露，其国际汇款网站遭到第三方非法访问，经确认有379名汇款人和360名收款人的个人信息发生外泄。该行在12月20日至21日期间出现异常访问，于12月24日发现后已切断外部连接，并暂停相关汇款业务。可能泄露的信息涵盖姓名、地址、账号及电话号码等。日本邮政银行表示，目前尚未发现关联账户出现未经授权的跨境汇款，事件原因及影响范围仍在核查中。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-ee7d269ed1d9"
+  },
+  {
+    "id": "amz-oPugbTIL",
+    "date": "2026-12-27",
+    "time": "08:38",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/oPugbTIL",
+    "sourceType": "media",
+    "score": 55,
+    "category": "policy",
+    "title": "AI黑客入侵50多家中国支付公司结算账户 一家损失数百万元",
+    "summary": "AMZ123获悉，黑客借助人工智能技术入侵了中国50多家第三方支付公司的结算账户，其中一家公司损失数百万元。最新一波攻击发生于12月24日晚间，攻击者通过企业管理系统漏洞篡改程序代码，并向银行发出转账指令。这是自9月下旬全球范围内AI辅助攻击金融系统浪潮兴起以来，中国内地首次出现同类案件。12月25日，金融监管部门向相关机构发出警告，要求其加强网络安全防护。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "政策合规"
+    ],
+    "eventId": "evt-f1be2e661a4e"
+  },
+  {
+    "id": "amz-hvdpMTQj",
+    "date": "2026-12-27",
+    "time": "08:38",
+    "source": "AMZ123",
+    "url": "https://www.amz123.com/kx/hvdpMTQj",
+    "sourceType": "media",
+    "score": 63,
+    "category": "policy",
+    "title": "韩国海关旅客申报系统遭疑似AI黑客攻击 约86万人信息或外泄",
+    "summary": "AMZ123获悉，韩国关税厅12月25日通报，其在线旅客申报系统遭到一起疑似利用人工智能实施的黑客攻击，约86万名旅客的个人信息可能外泄。该机构于12月22日监测到异常访问后，已第一时间采取紧急安全措施进行阻断。可能外泄的信息包括姓名、出生日期、护照号前三位、部分海关申报记录、随行家属人数以及是否为机组成员。韩国关税厅计划逐一通知疑似受影响人员，并提请情报与网络安全机构开展联合检查。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "物流仓储"
+    ],
+    "eventId": "evt-ea184fe34553"
   },
   {
     "id": "was-q-127829",
@@ -46284,7 +46425,7 @@ window.NEWS_DATA = [
       "SHEIN"
     ],
     "ref": "https://www.egainnews.com/article/74859",
-    "eventId": "evt-373c1aa54bb1"
+    "eventId": "evt-a5dd07854762"
   },
   {
     "id": "mjzj-g5iwlgoxqi9s",
@@ -47521,7 +47662,7 @@ window.NEWS_DATA = [
       "SHEIN",
       "广告营销"
     ],
-    "eventId": "evt-14e5abf81fd9"
+    "eventId": "evt-c6226c90327d"
   },
   {
     "id": "amz-qfPiiqRv",
