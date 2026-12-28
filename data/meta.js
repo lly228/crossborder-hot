@@ -1,10 +1,10 @@
 // 数据管线状态。由 scripts/fetch_news.py 每次运行后更新。
 window.NEWS_META = {
-  "generatedAt": "2026-12-27T11:08:40+00:00",
-  "lastSuccessfulFetchAt": "2026-12-27T11:08:40+00:00",
-  "latestItemAt": "2026-12-27T16:40:00+08:00",
+  "generatedAt": "2026-12-28T08:18:51+00:00",
+  "lastSuccessfulFetchAt": "2026-12-28T08:18:51+00:00",
+  "latestItemAt": "2026-12-28T14:46:00+08:00",
   "status": "ok",
-  "durationSeconds": 108.7,
+  "durationSeconds": 1191.5,
   "sourceResults": [
     {
       "name": "雨果跨境",
@@ -22,13 +22,13 @@ window.NEWS_META = {
       "name": "卖家之家",
       "status": "ok",
       "discovered": 80,
-      "added": 1
+      "added": 25
     },
     {
       "name": "AMZ123",
       "status": "ok",
-      "discovered": 11,
-      "added": 6
+      "discovered": 19,
+      "added": 15
     },
     {
       "name": "Amazon卖家论坛",
@@ -39,8 +39,8 @@ window.NEWS_META = {
     {
       "name": "知无不言",
       "status": "ok",
-      "discovered": 75,
-      "added": 0
+      "discovered": 74,
+      "added": 7
     }
   ]
 };
