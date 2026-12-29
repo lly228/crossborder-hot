@@ -1936,6 +1936,27 @@
     "eventId": "evt-3f8e0e316a4a"
   },
   {
+    "id": "amazon-forum-d984c79c-1813-4507-aa22-6299ec59ba71",
+    "date": "2026-09-29",
+    "time": "20:47",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/d984c79c-1813-4507-aa22-6299ec59ba71",
+    "sourceType": "official",
+    "score": 60,
+    "category": "logistics",
+    "title": "Ship by air with $0 placement fees and faster transit",
+    "summary": "Amazon Global Logistics (AGL) has expanded its China-to-US Air Freight service with two new options that give you faster replenishment, more placement control, and lower costs. Air SMP lets you split inventory at origin and ship by air directly to a locked Fulfillment Center within each of the five US regions. Shipments arrive in an estimated 7–10 calendar days from origin pickup, with daily flights from Shanghai and Hong Kong. There are no FBA inbound placement service fees and no additional su",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-6c62d7788933"
+  },
+  {
     "id": "mjzj-fzpkvywimwhs",
     "date": "2026-09-29",
     "time": "19:05",
