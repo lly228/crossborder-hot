@@ -18170,6 +18170,28 @@
     "eventId": "evt-9b14a7267cca"
   },
   {
+    "id": "was-q-121871",
+    "date": "2026-07-06",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/121871",
+    "sourceType": "community",
+    "score": 53,
+    "category": "policy",
+    "title": "亚马逊欧洲 智能充电桩上架时提示合规性，求大佬指点一下，这具体是什么？",
+    "summary": "亚马逊欧洲 智能充电桩上架时提示合规性，求大佬指点一下，这具体是什么？ - 我刚接触欧洲站的智能充电桩，老板也不是很懂。 上架时提示合规性，求大佬指点一下，这具体是什么？ 希望产品能正确上架。",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊",
+      "政策合规"
+    ],
+    "eventId": "evt-ee7e354273a7"
+  },
+  {
     "id": "187297",
     "date": "2026-07-05",
     "time": "17:40",
@@ -19521,6 +19543,25 @@
       "广告营销"
     ],
     "eventId": "evt-f33630f63f29"
+  },
+  {
+    "id": "amazon-forum-e8e32106-8b3e-402c-8c1a-12994e882a2a",
+    "date": "2026-07-02",
+    "time": "22:02",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/e8e32106-8b3e-402c-8c1a-12994e882a2a",
+    "sourceType": "official",
+    "score": 60,
+    "category": "market",
+    "title": "Learn about how one seller used A+ Content to boost sales",
+    "summary": "In a crowded category like supplements, standing out matters. The brand Garden of Life uses A+ Content to create detailed, engaging listings that help customers learn about its brand and products. By using Premium A+ Content, including videos and interactive carousels, Garden of Life saw higher engagement, more time spent on pages, better reviews, and fewer returns. \"It takes away any friction or confusion for the consumer, because they know what they're getting,\" says Brand Manager Day Tomko. A",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-8c0cdb7a0ba5"
   },
   {
     "id": "187244",

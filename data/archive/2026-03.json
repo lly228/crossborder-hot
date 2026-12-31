@@ -620,6 +620,27 @@
     "eventId": "evt-ff35d694ed95"
   },
   {
+    "id": "amazon-forum-fe813b39-b35a-46c2-8309-ac93f7abafb4",
+    "date": "2026-03-23",
+    "time": "23:42",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/fe813b39-b35a-46c2-8309-ac93f7abafb4",
+    "sourceType": "official",
+    "score": 60,
+    "category": "logistics",
+    "title": "Monitor new insights for returns and recovery with dashboard updates",
+    "summary": "We've launched updates to the Returns and Recovery: Insights and Opportunities dashboard to provide you with more comprehensive return and recovery data and actionable recommendations. These updates can help you reduce return-related losses and increase recovered value from returned inventory. You can now use the dashboard to do the following: View trends for key metrics: Spot patterns and track return and recovery metrics over time. Track return processing costs: View FBA return processing fees",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-5dd9afc34f79"
+  },
+  {
     "id": "was-q-117469",
     "date": "2026-03-23",
     "time": "00:00",
@@ -1647,6 +1668,27 @@
     "deadline": "",
     "tags": [],
     "eventId": "evt-8f8e2d3b3919"
+  },
+  {
+    "id": "amazon-forum-fd0e75cd-5f3d-4ebf-948e-3aa7564150a3",
+    "date": "2026-03-09",
+    "time": "14:42",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/fd0e75cd-5f3d-4ebf-948e-3aa7564150a3",
+    "sourceType": "official",
+    "score": 60,
+    "category": "logistics",
+    "title": "Request to remove meltable FBA inventory by April 20, 2026",
+    "summary": "To meet product quality standards, we won’t accept meltable inventory at our fulfillment centers between April 20, 2026, and September 28, 2026. Meltable inventory remaining in our fulfillment centers after April 20, may be marked unfillable and disposed of for a fee, starting May 1, 2026. Meltable inventory refers to all heat-sensitive products that melt during prolonged exposure to temperatures of 155 degrees Fahrenheit. This includes but is not limited to chocolate, gummies, and select jelly-",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-de5727c6be57"
   },
   {
     "id": "was-q-116832",

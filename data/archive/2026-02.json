@@ -628,6 +628,27 @@
     "eventId": "evt-34103eed4f48"
   },
   {
+    "id": "amazon-forum-f1050574-8263-466d-bfb9-fac6504bcf38",
+    "date": "2026-02-10",
+    "time": "23:12",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/f1050574-8263-466d-bfb9-fac6504bcf38",
+    "sourceType": "official",
+    "score": 60,
+    "category": "platform",
+    "title": "Expand your business with Amazon Global Selling",
+    "summary": "If you’re ready to grow your business internationally, you can reach millions of new customers across our worldwide stores with Amazon Global Selling. Access the Sell Globally experience on Seller Central by navigating to Inventory → Sell Globally to discover top expansion opportunities for your catalog. The New Stores to Launch section shows potential sales in a region, available incentives Amazon provides to support your launch, and year-one investment estimates you must make to expand to a ne",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-9e3c8265e540"
+  },
+  {
     "id": "was-q-116092",
     "date": "2026-02-10",
     "time": "00:00",

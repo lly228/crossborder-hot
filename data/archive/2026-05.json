@@ -2567,5 +2567,26 @@
     "deadline": "",
     "tags": [],
     "eventId": "evt-3549d95467db"
+  },
+  {
+    "id": "amazon-forum-ea0e1746-8cfd-4b0d-a487-ebb1e8b278fc",
+    "date": "2026-05-01",
+    "time": "01:01",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/ea0e1746-8cfd-4b0d-a487-ebb1e8b278fc",
+    "sourceType": "official",
+    "score": 60,
+    "category": "logistics",
+    "title": "You can ship dangerous goods with our Partnered Carrier program from April 30, 2026",
+    "summary": "Starting April 30, 2026, dangerous goods, or hazmat, can be shipped domestically in the US through our Partner Carrier program. Previously, the Partner Carrier program only allowed certain lithium battery products to be shipped. Now the program is expanding to all FBA-eligible dangerous goods. The Partner Carrier program makes it easy to ship your US FBA shipments through a single simplified process for all carrier and eliminates the need to coordinate with multiple carriers. Dangerous goods shi",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-cf9616b487ac"
   }
 ]

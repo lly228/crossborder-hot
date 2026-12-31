@@ -161,6 +161,27 @@
     "summary": ""
   },
   {
+    "id": "amazon-forum-ed9a662b-115d-4719-ac8e-526c6b85c73e",
+    "date": "2026-04-28",
+    "time": "22:02",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/ed9a662b-115d-4719-ac8e-526c6b85c73e",
+    "sourceType": "official",
+    "score": 60,
+    "category": "logistics",
+    "title": "Ask Amazon event: Get answers to your FBA questions",
+    "summary": "Our free live Ask Amazon events allow you to get quick answers to your questions about selling with Amazon. On April 29th from 8:00 a.m. – 5:00 p.m. Pacific Time, we're hosting an Ask Amazon event dedicated to FBA. This event will allow you to get live direct answers from FBA experts on topics including shipping and reconciliation, inventory and storage management, and listing and product management. To participate, follow these steps: Submit questions now – the thread is open for advance submis",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-7f02f1a5d70d"
+  },
+  {
     "id": "was-q-119031",
     "date": "2026-04-28",
     "time": "00:00",
@@ -1824,6 +1845,27 @@
       "广告营销"
     ],
     "eventId": "evt-e691a04f5af9"
+  },
+  {
+    "id": "amazon-forum-fe5125a4-6146-42a1-a062-7c07709889a1",
+    "date": "2026-04-07",
+    "time": "22:12",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/fe5125a4-6146-42a1-a062-7c07709889a1",
+    "sourceType": "official",
+    "score": 60,
+    "category": "platform",
+    "title": "Secure early-bird pricing now for the New Seller Summit",
+    "summary": "The New Seller Summit brings together Amazon's top experts and leaders to guide you through the essential strategies and tools that drive early-stage success. Every session is designed specifically for new sellers, delivering relevant foundational knowledge you need right now. Learn from our Breakout Sessions Build your brand foundation: Discover how to create compelling product listings, optimize your catalog, and establish your brand presence in the Amazon store. Develop a fulfillment strategy",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-4c597d6a026a"
   },
   {
     "id": "was-q-118101",

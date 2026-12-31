@@ -1180,6 +1180,25 @@
     "eventId": "evt-92b999a9282b"
   },
   {
+    "id": "was-q-121240",
+    "date": "2026-06-20",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/121240",
+    "sourceType": "community",
+    "score": 47,
+    "category": "market",
+    "title": "求助 | 带电产品，但是供应商不能提供FCC或者FDA，自身在测品的状态下，不想花太多成本在新品初期阶段（预算有限）。该如何抉择",
+    "summary": "求助 | 带电产品，但是供应商不能提供FCC或者FDA，自身在测品的状态下，不想花太多成本在新品初期阶段（预算有限）。该如何抉择 - 是这样的，我现在是个人创业的状态，最近着手做冬季产品，都是带电的（例如按键启动加热的，有些是食品接触的）担心触发FCC或者FDA，UN认证。 但是供应商或者国际站只能提供该工厂名下，其他产品的FCC，或者压根没有认证。自身在测品的状态下，不想花太多成本在...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-c1f0a5487666"
+  },
+  {
     "id": "186937",
     "date": "2026-06-18",
     "time": "10:46",
@@ -1327,6 +1346,27 @@
       "亚马逊"
     ],
     "eventId": "evt-5bed0815cd2d"
+  },
+  {
+    "id": "was-q-121165",
+    "date": "2026-06-17",
+    "time": "00:00",
+    "source": "知无不言",
+    "url": "https://www.wearesellers.com/question/121165",
+    "sourceType": "community",
+    "score": 53,
+    "category": "platform",
+    "title": "亚马逊智能分仓被禁止了30天，有没有什么解决办法？",
+    "summary": "亚马逊智能分仓被禁止了30天，有没有什么解决办法？ - 现在发货要么付合仓费发一个仓，要么就只能发AGL了 。头疼 =============================================== 看了大家的回复，现在申诉没有成功的，货代本身提供的POD就有问题。 还有就是虽然亚马逊停用了...",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-20348e0215cd"
   },
   {
     "id": "was-q-121108",
