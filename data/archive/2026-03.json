@@ -1,5 +1,26 @@
 [
   {
+    "id": "amazon-forum-f48a1fe5-aa8e-4806-b687-2d9aeec5c351",
+    "date": "2026-03-31",
+    "time": "05:12",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/f48a1fe5-aa8e-4806-b687-2d9aeec5c351",
+    "sourceType": "official",
+    "score": 60,
+    "category": "platform",
+    "title": "Upcoming Improvements to Reference Pricing",
+    "summary": "Reference prices like List Price (Manufacturer’s Suggested Retail Price) and Typical Price make it easy for customers to understand the value they’re getting when purchasing products in Amazon’s store. To maintain customer trust in pricing and ensure discounts are clear and meaningful to customers, we’re updating our requirements for these reference prices. These updates will also align reference pricing across our store with information shown in the Price history graph on product detail pages. ",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-b797f0731481"
+  },
+  {
     "id": "was-q-117902",
     "date": "2026-03-31",
     "time": "00:00",
@@ -1396,6 +1417,27 @@
       "亚马逊"
     ],
     "eventId": "evt-7c1a2300774e"
+  },
+  {
+    "id": "amazon-forum-f94d1a6c-ddcc-41d3-bf9f-377c83800db2",
+    "date": "2026-03-13",
+    "time": "04:43",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/f94d1a6c-ddcc-41d3-bf9f-377c83800db2",
+    "sourceType": "official",
+    "score": 60,
+    "category": "platform",
+    "title": "Update your products' country of origin information",
+    "summary": "We’ve added instructions to make it easier to update your country of origin information. Our Delivering imports to Amazon help page provides details to make this process clear. In response, we’re asking you to update your country of origin information for your listings. You can update your country of origin information for one product at a time or for multiple products at once. To update your country of origin information for a single product, follow these steps: Go to Manage All Inventory in Se",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-37a96dc51d00"
   },
   {
     "id": "was-q-117048",

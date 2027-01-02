@@ -1,5 +1,24 @@
 [
   {
+    "id": "amazon-forum-fdb31a1c-6812-42ba-acf4-c2d63de8dd2e",
+    "date": "2026-01-29",
+    "time": "23:12",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/fdb31a1c-6812-42ba-acf4-c2d63de8dd2e",
+    "sourceType": "official",
+    "score": 60,
+    "category": "market",
+    "title": "Maintain your account health with best practices",
+    "summary": "The Account Health Rating (AHR) listed on your Account Health dashboard directly impacts your ability to sell in our stores. To help prevent account restrictions, we've outlined best practices that can improve or maintain your rating. Your AHR measures your overall performance and falls into three categories: Green (200 - 1,000): Meeting performance requirements Yellow (100 - 199): At risk of restrictions Red (99 or lower): Eligible for deactivation To help increase your AHR, remember: Shipping ",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [],
+    "eventId": "evt-42dae77002c7"
+  },
+  {
     "id": "was-q-115694",
     "date": "2026-01-29",
     "time": "00:00",
@@ -1238,6 +1257,27 @@
     "deadline": "",
     "tags": [],
     "eventId": "evt-e788f8a7e388"
+  },
+  {
+    "id": "amazon-forum-f05719d6-6166-4338-a6a4-bd8a1065f94d",
+    "date": "2026-01-07",
+    "time": "01:27",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/f05719d6-6166-4338-a6a4-bd8a1065f94d",
+    "sourceType": "official",
+    "score": 60,
+    "category": "platform",
+    "title": "Track Amazon Business customer patterns with new metrics",
+    "summary": "We’ve added additional business to business (B2B) metrics to give you better visibility into your performance with Amazon Business customers and help refine your B2B strategy. To provide you with insights on which products perform better with Amazon Business customers and help you spot feedback and return patterns, we’ve added the following metrics: Refund rate (B2B) and Units refunded (B2B): Track how often Amazon Business customers submit returns and receive refunds. Negative feedback received",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-1bc980bd5375"
   },
   {
     "id": "was-q-114714",

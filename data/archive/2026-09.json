@@ -3639,6 +3639,27 @@
     "eventId": "evt-011a3067d2da"
   },
   {
+    "id": "amazon-forum-f1711305-4d93-4b42-93c1-64be9bceac9e",
+    "date": "2026-09-29",
+    "time": "00:16",
+    "source": "Amazon卖家论坛",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/f1711305-4d93-4b42-93c1-64be9bceac9e",
+    "sourceType": "official",
+    "score": 60,
+    "category": "logistics",
+    "title": "FBA Export expands to new destinations",
+    "summary": "We’re expanding Fulfillment by Amazon (FBA) Export to more than 175 new destinations, giving millions more international buyers access to your products. The update will process across impacted accounts over the next 30 days. If you already use FBA Export, the new destinations will be automatically enabled over the next eight days, unless you've previously disabled certain destinations or products. Disabled destinations will appear in your Restricted countries list, and you can edit this setting ",
+    "selected": false,
+    "why": "",
+    "impact": "",
+    "action": "",
+    "deadline": "",
+    "tags": [
+      "亚马逊"
+    ],
+    "eventId": "evt-85952e9e4a98"
+  },
+  {
     "id": "lsch-fba1a472",
     "date": "2026-09-28",
     "time": "21:50",
